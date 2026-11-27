@@ -906,6 +906,7 @@ internal static unsafe partial class Utils
         {
             ret.Add(x);
         }
+        if(TaiwanWorlds.IsTaiwanClient) return ret;
         foreach(var x in TaiwanWorlds.GetPublicWorlds(ExcelWorldHelper.Region.OC))
         {
             if(!ret.Contains(x)) ret.Add(x);

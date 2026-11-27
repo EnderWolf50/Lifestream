@@ -622,7 +622,7 @@ internal static unsafe partial class Utils
 
     public static bool IsTravelBlocked(string charaName, Number charaWorld, Number sourceWorld, string targetWorld)
     {
-        return IsTravelBlocked(charaName, charaWorld, sourceWorld, ExcelWorldHelper.Get(targetWorld).Value.RowId);
+        return IsTravelBlocked(charaName, charaWorld, sourceWorld, TaiwanWorlds.Get(targetWorld).Value.RowId);
     }
 
     public static bool IsTravelBlocked(string charaName, Number charaWorld, Number sourceWorld, Number targetWorld)
@@ -642,7 +642,7 @@ internal static unsafe partial class Utils
 
     public static void AssertCanTravel(string charaName, Number charaWorld, Number sourceWorld, string targetWorld)
     {
-        AssertCanTravel(charaName, charaWorld, sourceWorld, ExcelWorldHelper.Get(targetWorld).Value.RowId);
+        AssertCanTravel(charaName, charaWorld, sourceWorld, TaiwanWorlds.Get(targetWorld).Value.RowId);
     }
 
     public static void AssertCanTravel(string charaName, Number charaWorld, Number sourceWorld, Number targetWorld)
@@ -1097,7 +1097,7 @@ internal static unsafe partial class Utils
 
     public static AddressBookEntry BuildAddressBookEntry(string worldStr, string cityStr, string wardNum, string plotApartmentNum, bool isApartment, bool isSubdivision, string name = null)
     {
-        var world = ExcelWorldHelper.Get(worldStr, true);
+        var world = TaiwanWorlds.Get(worldStr, true);
         if(world == null)
         {
             foreach(var x in TaiwanWorlds.GetPublicWorlds())

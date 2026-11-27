@@ -22,4 +22,9 @@ internal static class TaiwanWorlds
 
     internal static World[] GetPublicWorlds(uint dataCenter)
         => [.. Svc.Data.GetExcelSheet<World>().Where(x => IsPublic(x) && x.DataCenter.RowId == dataCenter)];
+
+    // ExcelWorldHelper.Get(name) returns the first row with that name, and row 1160 shares 巴哈姆特 with Taiwan's 4033.
+    internal static World? Get(string name, bool onlyPublic = false)
+        => Svc.Data.GetExcelSheet<World>().FirstOrNull(x => IsProductionWorld(x) && x.Name.ToString().EqualsIgnoreCase(name))
+            ?? ExcelWorldHelper.Get(name, onlyPublic);
 }

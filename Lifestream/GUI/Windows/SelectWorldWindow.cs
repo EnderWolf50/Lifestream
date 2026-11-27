@@ -12,7 +12,7 @@ public class SelectWorldWindow : Window
 
     public override void Draw()
     {
-        var worlds = S.Data.DataStore.DCWorlds.Concat(S.Data.DataStore.Worlds).Select(x => ExcelWorldHelper.Get(x)).OrderBy(x => x?.Name.ToString());
+        var worlds = S.Data.DataStore.DCWorlds.Concat(S.Data.DataStore.Worlds).Select(x => TaiwanWorlds.Get(x)).OrderBy(x => x?.Name.ToString());
         if(!worlds.Any())
         {
             ImGuiEx.Text($"No available destinations");

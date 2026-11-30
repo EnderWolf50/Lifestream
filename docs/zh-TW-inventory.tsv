@@ -184,21 +184,21 @@ e0e9f64f59	Lifestream/GUI/SearchHelperOverlay.cs	80	internal-id	-	commands
 fc8e97f7f4	Lifestream/GUI/SearchHelperOverlay.cs	81	internal-id	-	stop			
 45a230cb24	Lifestream/GUI/SearchHelperOverlay.cs	81	internal-id	-	Stop all tasks			
 2b1eed5b4b	Lifestream/GUI/SearchHelperOverlay.cs	111	internal-id	-	Built-in command	In Command=指揮官#Fate:805:0		
-1eb47c5efd	Lifestream/GUI/SearchHelperOverlay.cs	112	translate	P1	Built-in		內建	
+1eb47c5efd	Lifestream/GUI/SearchHelperOverlay.cs	112	translate	P1	Built-in		內建	wrapped at use: Lifestream/GUI/SearchHelperOverlay.cs:239
 5d1d3b2b74	Lifestream/GUI/SearchHelperOverlay.cs	115	internal-id	-	help			
 77edfd43f0	Lifestream/GUI/SearchHelperOverlay.cs	115	preserve	-	?			
 2f30e6fbac	Lifestream/GUI/SearchHelperOverlay.cs	115	internal-id	-	commands			
 6ebfbadf65	Lifestream/GUI/SearchHelperOverlay.cs	115	internal-id	-	stop			
-0adf12a0f3	Lifestream/GUI/SearchHelperOverlay.cs	120	translate	P1	System		系統	
+0adf12a0f3	Lifestream/GUI/SearchHelperOverlay.cs	120	translate	P1	System		系統	wrapped at use: Lifestream/GUI/SearchHelperOverlay.cs:239
 b17ffa8040	Lifestream/GUI/SearchHelperOverlay.cs	128	internal-id	-	Custom sequence with {0} step{1}			
 51c00c7f2b	Lifestream/GUI/SearchHelperOverlay.cs	128	preserve	-	s			
 4091ed7eaf	Lifestream/GUI/SearchHelperOverlay.cs	128	preserve	-				
 7f0a8fdc9b	Lifestream/GUI/SearchHelperOverlay.cs	129	internal-id	-	Custom alias			
-c8249f97b1	Lifestream/GUI/SearchHelperOverlay.cs	130	translate	P1	Custom Alias		自訂別名	
-1d28697b95	Lifestream/GUI/SearchHelperOverlay.cs	137	translate	P1	Address Book	Address=地址#Addon:6369:0	地址簿	
-d51f2e66b5	Lifestream/GUI/SearchHelperOverlay.cs	145	translate	P1	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World	
+c8249f97b1	Lifestream/GUI/SearchHelperOverlay.cs	130	translate	P1	Custom Alias		自訂別名	wrapped at use: Lifestream/GUI/SearchHelperOverlay.cs:239
+1d28697b95	Lifestream/GUI/SearchHelperOverlay.cs	137	translate	P1	Address Book	Address=地址#Addon:6369:0	地址簿	wrapped at use: Lifestream/GUI/SearchHelperOverlay.cs:239
+d51f2e66b5	Lifestream/GUI/SearchHelperOverlay.cs	145	translate	P1	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World	wrapped at use: Lifestream/GUI/SearchHelperOverlay.cs:239
 12d34770d8	Lifestream/GUI/SearchHelperOverlay.cs	145	internal-id	-	Travel to {0}	Travel=地圖&移動#MainCommandCategory:4:1		
-8f6e598330	Lifestream/GUI/SearchHelperOverlay.cs	153	translate	P1	DC World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	DC World	
+8f6e598330	Lifestream/GUI/SearchHelperOverlay.cs	153	translate	P1	DC World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	DC World	wrapped at use: Lifestream/GUI/SearchHelperOverlay.cs:239
 5f06946641	Lifestream/GUI/SearchHelperOverlay.cs	153	internal-id	-	Travel to {0} (cross-DC)	Travel=地圖&移動#MainCommandCategory:4:1		
 f7f193fcae	Lifestream/GUI/SearchHelperOverlay.cs	162	parser	-	/li 			
 07f69e3457	Lifestream/GUI/SearchHelperOverlay.cs	166	parser	-	/li			
@@ -224,20 +224,20 @@ af59085349	Lifestream/GUI/SearchHelperOverlay.cs	273	parser	-	DC World
 494851b483	Lifestream/GUI/SearchHelperOverlay.cs	299	preserve	-	{0} 			
 4ab59b3b91	Lifestream/GUI/SearchHelperOverlay.cs	305	log	-	Error completing command: {0}			
 07dd05eb3f	Lifestream/GUI/SearchHelperOverlay.cs	317	internal-id	-	48 89 01 48 8D 05 ?? ?? ?? ?? 48 89 81 ?? ?? ?? ?? 48 8D 05 ?? ?? ?? ?? 48 89 81 ?? ?? ?? ?? 48 8B 05 ?? ?? ?? ?? 48 8B 48 68			
-1a15faf053	Lifestream/GUI/TabAddressBook.cs	15	translate	P1	Lavender Beds		薰衣草苗圃	
-bd47ca5dcd	Lifestream/GUI/TabAddressBook.cs	16	translate	P1	Mist		海霧村	
-62ded6666e	Lifestream/GUI/TabAddressBook.cs	17	translate	P1	Goblet		高腳孤丘	
-eb44cb449c	Lifestream/GUI/TabAddressBook.cs	18	translate	P1	Shirogane		白銀鄉	
-f9edfe0f53	Lifestream/GUI/TabAddressBook.cs	19	translate	P1	Empyreum		穹頂皓天	
-b8c3424e66	Lifestream/GUI/TabAddressBook.cs	24	translate	P1	Manual (drag and drop)		手動（拖放）	
-a59680deaa	Lifestream/GUI/TabAddressBook.cs	25	translate	P1	Name (A-Z)		名稱（A-Z）	
-669a3f3f60	Lifestream/GUI/TabAddressBook.cs	26	translate	P1	Name (Z-A)		名稱（Z-A）	
-6ffa251764	Lifestream/GUI/TabAddressBook.cs	27	translate	P1	World (A-Z)	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World（A-Z）	
-9cdee8de7f	Lifestream/GUI/TabAddressBook.cs	28	translate	P1	World (Z-A)	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World（Z-A）	
-c6bc53c885	Lifestream/GUI/TabAddressBook.cs	29	translate	P1	Plot (1-9)	Plot=號#Addon:6378:0	號（1-9）	
-7ff5aedba5	Lifestream/GUI/TabAddressBook.cs	30	translate	P1	Plot (9-1)	Plot=號#Addon:6378:0	號（9-1）	
-086e761143	Lifestream/GUI/TabAddressBook.cs	31	translate	P1	Ward (1-9)	Ward=區#Addon:6351:0	區（1-9）	
-5347dac71e	Lifestream/GUI/TabAddressBook.cs	32	translate	P1	Ward (9-1)	Ward=區#Addon:6351:0	區（9-1）	
+1a15faf053	Lifestream/GUI/TabAddressBook.cs	15	translate	P1	Lavender Beds		薰衣草苗圃	wrapped at use: Lifestream/GUI/TabAddressBook.cs:321
+bd47ca5dcd	Lifestream/GUI/TabAddressBook.cs	16	translate	P1	Mist		海霧村	wrapped at use: Lifestream/GUI/TabAddressBook.cs:321
+62ded6666e	Lifestream/GUI/TabAddressBook.cs	17	translate	P1	Goblet		高腳孤丘	wrapped at use: Lifestream/GUI/TabAddressBook.cs:321
+eb44cb449c	Lifestream/GUI/TabAddressBook.cs	18	translate	P1	Shirogane		白銀鄉	wrapped at use: Lifestream/GUI/TabAddressBook.cs:321
+f9edfe0f53	Lifestream/GUI/TabAddressBook.cs	19	translate	P1	Empyreum		穹頂皓天	wrapped at use: Lifestream/GUI/TabAddressBook.cs:321
+b8c3424e66	Lifestream/GUI/TabAddressBook.cs	24	translate	P1	Manual (drag and drop)		手動（拖放）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
+a59680deaa	Lifestream/GUI/TabAddressBook.cs	25	translate	P1	Name (A-Z)		名稱（A-Z）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
+669a3f3f60	Lifestream/GUI/TabAddressBook.cs	26	translate	P1	Name (Z-A)		名稱（Z-A）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
+6ffa251764	Lifestream/GUI/TabAddressBook.cs	27	translate	P1	World (A-Z)	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World（A-Z）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
+9cdee8de7f	Lifestream/GUI/TabAddressBook.cs	28	translate	P1	World (Z-A)	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World（Z-A）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
+c6bc53c885	Lifestream/GUI/TabAddressBook.cs	29	translate	P1	Plot (1-9)	Plot=號#Addon:6378:0	號（1-9）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
+7ff5aedba5	Lifestream/GUI/TabAddressBook.cs	30	translate	P1	Plot (9-1)	Plot=號#Addon:6378:0	號（9-1）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
+086e761143	Lifestream/GUI/TabAddressBook.cs	31	translate	P1	Ward (1-9)	Ward=區#Addon:6351:0	區（1-9）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
+5347dac71e	Lifestream/GUI/TabAddressBook.cs	32	translate	P1	Ward (9-1)	Ward=區#Addon:6351:0	區（9-1）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
 e46e2b0437	Lifestream/GUI/TabAddressBook.cs	45	preserve	-	Default Book			
 f3755a1c8c	Lifestream/GUI/TabAddressBook.cs	47	internal-id	-	Child			
 b817397c2c	Lifestream/GUI/TabAddressBook.cs	60	translate	P1	To begin, select an address book to use.		請先選擇要使用的地址簿。	
@@ -795,7 +795,7 @@ b69892ec79	Lifestream/GUI/UIHouseReg.cs	258	translate	P1	private house		個人�
 0ef48fcfa9	Lifestream/GUI/UIHouseReg.cs	265	translate	P1	Register this house as custom house		將此房屋登記為自訂房屋	
 55cb5d8a77	Lifestream/GUI/UIHouseReg.cs	277	translate	P1	Unregister this house		取消登記此房屋	
 1d86af17cc	Lifestream/GUI/UIHouseReg.cs	281	translate	P1	Hold CTRL and click	Hold=按住#Addon:7793:0;Hold=保留#Addon:8136:0	按住 CTRL 並點擊	
-7ad915b0e0	Lifestream/GUI/UIHouseReg.cs	288	translate	P1	Please navigate to the plot to register it as custom house. Registering custom house will allow it's path to be used for shared estate teleports and address book teleports.		請前往該土地以登記為自訂房屋。登記自訂房屋後，其路徑可用於共用房屋傳送與地址簿傳送。	glossary: shared estate=共用房屋
+7ad915b0e0	Lifestream/GUI/UIHouseReg.cs	288	translate	P1	Please navigate to the plot to register it as custom house. Registering custom house will allow it's path to be used for shared estate teleports and address book teleports.	shared estate=共用房屋#glossary	請前往該土地以登記為自訂房屋。登記自訂房屋後，其路徑可用於共用房屋傳送與地址簿傳送。	glossary: shared estate=共用房屋
 83da77def2	Lifestream/GUI/UIHouseReg.cs	297	translate	P1	No data found. 	!No Data=無數據#Lobby:868:3	找不到資料。	
 418793ddf3	Lifestream/GUI/UIHouseReg.cs	300	translate	P1	Register {0}, ward {1}, plot {2} as {3} house.		將 {0} 第{1}區 {2}號登記為{3}房屋。	
 e3048f0a6f	Lifestream/GUI/UIHouseReg.cs	300	translate	P1	private		個人	
@@ -880,7 +880,7 @@ b4c1f6c641	Lifestream/GUI/UISettings.cs	79	translate	P1	Preferred Inn		偏好的
 b96589471a	Lifestream/GUI/UISettings.cs	93	translate	P1	First available		第一個可用的	
 6d5f0b56a4	Lifestream/GUI/UISettings.cs	94	translate	P1	Disable		停用	
 47aeeb9547	Lifestream/GUI/UISettings.cs	95	translate	P1	{0}, W{1}, P{2}		{0} 第{1}區 {2}號	
-0fe1d0387a	Lifestream/GUI/UISettings.cs	97	translate	P1	Preferred shared estate for {0}		{0} 偏好的共用房屋	glossary: shared estate=共用房屋
+0fe1d0387a	Lifestream/GUI/UISettings.cs	97	translate	P1	Preferred shared estate for {0}	shared estate=共用房屋#glossary	{0} 偏好的共用房屋	glossary: shared estate=共用房屋
 858af8d125	Lifestream/GUI/UISettings.cs	101	translate	P1	First available		第一個可用的	
 cbaa586744	Lifestream/GUI/UISettings.cs	105	translate	P1	Disable		停用	
 714195d8e9	Lifestream/GUI/UISettings.cs	109	translate	P1	{0}, Ward {1}, Plot {2}	Ward=區#Addon:6351:0;Plot=號#Addon:6378:0	{0} 第{1}區 {2}號	
@@ -1134,7 +1134,7 @@ dc1bd9596a	Lifestream/Lang.cs	11	preserve	-	
 506b5800a6	Lifestream/Lang.cs	13	preserve	-				
 c835c0d71e	Lifestream/Lang.cs	14	preserve	-	0123456789			
 d4a902d857	Lifestream/Lang.cs	14	preserve	-				
-630f83c3bd	Lifestream/Lang.cs	16	translate	P1	"-- Main Travel --\n\n/li → go to your home world\n/li <world> → go to specified world\n/li <datacenter> → go to a random world of specified data center\n/li <aethernet> → go to specified aethernet destination\n/li <world>, tp <location> → go to specified aetheryte destination of specified world\n/li <world>, tp <aethernet> → go to specified aethernet destination of specified world\n\n-- Market Board --\n\n/li mb → go to market board\n/li <world> mb → go to market board of specified world\n\n-- Estates --\n\n/li auto → go to your private estate, shared estate, FC estate or apartment, based on configured preference\n/li shared → go to your shared estate, based on configured preference\n/li home → go to your private estate, alias: /li home|house|private\n/li fc → go to your FC estate, alias: /li fc|free|company|free company\n/li apt → go to your apartment, alias: /li apt|apartment\n/li ws → go to your FC's workshop, alias: /li ws|workshop\n\n/li <district> <ward> <plot> → go to specified plot in current world\n/li <world> <district> <ward> <plot> → go to specified plot of specified world\nExamples: /li lavender 1 30, /li goblet 1 30, /li mist 1 30\n\n-- Grand Company --\n\n/li gc → go to your grand company, alias: /li gc|hcc\n/li gc <grandcompany> → go to specified grand company, alias: /li gc|hcc <grandcompany>\n/li gcc → go to your grand company city's FC chest, alias: /li gc|hcc\n/li gcc <grandcompany> → go to specified grand company city's FC chest, alias: /li gc|hcc <grandcompany>\nUsing ""hc"" or ""hcc"" instead of ""gc"" or ""gcc"" moves to you to your home world first\n\n-- Others --\n\n/li cosmic → go to Cosmic Exploration area, alias: /li cosmic|moon|ardorum\n/li island → go to Island Sanctuary\n/li firmament → - go to Firmamnent\n/li w → open world travel window, alias: /li w|world|open|select\n/lifestream → open plugin configuration "	!Travel=地圖&移動#MainCommandCategory:4:1;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3;Market Board=市場佈告板#PlaceName:1281:0;Private Estate=房屋#Addon:6488:0;Private Estate=個人房屋#Addon:6538:0;Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;Current World=目前 World#Addon:12516:0;Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64;Others=NPC#Addon:2945:0;Others=其他#Addon:3146:0;Others=他人#Addon:7691:0;Others=其他玩家#Addon:12369:0;Cosmic Exploration=宇宙探索#Addon:3849:0;Island Sanctuary=開拓無人島#Addon:15101:0;plugin=插件#glossary	-- 主要移動 --\n\n/li → 前往你的原始 World\n/li <world> → 前往指定的 World\n/li <datacenter> → 前往指定 DC 的隨機 World\n/li <aethernet> → 前往指定的都市傳送網目的地\n/li <world>, tp <location> → 前往指定 World 的指定乙太之光目的地\n/li <world>, tp <aethernet> → 前往指定 World 的指定都市傳送網目的地\n\n-- 市場佈告板 --\n\n/li mb → 前往市場佈告板\n/li <world> mb → 前往指定 World 的市場佈告板\n\n-- 房屋 --\n\n/li auto → 依設定的偏好前往你的個人房屋、共用房屋、公會房屋或公寓\n/li shared → 依設定的偏好前往你的共用房屋\n/li home → 前往你的個人房屋，別名：/li home|house|private\n/li fc → 前往你的公會房屋，別名：/li fc|free|company|free company\n/li apt → 前往你的公寓，別名：/li apt|apartment\n/li ws → 前往你的公會工坊，別名：/li ws|workshop\n\n/li <district> <ward> <plot> → 前往目前 World 的指定土地\n/li <world> <district> <ward> <plot> → 前往指定 World 的指定土地\n範例：/li lavender 1 30, /li goblet 1 30, /li mist 1 30\n\n-- 大國防聯軍 --\n\n/li gc → 前往你的大國防聯軍，別名：/li gc|hcc\n/li gc <grandcompany> → 前往指定的大國防聯軍，別名：/li gc|hcc <grandcompany>\n/li gcc → 前往你的大國防聯軍所在城市的公會儲物箱，別名：/li gc|hcc\n/li gcc <grandcompany> → 前往指定大國防聯軍所在城市的公會儲物箱，別名：/li gc|hcc <grandcompany>\n使用「hc」或「hcc」取代「gc」或「gcc」會先移動到你的原始 World\n\n-- 其他 --\n\n/li cosmic → 前往宇宙探索區域，別名：/li cosmic|moon|ardorum\n/li island → 前往開拓無人島\n/li firmament → - 前往蒼天街\n/li w → 開啟 World 移動視窗，別名：/li w|world|open|select\n/lifestream → 開啟插件設定 	glossary: shared estate=共用房屋
+630f83c3bd	Lifestream/Lang.cs	16	translate	P1	"-- Main Travel --\n\n/li → go to your home world\n/li <world> → go to specified world\n/li <datacenter> → go to a random world of specified data center\n/li <aethernet> → go to specified aethernet destination\n/li <world>, tp <location> → go to specified aetheryte destination of specified world\n/li <world>, tp <aethernet> → go to specified aethernet destination of specified world\n\n-- Market Board --\n\n/li mb → go to market board\n/li <world> mb → go to market board of specified world\n\n-- Estates --\n\n/li auto → go to your private estate, shared estate, FC estate or apartment, based on configured preference\n/li shared → go to your shared estate, based on configured preference\n/li home → go to your private estate, alias: /li home|house|private\n/li fc → go to your FC estate, alias: /li fc|free|company|free company\n/li apt → go to your apartment, alias: /li apt|apartment\n/li ws → go to your FC's workshop, alias: /li ws|workshop\n\n/li <district> <ward> <plot> → go to specified plot in current world\n/li <world> <district> <ward> <plot> → go to specified plot of specified world\nExamples: /li lavender 1 30, /li goblet 1 30, /li mist 1 30\n\n-- Grand Company --\n\n/li gc → go to your grand company, alias: /li gc|hcc\n/li gc <grandcompany> → go to specified grand company, alias: /li gc|hcc <grandcompany>\n/li gcc → go to your grand company city's FC chest, alias: /li gc|hcc\n/li gcc <grandcompany> → go to specified grand company city's FC chest, alias: /li gc|hcc <grandcompany>\nUsing ""hc"" or ""hcc"" instead of ""gc"" or ""gcc"" moves to you to your home world first\n\n-- Others --\n\n/li cosmic → go to Cosmic Exploration area, alias: /li cosmic|moon|ardorum\n/li island → go to Island Sanctuary\n/li firmament → - go to Firmamnent\n/li w → open world travel window, alias: /li w|world|open|select\n/lifestream → open plugin configuration "	!Travel=地圖&移動#MainCommandCategory:4:1;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3;Market Board=市場佈告板#PlaceName:1281:0;Private Estate=房屋#Addon:6488:0;Private Estate=個人房屋#Addon:6538:0;Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;Current World=目前 World#Addon:12516:0;Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64;Others=NPC#Addon:2945:0;Others=其他#Addon:3146:0;Others=他人#Addon:7691:0;Others=其他玩家#Addon:12369:0;Cosmic Exploration=宇宙探索#Addon:3849:0;Island Sanctuary=開拓無人島#Addon:15101:0;plugin=插件#glossary;shared estate=共用房屋#glossary	-- 主要移動 --\n\n/li → 前往你的原始 World\n/li <world> → 前往指定的 World\n/li <datacenter> → 前往指定 DC 的隨機 World\n/li <aethernet> → 前往指定的都市傳送網目的地\n/li <world>, tp <location> → 前往指定 World 的指定乙太之光目的地\n/li <world>, tp <aethernet> → 前往指定 World 的指定都市傳送網目的地\n\n-- 市場佈告板 --\n\n/li mb → 前往市場佈告板\n/li <world> mb → 前往指定 World 的市場佈告板\n\n-- 房屋 --\n\n/li auto → 依設定的偏好前往你的個人房屋、共用房屋、公會房屋或公寓\n/li shared → 依設定的偏好前往你的共用房屋\n/li home → 前往你的個人房屋，別名：/li home|house|private\n/li fc → 前往你的公會房屋，別名：/li fc|free|company|free company\n/li apt → 前往你的公寓，別名：/li apt|apartment\n/li ws → 前往你的公會工坊，別名：/li ws|workshop\n\n/li <district> <ward> <plot> → 前往目前 World 的指定土地\n/li <world> <district> <ward> <plot> → 前往指定 World 的指定土地\n範例：/li lavender 1 30, /li goblet 1 30, /li mist 1 30\n\n-- 大國防聯軍 --\n\n/li gc → 前往你的大國防聯軍，別名：/li gc|hcc\n/li gc <grandcompany> → 前往指定的大國防聯軍，別名：/li gc|hcc <grandcompany>\n/li gcc → 前往你的大國防聯軍所在城市的公會儲物箱，別名：/li gc|hcc\n/li gcc <grandcompany> → 前往指定大國防聯軍所在城市的公會儲物箱，別名：/li gc|hcc <grandcompany>\n使用「hc」或「hcc」取代「gc」或「gcc」會先移動到你的原始 World\n\n-- 其他 --\n\n/li cosmic → 前往宇宙探索區域，別名：/li cosmic|moon|ardorum\n/li island → 前往開拓無人島\n/li firmament → - 前往蒼天街\n/li w → 開啟 World 移動視窗，別名：/li w|world|open|select\n/lifestream → 開啟插件設定 	wrapped at use: Lifestream/GUI/MainGui.cs:23; glossary: shared estate=共用房屋
 cf88eeaa44	Lifestream/Lang.cs	63	parser	-	\\[.*?\\]			
 71fafdca22	Lifestream/Lang.cs	63	parser	-				
 7836532465	Lifestream/Lang.cs	66	parser	-	Move to the company workshop	Company Workshop=公會工坊#Addon:2122:0		
@@ -1145,9 +1145,9 @@ f016ca8bf7	Lifestream/Lang.cs	66	parser	-	地下工房に移動する
 72b903bf51	Lifestream/Lang.cs	66	parser	-	Die Gesellschaftswerkstätte betreten			
 79b13df049	Lifestream/Lang.cs	66	parser	-	Aller dans l'atelier de compagnie			
 dc9573952e	Lifestream/Lang.cs	66	parser	-	지하공방으로 이동			
-8f60d0711c	Lifestream/Lang.cs	70	translate	P1	New Gridania	New Gridania=格里達尼亞新街#PlaceName:52:0	格里達尼亞新街	
-f78d33704f	Lifestream/Lang.cs	71	translate	P1	Ul'Dah - Steps of Thal	Ul'dah - Steps of Thal=烏爾達哈來生回廊#PlaceName:41:0	烏爾達哈來生回廊	
-c29d65532a	Lifestream/Lang.cs	72	translate	P1	Limsa Lominsa Lower Decks (not recommended)	Limsa Lominsa Lower Decks=利姆薩・羅敏薩下層甲板#PlaceName:29:0	利姆薩・羅敏薩下層甲板（不建議）	
+8f60d0711c	Lifestream/Lang.cs	70	translate	P1	New Gridania	New Gridania=格里達尼亞新街#PlaceName:52:0	格里達尼亞新街	wrapped at use: Lifestream/GUI/UISettings.cs:38
+f78d33704f	Lifestream/Lang.cs	71	translate	P1	Ul'Dah - Steps of Thal	Ul'dah - Steps of Thal=烏爾達哈來生回廊#PlaceName:41:0	烏爾達哈來生回廊	wrapped at use: Lifestream/GUI/UISettings.cs:38
+c29d65532a	Lifestream/Lang.cs	72	translate	P1	Limsa Lominsa Lower Decks (not recommended)	Limsa Lominsa Lower Decks=利姆薩・羅敏薩下層甲板#PlaceName:29:0	利姆薩・羅敏薩下層甲板（不建議）	wrapped at use: Lifestream/GUI/UISettings.cs:38
 ff4cd6b528	Lifestream/Lang.cs	77	preserve	-				
 f7af7c618f	Lifestream/Lang.cs	78	preserve	-				
 d322ac00f3	Lifestream/Lang.cs	81	parser	-	Logging in with	Logging=採伐#Addon:4842:0		
@@ -1830,7 +1830,7 @@ ed6a20c2b5	Lifestream/Tasks/Shortcuts/TaskISShortcut.cs	137	internal-id	-	Master
 d38fca72af	Lifestream/Tasks/Shortcuts/TaskPropertyShortcut.cs	53	internal-id	-	Wait until interactable/in home world/screen ready	Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0		
 c98744d917	Lifestream/Tasks/Shortcuts/TaskPropertyShortcut.cs	75	translate	P0	Could not find private house		找不到個人房屋	
 bd45c79f9e	Lifestream/Tasks/Shortcuts/TaskPropertyShortcut.cs	86	translate	P0	Could not find free company house	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	找不到公會房屋	
-4bf4b04f6d	Lifestream/Tasks/Shortcuts/TaskPropertyShortcut.cs	99	translate	P0	Could not find shared estate		找不到共用房屋	glossary: shared estate=共用房屋
+4bf4b04f6d	Lifestream/Tasks/Shortcuts/TaskPropertyShortcut.cs	99	translate	P0	Could not find shared estate	shared estate=共用房屋#glossary	找不到共用房屋	glossary: shared estate=共用房屋
 5d42111ffc	Lifestream/Tasks/Shortcuts/TaskPropertyShortcut.cs	110	translate	P0	Could not find apartment		找不到公寓	
 058bd338b4	Lifestream/Tasks/Shortcuts/TaskPropertyShortcut.cs	117	preserve	-	ReturnToHomeTask			
 7dd35f4e54	Lifestream/Tasks/Shortcuts/TaskPropertyShortcut.cs	157	log	-	id={0}, data={1}, mode={2}, cnt={3}			

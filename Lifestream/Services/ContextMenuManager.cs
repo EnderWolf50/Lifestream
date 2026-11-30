@@ -54,7 +54,7 @@ public unsafe class ContextMenuManager : IDisposable
     {
         var ret = new MenuItem()
         {
-            Name = "To Home World",
+            Name = Loc.T("To Home World"),
             Prefix = (SeIconChar)'',
             OnClicked = (args) =>
             {

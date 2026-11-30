@@ -422,7 +422,7 @@ internal static unsafe class DCChange
                     onFailure();
                 });
                 PluginLog.Warning($"Data center visit failed");
-                addon->PromptText->SetText(addon->PromptText->GetText() + "\nLifestream will retry lobby command.");
+                addon->PromptText->SetText(addon->PromptText->GetText() + Loc.T("\nLifestream will retry lobby command."));
                 return true;
             }
         }

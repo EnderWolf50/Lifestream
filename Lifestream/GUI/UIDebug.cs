@@ -43,11 +43,11 @@ internal static unsafe class UIDebug
     {
         ImGuiEx.EzTabBar("debug",
             InternalLog.ImGuiTab(),
-            ("Data editor", Editor, null, true),
-            ("Housing data", Housing, null, true),
+            (Loc.T("Data editor"), Editor, null, true),
+            (Loc.T("Housing data"), Housing, null, true),
             ("AtkReader", Reader, null, true),
-            ("Debug", Debug, null, true),
-            ("Multipath", TabMultipath.Draw, null, true)
+            (Loc.T("Debug"), Debug, null, true),
+            (Loc.T("Multipath"), TabMultipath.Draw, null, true)
             );
     }
 
@@ -72,7 +72,7 @@ internal static unsafe class UIDebug
         {
             if(ImGui.Begin($"Lifestream Edit Path"))
             {
-                if(ImGui.Button("Finish"))
+                if(ImGui.Button(Loc.T("Finish")))
                 {
                     Svc.Framework.RunOnFrameworkThread(() =>
                     {
@@ -87,13 +87,13 @@ internal static unsafe class UIDebug
             }
             ImGui.End();
         }
-        if(ImGui.Button("Load from config folder"))
+        if(ImGui.Button(Loc.T("Load from config folder")))
         {
             var d = EzConfig.LoadConfiguration<HousingData>("GeneratedHousingData.json", true);
             if(d != null) S.Data.ResidentialAethernet.HousingData = d;
         }
         var data = S.Data.ResidentialAethernet.HousingData.Data;
-        if(ImGui.CollapsingHeader("Autotest"))
+        if(ImGui.CollapsingHeader(Loc.T("Autotest")))
         {
             if(DoAutotest)
             {
@@ -116,10 +116,10 @@ internal static unsafe class UIDebug
                     }
                 }
             }
-            ImGui.Checkbox("Autotest active", ref DoAutotest);
-            ImGuiEx.EnumCombo("Autotest aetheryte", ref AutotestKind);
-            ImGui.InputInt("Autotest ward", ref AutotestWard);
-            ImGui.InputInt("Autotest current plot", ref AutotestPlot);
+            ImGui.Checkbox(Loc.T("Autotest active"), ref DoAutotest);
+            ImGuiEx.EnumCombo(Loc.T("Autotest aetheryte"), ref AutotestKind);
+            ImGui.InputInt(Loc.T("Autotest ward"), ref AutotestWard);
+            ImGui.InputInt(Loc.T("Autotest current plot"), ref AutotestPlot);
             if(DoAutotest && EzThrottler.Throttle("StuckAutocheck", 1000))
             {
                 if(P.FollowPath.Waypoints.Count > 0)
@@ -146,11 +146,11 @@ internal static unsafe class UIDebug
         }
         if(data.TryGetValue(P.Territory, out var plots))
         {
-            if(ImGui.CollapsingHeader("Control"))
+            if(ImGui.CollapsingHeader(Loc.T("Control")))
             {
-                ImGui.Checkbox($"Show pathes", ref ShowPathes);
+                ImGui.Checkbox(Loc.T($"Show pathes"), ref ShowPathes);
                 ImGui.SameLine();
-                ImGui.Checkbox("Show first point", ref ShowFirstPoint);
+                ImGui.Checkbox(Loc.T("Show first point"), ref ShowFirstPoint);
                 if(ShowPathes)
                 {
                     var aetheryte = S.Data.ResidentialAethernet.ActiveAetheryte ?? S.Data.ResidentialAethernet.GetFromIGameObject(Svc.Targets.Target);
@@ -167,16 +167,16 @@ internal static unsafe class UIDebug
                 }
                 var curPlot = HousingManager.Instance()->GetCurrentPlot();
                 if(curPlot != -1) LastPlot = curPlot;
-                ImGuiEx.Text($"Plot: {curPlot + 1}");
+                ImGuiEx.Text(Loc.F("Plot: {0}", curPlot + 1));
                 ImGui.SetNextItemWidth(150f.Scale());
-                ImGui.InputInt($"Resize", ref Resize);
+                ImGui.InputInt(Loc.T($"Resize"), ref Resize);
                 ImGui.SameLine();
-                if(ImGui.Button("Resize arrays"))
+                if(ImGui.Button(Loc.T("Resize arrays")))
                 {
                     while(plots.Count > Resize) plots.RemoveAt(plots.Count - 1);
                     while(plots.Count < Resize) plots.Add(new());
                 }
-                if(ImGui.Button("Begin path calculation"))
+                if(ImGui.Button(Loc.T("Begin path calculation")))
                 {
                     Chat.ExecuteCommand("/clearlog");
                     var aetheryte = S.Data.ResidentialAethernet.ActiveAetheryte ?? S.Data.ResidentialAethernet.GetFromIGameObject(Svc.Targets.Target);
@@ -205,7 +205,7 @@ internal static unsafe class UIDebug
                         P.TaskManager.Enqueue(() => P.NotificationMasterApi.DisplayTrayNotification("Path Completed"));
                     }
                 }
-                if(ImGui.Button($"For plot {LastPlot + 1}"))
+                if(ImGui.Button(Loc.F("For plot {0}", LastPlot + 1)))
                 {
                     doCurPlot = true;
                 }
@@ -216,19 +216,19 @@ internal static unsafe class UIDebug
                 var index = i;
                 var plot = plots[i];
                 entries.Add(
-                    new("Num", () => ImGuiEx.Text($"{index + 1}")),
-                    new("Front", () => ImGuiEx.Text($"{plot.Front}")),
-                    new("Aethernet", () => ImGuiEx.Text($"{Svc.Data.GetExcelSheet<HousingAethernet>().GetRowOrDefault(plot.AethernetID)?.PlaceName.ValueNullable?.Name ?? plot.AethernetID.ToString()}")),
-                    new("Edit", () =>
+                    new(Loc.T("Num"), () => ImGuiEx.Text($"{index + 1}")),
+                    new(Loc.T("Front"), () => ImGuiEx.Text($"{plot.Front}")),
+                    new(Loc.T("Aethernet"), () => ImGuiEx.Text($"{Svc.Data.GetExcelSheet<HousingAethernet>().GetRowOrDefault(plot.AethernetID)?.PlaceName.ValueNullable?.Name ?? plot.AethernetID.ToString()}")),
+                    new(Loc.T("Edit"), () =>
                     {
-                        if(ImGui.Button($"Edit{index + 1}"))
+                        if(ImGui.Button(Loc.F("Edit{0}", index + 1)))
                         {
                             CurrentPath = plots[index].Path;
                         }
                     }),
-                    new("Action", () =>
+                    new(Loc.T("Action"), () =>
                     {
-                        if(ImGui.Button($"Set{index + 1}") || (doCurPlot && index == LastPlot))
+                        if(ImGui.Button(Loc.F("Set{0}", index + 1)) || (doCurPlot && index == LastPlot))
                         {
                             LastPlot = -1;
                             doCurPlot = false;
@@ -268,9 +268,9 @@ internal static unsafe class UIDebug
                             });
                         }
                     }),
-                    new("Path", () =>
+                    new(Loc.T("Path"), () =>
                     {
-                        ImGuiEx.Text($"Points: {plot.Path.Count}, Distance: {Utils.CalculatePathDistance([Player.Object.Position, .. plot.Path])}");
+                        ImGuiEx.Text(Loc.F("Points: {0}, Distance: {1}", plot.Path.Count, Utils.CalculatePathDistance([Player.Object.Position, .. plot.Path])));
                         if(ImGui.IsItemHovered())
                         {
                             S.Ipc.SplatoonManager.RenderPath(plot.Path);
@@ -286,7 +286,7 @@ internal static unsafe class UIDebug
         }
         else
         {
-            if(ImGui.Button($"Create data for {ExcelTerritoryHelper.GetName(P.Territory)}"))
+            if(ImGui.Button(Loc.F("Create data for {0}", ExcelTerritoryHelper.GetName(P.Territory))))
             {
                 data[P.Territory] = [];
             }
@@ -299,8 +299,8 @@ internal static unsafe class UIDebug
             if(TryGetAddonByName<AtkUnitBase>("LobbyDKTWorldList", out var addon) && IsAddonReady(addon))
             {
                 var r = new ReaderLobbyDKTWorldList(addon);
-                ImGuiEx.Text($"Source: {r.Source}");
-                ImGuiEx.Text($"Destination: {r.Destination}");
+                ImGuiEx.Text(Loc.F("Source: {0}", r.Source));
+                ImGuiEx.Text(Loc.F("Destination: {0}", r.Destination));
                 foreach(var dc in r.Regions)
                 {
                     ImGuiEx.Text($"  {dc.RegionTitle}");
@@ -341,23 +341,23 @@ internal static unsafe class UIDebug
 
     private static void Debug()
     {
-        if(ImGui.CollapsingHeader("Image test"))
+        if(ImGui.CollapsingHeader(Loc.T("Image test")))
         {
             if(ThreadLoadImageHandler.TryGetTextureWrap("https://github.com/FFXIV-CombatReborn/RotationSolverReborn/blob/main/Images/Logo.png?raw=true", out var tex))
             {
                 ImGui.Image(tex.Handle, new(-1));
             }
         }
-        if(ImGui.CollapsingHeader("IPC test - travel from chara select screen"))
+        if(ImGui.CollapsingHeader(Loc.T("IPC test - travel from chara select screen")))
         {
             ref var name = ref Ref<string>.Get("name");
             ref var world = ref Ref<string>.Get("world");
             ref var dest = ref Ref<string>.Get("dest");
             ref var nologin = ref Ref<bool>.Get("nologin");
-            ImGui.InputText("Chara name", ref name, 100);
-            ImGui.InputText("Chara world", ref world, 100);
-            ImGui.InputText("Destination", ref dest, 100);
-            ImGui.Checkbox("No login", ref nologin);
+            ImGui.InputText(Loc.T("Chara name"), ref name, 100);
+            ImGui.InputText(Loc.T("Chara world"), ref world, 100);
+            ImGui.InputText(Loc.T("Destination"), ref dest, 100);
+            ImGui.Checkbox(Loc.T("No login"), ref nologin);
             ImGuiEx.Text($"CanInitiateTravelFromCharaSelectList: {S.Ipc.IPCProvider.CanInitiateTravelFromCharaSelectList()}");
             ImGuiEx.Text($"CanAutoLogin: {S.Ipc.IPCProvider.CanAutoLogin()}");
             if(ImGui.Button("ConnectAndOpenCharaSelect")) DuoLog.Information($"{S.Ipc.IPCProvider.ConnectAndOpenCharaSelect(name, world)}");
@@ -382,21 +382,21 @@ internal static unsafe class UIDebug
                 ImGui.Unindent();
             }
         }
-        if(ImGui.CollapsingHeader("Agent Map debug"))
+        if(ImGui.CollapsingHeader(Loc.T("Agent Map debug")))
         {
             if(TryGetAddonByName<AddonAreaMap>("AreaMap", out var addon))
             {
-                ImGuiEx.Text($"{addon->HoveredCoords} - press ctrl to copy");
+                ImGuiEx.Text(Loc.F("{0} - press ctrl to copy", addon->HoveredCoords));
                 if(ImGuiEx.Ctrl && EzThrottler.Throttle("Copy") && !CSFramework.Instance()->WindowInactive)
                 {
                     Copy($", new({addon->HoveredCoords.X}f, {addon->HoveredCoords.Y}f)");
                 }
             }
         }
-        if(ImGui.CollapsingHeader("IPC debug"))
+        if(ImGui.CollapsingHeader(Loc.T("IPC debug")))
         {
             ref var id = ref Ref<int>.Get("aetheryteId");
-            ImGui.InputInt("aetheryte id", ref id);
+            ImGui.InputInt(Loc.T("aetheryte id"), ref id);
             if(ImGui.Button("AethernetTeleportById")) DuoLog.Information($"{S.Ipc.IPCProvider.AethernetTeleportById((uint)id)}");
             if(ImGui.Button("HousingAethernetTeleportById")) DuoLog.Information($"{S.Ipc.IPCProvider.HousingAethernetTeleportById((uint)id)}");
             if(ImGui.Button("AethernetTeleportByPlaceNameId")) DuoLog.Information($"{S.Ipc.IPCProvider.AethernetTeleportByPlaceNameId((uint)id)}");
@@ -404,16 +404,16 @@ internal static unsafe class UIDebug
             if(ImGui.Button("GetActiveAetheryte")) DuoLog.Information($"{S.Ipc.IPCProvider.GetActiveAetheryte()}");
             if(ImGui.Button("GetActiveResidentialAetheryte")) DuoLog.Information($"{S.Ipc.IPCProvider.GetActiveResidentialAetheryte()}");
         }
-        ImGuiEx.Text($"Active aetheryte: {P.ActiveAetheryte}");
-        if(ImGui.CollapsingHeader("Chat"))
+        ImGuiEx.Text(Loc.F("Active aetheryte: {0}", P.ActiveAetheryte));
+        if(ImGui.CollapsingHeader(Loc.T("Chat")))
         {
-            if(ImGui.Button("Send message (echo)")) Chat.ExecuteCommand($"/e Test test test {Random.Shared.Next()}");
-            if(ImGui.Button("Send message (current channel)")) Chat.SendMessage($"Password: {Random.Shared.Next()}");
-            if(ImGui.Button("Use sprint")) Chat.ExecuteAction(3);
-            if(ImGui.Button("Use jump")) Chat.ExecuteGeneralAction(2);
+            if(ImGui.Button(Loc.T("Send message (echo)"))) Chat.ExecuteCommand($"/e Test test test {Random.Shared.Next()}");
+            if(ImGui.Button(Loc.T("Send message (current channel)"))) Chat.SendMessage($"Password: {Random.Shared.Next()}");
+            if(ImGui.Button(Loc.T("Use sprint"))) Chat.ExecuteAction(3);
+            if(ImGui.Button(Loc.T("Use jump"))) Chat.ExecuteGeneralAction(2);
             try
             {
-                if(ImGui.Button("Try invalid string")) Chat.ExecuteCommand("/e \u000012345");
+                if(ImGui.Button(Loc.T("Try invalid string"))) Chat.ExecuteCommand("/e \u000012345");
             }
             catch(Exception e)
             {
@@ -447,7 +447,7 @@ internal static unsafe class UIDebug
                     Destination {r.Destination}
                     SelectedDataCenter {r.SelectedDataCenter}
                     """);
-                ImGuiEx.Text($"Regions:");
+                ImGuiEx.Text(Loc.T($"Regions:"));
                 ImGui.Indent();
                 foreach(var region in r.Regions)
                 {
@@ -465,7 +465,7 @@ internal static unsafe class UIDebug
                     }
                 }
                 ImGui.Separator();
-                ImGuiEx.Text($"Worlds: {r.GetNumWorlds()}");
+                ImGuiEx.Text(Loc.F("Worlds: {0}", r.GetNumWorlds()));
                 ImGui.Indent();
                 foreach(var x in r.Worlds)
                 {
@@ -475,7 +475,7 @@ internal static unsafe class UIDebug
                 ImGui.Unindent();
             }
         }
-        if(ImGui.CollapsingHeader("Context"))
+        if(ImGui.CollapsingHeader(Loc.T("Context")))
         {
             if(TryGetAddonMaster<AddonMaster.ContextMenu>(out var m))
             {
@@ -495,9 +495,9 @@ internal static unsafe class UIDebug
                 }
             }
         }
-        if(ImGui.CollapsingHeader("Custom aethernet"))
+        if(ImGui.CollapsingHeader(Loc.T("Custom aethernet")))
         {
-            if(ImGui.Button("Copy target") && Svc.Targets.Target != null)
+            if(ImGui.Button(Loc.T("Copy target")) && Svc.Targets.Target != null)
             {
                 var pname = TerritoryInfo.Instance()->AreaPlaceNameId;
                 var pname2 = TerritoryInfo.Instance()->SubAreaPlaceNameId;
@@ -505,11 +505,11 @@ internal static unsafe class UIDebug
                     new(new({Svc.Targets.Target.Position.X:F1}f, {Svc.Targets.Target.Position.Z:F1}f), {P.Territory}, GetPlaceName({pname}), Base), //{Svc.Data.GetExcelSheet<PlaceName>().GetRowOrDefault(pname)?.Name.GetText()} ({pname}), {Svc.Data.GetExcelSheet<PlaceName>().GetRowOrDefault(pname2)?.Name.GetText()} ({pname2}), 
                     """);
             }
-            ImGuiEx.Text($"Active: {S.Data.CustomAethernet.ActiveAetheryte}");
-            ImGuiEx.Text($"Valid: {Utils.GetValidAetheryte()}");
+            ImGuiEx.Text(Loc.F("Active: {0}", S.Data.CustomAethernet.ActiveAetheryte));
+            ImGuiEx.Text(Loc.F("Valid: {0}", Utils.GetValidAetheryte()));
             if(Utils.GetValidAetheryte() != null) ImGuiEx.Text($"FromIGameObject: {S.Data.CustomAethernet.GetFromIGameObject(Utils.GetValidAetheryte())}");
         }
-        if(ImGui.Button("Get file list")) Utils.ReadClipboardFiles();
+        if(ImGui.Button(Loc.T("Get file list"))) Utils.ReadClipboardFiles();
         if(ImGui.Button("Open PF self"))
         {
             S.Memory.OpenPartyFinderInfoDetour(AgentModule.Instance()->GetAgentByInternalId(AgentId.LookingForGroup), Player.CID);
@@ -524,7 +524,7 @@ internal static unsafe class UIDebug
                 }
             }
         }
-        if(ImGui.CollapsingHeader("Curcular movelemt"))
+        if(ImGui.CollapsingHeader(Loc.T("Curcular movelemt")))
         {
             ImGuiEx.Text($"{MathHelper.IsPointPerpendicularToLineSegment(Player.Position.ToVector2(), new(-135f, -85f), new(-125.000f, -80f))}");
             ImGuiEx.Text($"{MathHelper.FindClosestPointOnLine(Player.Position.ToVector2(), new(-135f, -85f), new(-125.000f, -80f))}");
@@ -538,7 +538,7 @@ internal static unsafe class UIDebug
             ref var lim1 = ref Ref<float>.Get("lim1");
             ref var lim2 = ref Ref<float>.Get("lim2");
             ref var auto = ref Ref<bool>.Get("autocalc");
-            if(ImGui.Button("Import"))
+            if(ImGui.Button(Loc.T("Import")))
             {
                 try
                 {
@@ -555,17 +555,17 @@ internal static unsafe class UIDebug
                     e.LogDuo();
                 }
             }
-            if(ImGui.Button("Set target")) target = Svc.Targets.Target?.Position ?? default;
+            if(ImGui.Button(Loc.T("Set target"))) target = Svc.Targets.Target?.Position ?? default;
             ImGui.SameLine();
             ImGuiEx.Text($"{target}");
-            if(ImGui.Button("Set exit")) exit = Player.Position;
+            if(ImGui.Button(Loc.T("Set exit"))) exit = Player.Position;
             ImGui.SameLine();
             ImGuiEx.Text($"{exit}");
-            ImGui.InputFloat("Precision", ref prec);
-            ImGui.InputInt("Tolerance", ref tol);
+            ImGui.InputFloat(Loc.T("Precision"), ref prec);
+            ImGui.InputInt(Loc.T("Tolerance"), ref tol);
             ImGui.InputFloat("Limit1", ref lim1);
             ImGui.InputFloat("Limit2", ref lim2);
-            if(ImGui.Button("Calculate") || (auto && EzThrottler.Throttle("AutoRec", 100)))
+            if(ImGui.Button(Loc.T("Calculate")) || (auto && EzThrottler.Throttle("AutoRec", 100)))
             {
                 (float, float)? lmt = lim2 > lim1 ? (lim1, lim2) : null;
                 list = MathHelper.CalculateCircularMovement(target, Player.Position, exit, out listList, prec, tol, lmt);
@@ -574,14 +574,14 @@ internal static unsafe class UIDebug
             ImGui.Checkbox("AutoCalc", ref auto);
             if(list != null)
             {
-                ImGuiEx.Text($"List: {list.Print()}");
+                ImGuiEx.Text(Loc.F("List: {0}", list.Print()));
                 S.Ipc.SplatoonManager.RenderPath(list, false, true);
             }
             if(listList != null)
             {
                 foreach(var x in listList)
                 {
-                    ImGuiEx.Text($"Candidate: {x.Print()}");
+                    ImGuiEx.Text(Loc.F("Candidate: {0}", x.Print()));
                     if(ImGui.IsItemHovered())
                     {
                         S.Ipc.SplatoonManager.RenderPath(x, false, true);
@@ -597,7 +597,7 @@ internal static unsafe class UIDebug
                 if(x.Value == null) continue;
                 ImGuiEx.Text($"{x.Value->NameString}");
             }
-            { if(TryGetAddonMaster<AddonMaster._CharaSelectListMenu>(out var m)) ImGuiEx.Text($"Selected chara: {m.Characters.FirstOrDefault(x => x.IsSelected)?.Name}"); }
+            { if(TryGetAddonMaster<AddonMaster._CharaSelectListMenu>(out var m)) ImGuiEx.Text(Loc.F("Selected chara: {0}", m.Characters.FirstOrDefault(x => x.IsSelected)?.Name)); }
         }
         ImGui.Checkbox("DisableHousePathData", ref P.DisableHousePathData);
         if(ImGui.CollapsingHeader("HUD"))
@@ -607,7 +607,7 @@ internal static unsafe class UIDebug
             {
                 var marker = hud->MapMarkers[i];
                 var pos = new Vector3(marker.Position.X, marker.Position.Y, marker.Position.Z);
-                ImGuiEx.Text($"Marker {marker.IconId}, pos: {pos:F1}, distance: {Vector3.Distance(Player.Position, pos):f1}");
+                ImGuiEx.Text(Loc.F("Marker {0}, pos: {1:F1}, distance: {2:f1}", marker.IconId, pos, Vector3.Distance(Player.Position, pos)));
                 if(ThreadLoadImageHandler.TryGetIconTextureWrap(marker.IconId, false, out var w))
                 {
                     ImGui.SameLine();
@@ -642,9 +642,9 @@ internal static unsafe class UIDebug
             }
         }
         ImGui.InputText("##copyaddon", ref text, 300);
-        if(ImGui.CollapsingHeader("Misc"))
+        if(ImGui.CollapsingHeader(Loc.T("Misc")))
         {
-            if(ImGui.Button("Switch"))
+            if(ImGui.Button(Loc.T("Switch")))
             {
                 bool Do()
                 {
@@ -664,7 +664,7 @@ internal static unsafe class UIDebug
                 }
             }
         }
-        if(ImGui.CollapsingHeader("Instance"))
+        if(ImGui.CollapsingHeader(Loc.T("Instance")))
         {
             ImGuiEx.Text($"""
                 Max instances: {*S.Memory.MaxInstances}
@@ -672,14 +672,14 @@ internal static unsafe class UIDebug
                 GetInstance: {S.InstanceHandler.GetInstance()}
                 DrawConditions: {S.Gui.Overlay.DrawConditions()}
                 """);
-            if(ImGui.Button("instance data reset")) C.PublicInstances.Clear();
-            if(ImGui.Button("game version reset")) C.GameVersion = "";
+            if(ImGui.Button(Loc.T("instance data reset"))) C.PublicInstances.Clear();
+            if(ImGui.Button(Loc.T("game version reset"))) C.GameVersion = "";
         }
-        ImGuiEx.Text($"Player interactable: {Player.Interactable}");
-        ImGuiEx.Text($"Is moving: {AgentMap.Instance()->IsPlayerMoving}");
+        ImGuiEx.Text(Loc.F("Player interactable: {0}", Player.Interactable));
+        ImGuiEx.Text(Loc.F("Is moving: {0}", AgentMap.Instance()->IsPlayerMoving));
         ImGuiEx.Text($"IsOccupied: {IsOccupied()}");
-        ImGuiEx.Text($"Casting: {Player.Object?.IsCasting}");
-        if(ImGui.CollapsingHeader("Data test"))
+        ImGuiEx.Text(Loc.F("Casting: {0}", Player.Object?.IsCasting));
+        if(ImGui.CollapsingHeader(Loc.T("Data test")))
         {
             foreach(var x in S.Data.DataStore.Aetherytes)
             {
@@ -707,32 +707,32 @@ internal static unsafe class UIDebug
                 }
             }
         }
-        if(ImGui.CollapsingHeader("Lobby test"))
+        if(ImGui.CollapsingHeader(Loc.T("Lobby test")))
         {
-            ImGui.InputText("Chara name", ref CharaName, 100);
+            ImGui.InputText(Loc.T("Chara name"), ref CharaName, 100);
             WorldSelector.Instance.Draw(ref WorldSel);
-            if(ImGui.Button("Select"))
+            if(ImGui.Button(Loc.T("Select")))
             {
                 DCChange.SelectCharacter(CharaName, (uint)WorldSel);
             }
-            if(ImGui.Button("Context"))
+            if(ImGui.Button(Loc.T("Context")))
             {
                 DCChange.OpenContextMenuForChara(CharaName, (uint)WorldSel, (uint)WorldSel);
             }
             var agent = AgentLobby.Instance();
-            ImGuiEx.Text($"Active: {agent->IsAgentActive()}");
+            ImGuiEx.Text(Loc.F("Active: {0}", agent->IsAgentActive()));
             for(var i = 0; i < agent->LobbyData.CharaSelectEntries.Count; i++)
             {
                 var c = agent->LobbyData.CharaSelectEntries[i].Value;
-                ImGuiEx.Text($"Locked: {agent->TemporaryLocked}");
+                ImGuiEx.Text(Loc.F("Locked: {0}", agent->TemporaryLocked));
                 ImGuiEx.Text($"{i}: {c->Name.Read()}/{c->HomeWorldName.Read()}");
             }
         }
-        if(ImGui.CollapsingHeader("Addon test"))
+        if(ImGui.CollapsingHeader(Loc.T("Addon test")))
         {
             if(TryGetAddonByName<AddonSelectString>("SelectString", out var addon))
             {
-                ImGuiEx.Text($"Entries: {addon->PopupMenu.PopupMenu.EntryCount}");
+                ImGuiEx.Text(Loc.F("Entries: {0}", addon->PopupMenu.PopupMenu.EntryCount));
                 foreach(var entry in new AddonMaster.SelectString(addon).Entries)
                 {
                     ImGuiEx.Text($"{entry.Text}");
@@ -743,17 +743,17 @@ internal static unsafe class UIDebug
                 }
             }
         }
-        if(ImGui.Button("Refresh color"))
+        if(ImGui.Button(Loc.T("Refresh color")))
         {
             DalamudReflector.GetService("Dalamud.Plugin.Ipc.Internal.DataShare").GetFoP<System.Collections.IDictionary>("caches").Remove("ECommonsPatreonBannerRandomColor");
             ((System.Collections.IDictionary)typeof(EzSharedData).GetFieldPropertyUnion("Cache", ReflectionHelper.AllFlags).GetValue(null)).Remove("ECommonsPatreonBannerRandomColor");
         }
-        if(ImGui.CollapsingHeader("Render"))
+        if(ImGui.CollapsingHeader(Loc.T("Render")))
         {
 
-            if(ImGui.Button("Save")) Svc.Data.GetFile("ui/uld/Teleport_hr1.tex").SaveFile("d:\\file.tex");
+            if(ImGui.Button(Loc.T("Save"))) Svc.Data.GetFile("ui/uld/Teleport_hr1.tex").SaveFile("d:\\file.tex");
         }
-        if(ImGui.CollapsingHeader("Housing manager"))
+        if(ImGui.CollapsingHeader(Loc.T("Housing manager")))
         {
             var h = HousingManager.Instance();
             if(h == null)
@@ -762,16 +762,16 @@ internal static unsafe class UIDebug
             }
             else
             {
-                ImGuiEx.Text($"Ward: {h->GetCurrentWard()}");
-                ImGuiEx.Text($"Plot: {h->GetCurrentPlot()}");
-                ImGuiEx.Text($"Division: {h->GetCurrentDivision()}");
+                ImGuiEx.Text(Loc.F("Ward: {0}", h->GetCurrentWard()));
+                ImGuiEx.Text(Loc.F("Plot: {0}", h->GetCurrentPlot()));
+                ImGuiEx.Text(Loc.F("Division: {0}", h->GetCurrentDivision()));
             }
         }
-        if(ImGui.CollapsingHeader("Path"))
+        if(ImGui.CollapsingHeader(Loc.T("Path")))
         {
-            if(ImGui.Button("Add")) DebugPath.Add(Player.Object.Position);
+            if(ImGui.Button(Loc.T("Add"))) DebugPath.Add(Player.Object.Position);
             //if (ImGui.Button("Go")) P.FollowPath.Waypoints.AddRange(Enumerable.Reverse(DebugPath));
-            if(ImGui.Button("Copy")) Copy($"new Vector3({Player.Object.Position.X}f, {Player.Object.Position.Y}f, {Player.Object.Position.Z}f);");
+            if(ImGui.Button(Loc.T("Copy"))) Copy($"new Vector3({Player.Object.Position.X}f, {Player.Object.Position.Y}f, {Player.Object.Position.Z}f);");
             for(var i = 0; i < DebugPath.Count; i++)
             {
                 ImGuiEx.Text($"{DebugPath[i]}");
@@ -784,21 +784,21 @@ internal static unsafe class UIDebug
         }
         if(ImGui.CollapsingHeader("TPW"))
         {
-            ImGui.InputText("World", ref World, 100);
+            ImGui.InputText(Loc.T("World"), ref World, 100);
             ImGuiEx.EnumCombo("Resi", ref ResiA);
-            ImGui.InputInt("Ward", ref Ward);
-            if(ImGui.Button("Go"))
+            ImGui.InputInt(Loc.T("Ward"), ref Ward);
+            if(ImGui.Button(Loc.T("Go")))
             {
                 TaskTpAndGoToWard.Enqueue(World, ResiA, Ward, 1, false, false);
             }
         }
-        if(ImGui.CollapsingHeader("State"))
+        if(ImGui.CollapsingHeader(Loc.T("State")))
         {
             ImGuiEx.Text($"CanUseAetheryte = {Utils.CanUseAetheryte()}");
             ImGuiEx.Text($"ResidentialAethernet.ActiveAetheryte = {S.Data.ResidentialAethernet.ActiveAetheryte}");
             ImGuiEx.Text($"GetValidAetheryte = {Utils.GetValidAetheryte()}");
         }
-        if(ImGui.CollapsingHeader("Housing aethernet"))
+        if(ImGui.CollapsingHeader(Loc.T("Housing aethernet")))
         {
             foreach(var x in S.Data.ResidentialAethernet.ZoneInfo)
             {
@@ -814,7 +814,7 @@ internal static unsafe class UIDebug
         }
         if(ImGui.CollapsingHeader("DCV"))
         {
-            if(ImGui.Button("Unlock all worlds")) UnlockAllWorlds();
+            if(ImGui.Button(Loc.T("Unlock all worlds"))) UnlockAllWorlds();
             if(ImGui.Button("Enable AtkComponentTreeList_vf31Hook hook"))
             {
                 S.Memory.AtkComponentTreeList_vf31Hook.Enable();
@@ -832,7 +832,7 @@ internal static unsafe class UIDebug
             if(ImGui.Button($"{nameof(DCChange.TitleScreenClickStart)}")) PluginLog.Information($"{DCChange.TitleScreenClickStart()}");
             //if (ImGui.Button($"{nameof(DCChange.OpenContextMenuForChara)}")) PluginLog.Information($"{DCChange.OpenContextMenuForChara(str)}");
             ImGui.SameLine();
-            ImGui.InputText($"Chara name", ref str, 100);
+            ImGui.InputText(Loc.T($"Chara name"), ref str, 100);
             if(ImGui.Button($"{nameof(DCChange.SelectVisitAnotherDC)}")) PluginLog.Information($"{DCChange.SelectVisitAnotherDC()}");
             if(ImGui.Button($"{nameof(DCChange.SelectTargetDataCenter)}")) PluginLog.Information($"{DCChange.SelectTargetDataCenter(str2)}");
             ImGui.SameLine();
@@ -845,17 +845,17 @@ internal static unsafe class UIDebug
             if(ImGui.Button($"{nameof(DCChange.SelectOk)}")) PluginLog.Information($"{DCChange.SelectOk()}");
             if(ImGui.Button($"{nameof(DCChange.ConfirmDcVisitIntention)}")) PluginLog.Information($"{DCChange.ConfirmDcVisitIntention()}");
             if(ImGui.Button($"{nameof(DCChange.SelectYesLogin)}")) PluginLog.Information($"{DCChange.SelectYesLogin()}");
-            ImGui.InputInt("Index", ref index);
-            if(ImGui.Button("Open context menu"))
+            ImGui.InputInt(Loc.T("Index"), ref index);
+            if(ImGui.Button(Loc.T("Open context menu")))
             {
                 if(TryGetAddonByName<AtkUnitBase>("_CharaSelectListMenu", out var addon) && IsAddonReady(addon))
                 {
                     Callback.Fire(addon, false, (int)17, (int)1, (int)index);
                 }
             }
-            ImGuiEx.TextWrapped($"Names: {Utils.GetCharacterNames().Print()}");
+            ImGuiEx.TextWrapped(Loc.F("Names: {0}", Utils.GetCharacterNames().Print()));
         }
-        if(ImGui.CollapsingHeader("Throttle"))
+        if(ImGui.CollapsingHeader(Loc.T("Throttle")))
         {
             EzThrottler.ImGuiPrintDebugInfo();
             FrameThrottler.ImGuiPrintDebugInfo();
@@ -887,7 +887,7 @@ internal static unsafe class UIDebug
     private static void Editor()
     {
         var bsize = ImGuiHelpers.GetButtonSize("A") with { X = 280 };
-        if(ImGui.Button("Save"))
+        if(ImGui.Button(Loc.T("Save")))
         {
             ImGui.SetClipboardText(JsonConvert.SerializeObject(S.Data.DataStore.StaticData));
             S.Data.DataStore.StaticData.SaveConfiguration(Path.Combine(Svc.PluginInterface.AssemblyLocation.DirectoryName, S.Data.DataStore.FileName));
@@ -918,7 +918,7 @@ internal static unsafe class UIDebug
                 if(Svc.Targets.Target != null)
                 {
                     ImGui.SameLine();
-                    if(ImGui.Button("Pos##" + x.Key.ID))
+                    if(ImGui.Button(Loc.T("Pos##") + x.Key.ID))
                     {
                         S.Data.DataStore.StaticData.CustomPositions[x.Key.ID] = Svc.Targets.Target.Position;
                         DuoLog.Information($"Written {Svc.Targets.Target.Position} for {x.Key.ID}");
@@ -947,7 +947,7 @@ internal static unsafe class UIDebug
                     if(Svc.Targets.Target != null)
                     {
                         ImGui.SameLine();
-                        if(ImGui.Button("Pos##" + l.ID))
+                        if(ImGui.Button(Loc.T("Pos##") + l.ID))
                         {
                             S.Data.DataStore.StaticData.CustomPositions[l.ID] = Svc.Targets.Target.Position;
                             DuoLog.Information($"Written {Svc.Targets.Target.Position} for {l.ID}");

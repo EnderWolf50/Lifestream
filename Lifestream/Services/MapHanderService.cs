@@ -68,7 +68,7 @@ public unsafe class MapHanderService : IDisposable
                                 {
                                     if(P.ActiveAetheryte.Value.ID == x.ID)
                                     {
-                                        Notify.Error("You are already here!");
+                                        Notify.Error(Loc.T("You are already here!"));
                                     }
                                     else
                                     {
@@ -89,7 +89,7 @@ public unsafe class MapHanderService : IDisposable
                                     {
                                         if(S.Data.ResidentialAethernet.ActiveAetheryte.Value.ID == x.ID)
                                         {
-                                            Notify.Error("You are already here!");
+                                            Notify.Error(Loc.T("You are already here!"));
                                         }
                                         else
                                         {
@@ -111,7 +111,7 @@ public unsafe class MapHanderService : IDisposable
                                     {
                                         if(S.Data.CustomAethernet.ActiveAetheryte.Value.ID == x.ID)
                                         {
-                                            Notify.Error("You are already here!");
+                                            Notify.Error(Loc.T("You are already here!"));
                                         }
                                         else
                                         {

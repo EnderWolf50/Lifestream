@@ -68,12 +68,12 @@ public static unsafe class TaskGCShortcut
     {
         if(P.TaskManager.IsBusy)
         {
-            DuoLog.Error($"Lifestream is busy, could not process request");
+            DuoLog.Error(Loc.T($"Lifestream is busy, could not process request"));
             return;
         }
         if(!Player.Available)
         {
-            DuoLog.Error("Player not available");
+            DuoLog.Error(Loc.T("Player not available"));
             return;
         }
         companyNullable ??= fcgc ? (GrandCompany)InfoProxyFreeCompany.Instance()->GrandCompany : Player.GrandCompany;
@@ -81,22 +81,22 @@ public static unsafe class TaskGCShortcut
         {
             if(Svc.AetheryteList.Any(x => x.AetheryteId == (int)WorldChangeAetheryte.Uldah))
             {
-                DuoLog.Warning($"Grand company not specified and player is unemployed. Teleporting to Immortal Flames.");
+                DuoLog.Warning(Loc.T($"Grand company not specified and player is unemployed. Teleporting to Immortal Flames."));
                 companyNullable = GrandCompany.ImmortalFlames;
             }
             else if(Svc.AetheryteList.Any(x => x.AetheryteId == (int)WorldChangeAetheryte.Gridania))
             {
-                DuoLog.Warning($"Grand company not specified and player is unemployed. Teleporting to Twin Adder.");
+                DuoLog.Warning(Loc.T($"Grand company not specified and player is unemployed. Teleporting to Twin Adder."));
                 companyNullable = GrandCompany.TwinAdder;
             }
             else if(Svc.AetheryteList.Any(x => x.AetheryteId == (int)WorldChangeAetheryte.Limsa))
             {
-                DuoLog.Warning($"Grand company not specified and player is unemployed. Teleporting to Maelstrom.");
+                DuoLog.Warning(Loc.T($"Grand company not specified and player is unemployed. Teleporting to Maelstrom."));
                 companyNullable = GrandCompany.Maelstrom;
             }
             else
             {
-                DuoLog.Error("Grand company not specified, player is unemployed and can not teleport to any destination.");
+                DuoLog.Error(Loc.T("Grand company not specified, player is unemployed and can not teleport to any destination."));
                 return;
             }
         }

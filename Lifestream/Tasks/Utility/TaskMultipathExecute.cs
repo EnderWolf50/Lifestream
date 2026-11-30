@@ -57,7 +57,7 @@ public static unsafe class TaskMultipathExecute
             P.FollowPath.UpdateTimeout(10);
             if(P.FollowPath.Waypoints.Count == 0)
             {
-                P.NotificationMasterApi.DisplayTrayNotification("Multipath completed");
+                P.NotificationMasterApi.DisplayTrayNotification(Loc.T("Multipath completed"));
                 return true;
             }
         }

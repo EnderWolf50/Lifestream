@@ -6,7 +6,7 @@ public class GameCloseWindow : Window
     public int World = 0;
     private WorldSelector WorldSelector = new()
     {
-        EmptyName = "Disabled",
+        EmptyName = Loc.T("Disabled"),
     };
     public GameCloseWindow() : base("Lifestream Scheduler", ImGuiWindowFlags.NoCollapse | ImGuiWindowFlags.NoSavedSettings | ImGuiWindowFlags.AlwaysAutoResize)
     {
@@ -18,13 +18,13 @@ public class GameCloseWindow : Window
     {
         if(World == 0)
         {
-            ImGuiEx.Text("Inactive, select target world");
+            ImGuiEx.Text(Loc.T("Inactive, select target world"));
         }
         else
         {
-            ImGuiEx.Text(EColor.RedBright, "Active");
+            ImGuiEx.Text(EColor.RedBright, Loc.T("Active"));
         }
-        ImGuiEx.Text($"Shutdown game upon arriving to:");
+        ImGuiEx.Text(Loc.T($"Shutdown game upon arriving to:"));
         ImGui.SetNextItemWidth(200f.Scale());
         WorldSelector.Draw(ref World);
     }

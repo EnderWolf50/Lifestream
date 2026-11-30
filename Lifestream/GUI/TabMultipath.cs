@@ -14,7 +14,7 @@ public static class TabMultipath
     public static void Draw()
     {
         if(IsKeyPressed((int)System.Windows.Forms.Keys.LButton)) Cursor = -1;
-        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Plus, "Add"))
+        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Plus, Loc.T("Add")))
         {
             var x = new MultiPath();
             C.MultiPathes.Add(x);
@@ -22,7 +22,7 @@ public static class TabMultipath
             x.Name = x.GUID.ToString();
         }
         ImGui.SameLine();
-        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Paste, "Paste"))
+        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Paste, Loc.T("Paste")))
         {
             Safe(() =>
             {
@@ -52,26 +52,26 @@ public static class TabMultipath
             ImGui.SetNextItemWidth(200f.Scale());
             ImGui.InputText($"##name", ref Selected.Name, 100);
             ImGui.SameLine();
-            if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.FastForward, "Execute", !P.TaskManager.IsBusy && Player.Interactable))
+            if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.FastForward, Loc.T("Execute"), !P.TaskManager.IsBusy && Player.Interactable))
             {
                 TaskMultipathExecute.Enqueue(Selected);
             }
             ImGui.SameLine();
-            if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Trash, "Delete", ImGuiEx.Ctrl))
+            if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Trash, Loc.T("Delete"), ImGuiEx.Ctrl))
             {
                 new TickScheduler(() => C.MultiPathes.Remove(Selected));
                 Selected = null;
             }
-            ImGuiEx.Tooltip("Hold CTRL and click");
+            ImGuiEx.Tooltip(Loc.T("Hold CTRL and click"));
             ImGui.SameLine();
-            if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Copy, "Copy"))
+            if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Copy, Loc.T("Copy")))
             {
                 Copy(EzConfig.DefaultSerializationFactory.Serialize(Selected, false));
             }
             var currentPath = Selected?.Entries.FirstOrDefault(x => x.Territory == P.Territory);
             if(currentPath == null)
             {
-                if(ImGui.Button($"Create for {ExcelTerritoryHelper.GetName(P.Territory)}"))
+                if(ImGui.Button(Loc.F("Create for {0}", ExcelTerritoryHelper.GetName(P.Territory))))
                 {
                     Selected.Entries.Add(new() { Territory = P.Territory });
                 }
@@ -79,7 +79,7 @@ public static class TabMultipath
             else
             {
                 if(!P.TaskManager.IsBusy) S.Ipc.SplatoonManager.RenderPath(currentPath.Points, false);
-                if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Plus, "Add at current position", EditMode))
+                if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Plus, Loc.T("Add at current position"), EditMode))
                 {
                     currentPath.Points.Add(Player.Object.Position);
                 }
@@ -88,7 +88,7 @@ public static class TabMultipath
                     currentPath.Points.Insert(0, Player.Object.Position);
                 }
                 ImGui.SameLine();
-                if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.MousePointer, "Add at cursor", EditMode))
+                if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.MousePointer, Loc.T("Add at cursor"), EditMode))
                 {
                     currentPath.Points.Add(Player.Object.Position);
                     Cursor = currentPath.Points.Count - 1;
@@ -99,9 +99,9 @@ public static class TabMultipath
                     Cursor = 0;
                 }
                 ImGui.SameLine();
-                ImGui.Checkbox("Sprint", ref currentPath.Sprint);
+                ImGui.Checkbox(Loc.T("Sprint"), ref currentPath.Sprint);
                 ImGui.SameLine();
-                ImGui.Checkbox("Edit", ref EditMode);
+                ImGui.Checkbox(Loc.T("Edit"), ref EditMode);
                 if(ImGui.BeginTable("Multipath", 3, ImGuiTableFlags.SizingFixedFit))
                 {
                     ImGui.TableSetupColumn("Sort");
@@ -121,17 +121,17 @@ public static class TabMultipath
 
                         ImGui.TableNextColumn();
 
-                        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.MapPin, "To my pos", EditMode))
+                        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.MapPin, Loc.T("To my pos"), EditMode))
                         {
                             currentPath.Points[i] = Player.Object.Position;
                         }
                         ImGui.SameLine(0, 1);
-                        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.MousePointer, "To cursor", EditMode))
+                        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.MousePointer, Loc.T("To cursor"), EditMode))
                         {
                             Cursor = i;
                         }
                         ImGui.SameLine(0, 1);
-                        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Trash, "Del", ImGuiEx.Ctrl && EditMode))
+                        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Trash, Loc.T("Del"), ImGuiEx.Ctrl && EditMode))
                         {
                             var idx = i;
                             new TickScheduler(() => currentPath.Points.RemoveAt(idx));

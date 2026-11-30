@@ -68,13 +68,13 @@ internal static class TaskTryTpToAethernetDestination
                         {
                             if(!Utils.EnqueueTeleport(targetName, null))
                             {
-                                DuoLog.Error("Destination could not be found");
+                                DuoLog.Error(Loc.T("Destination could not be found"));
                             }
                         });
                     }
                     else
                     {
-                        DuoLog.Error("Destination could not be found");
+                        DuoLog.Error(Loc.T("Destination could not be found"));
                     }
                 }
                 return;
@@ -127,7 +127,7 @@ internal static class TaskTryTpToAethernetDestination
                 {
                     if(a.Name.Contains(targetName, StringComparison.OrdinalIgnoreCase))
                     {
-                        ChatPrinter.Green($"[Lifestream] Destination: {ExcelTerritoryHelper.GetName(x.Key.TerritoryType)} - {a.Name}");
+                        ChatPrinter.Green(Loc.F("[Lifestream] Destination: {0} - {1}", ExcelTerritoryHelper.GetName(x.Key.TerritoryType), a.Name));
                         P.TaskManager.BeginStack();
                         try
                         {
@@ -204,13 +204,13 @@ internal static class TaskTryTpToAethernetDestination
                 {
                     if(!Utils.EnqueueTeleport(targetName, null))
                     {
-                        DuoLog.Error("Destination could not be found");
+                        DuoLog.Error(Loc.T("Destination could not be found"));
                     }
                 });
                 return;
             }
 
-            Notify.Error($"No destination {targetName} found");
+            Notify.Error(Loc.F("No destination {0} found", targetName));
             return;
         }
     }

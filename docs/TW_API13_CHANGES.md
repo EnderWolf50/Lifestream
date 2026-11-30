@@ -18,6 +18,7 @@
 - `Lifestream/Lang.cs` `EnterWorkshop`: adds 移動到公會工坊, the Taiwan workshop door entry (`custom/001/CmnDefHousingPersonalRoomEntrance_00178` row 11). From reference `83077d0`, which replaced 移動到部隊工房 instead; that text is in no Taiwan sheet.
 - `Lifestream/Lang.cs` `GoToWard`: adds 移動到指定社區（查看房屋宣傳標籤）, the Taiwan ward selection entry (`Addon` row 6349). The listed 移動到指定小區（查看房屋宣傳標籤） is in no Taiwan sheet.
 - `Lifestream/Lang.cs` `TravelToMyIsland` and `TravelToYourIsland`: add 前往自己的小島 and 要前往你的小島嗎？, rows 7 and 4 of `custom/007/CtsMjiEntrance_00798`, so `/li island` gets past Baldin.
+- Traditional Chinese (Taiwan) interface: `Lifestream/Loc.cs` (new) and the catalog `Lifestream/Localization/zh-TW.json` (new, embedded through `Lifestream/Lifestream.csproj`), with `Loc.Init` and `Loc.Dispose` in `Lifestream/Lifestream.cs`. The plugin's visible literals across `Lifestream/GUI`, `Lifestream/Data`, `Lifestream/Tasks`, `Lifestream/Services`, `Lifestream/Paissa`, `Lifestream/IPC` and `Lifestream/Utils.cs` go through `Loc.T` / `Loc.F`, which return Chinese only while Dalamud's language is `tw`. The static name tables `TabAddressBook.ResidentialNames`, `TabAddressBook.SortModeNames` and `Lang.WorldChangeAetherytes`, the `/lifestream` help text `Lang.Help` and the suggestion types of `SearchHelperOverlay` stay English in code and are translated where they are drawn, because the address parser, the clipboard address string and the command-description parser read the English. Hard-coded: the manifest `Description` and `Punchline` in `Lifestream/Lifestream.json`. Game terms come from the Taiwan sheets; the inventory is `docs/zh-TW-inventory.tsv`. Strings drawn by the submodules (ECommons, NightmareUI, OtterGui) stay English.
 
 Reference changes not ported:
 
@@ -60,6 +61,7 @@ Pending in the Taiwan client:
 - Relog to a character, including one on 巴哈姆特, and the login confirmation.
 - Map aetheryte clicks, which read `AddonAreaMap` at offset 1968, and the fixed offsets in `Lifestream/Game/InputData.cs`, `Lifestream/Game/UnknownStruct.cs`, `Lifestream/Movement/CameraEx.cs`, `Lifestream/Movement/PlayerMoveControllerFlyInput.cs`, `Lifestream/Services/MapHanderService.cs` and `Lifestream/Utils.cs` (jump flag), which the reference also left unchanged.
 - World pickers that come from NightmareUI's `WorldSelector` (address book, custom alias, house registration, travel block home world) and the per-region rows of the travel block world list: both iterate the four global regions only, so Taiwan worlds may be missing there. Fixing them needs a change in the NightmareUI submodule.
+- With Dalamud's language set to `tw`: the settings window tabs and sections, the address book, house registration, custom alias, travel block and help tabs, the overlay (Firmament button, instance buttons, favorite/hidden popup), the progress overlay, the `/li` chat autocompletion window, chat and notification messages, and the server info bar instance tooltip show Traditional Chinese. After switching Dalamud to English, the same places show the original English.
 
 ## Rebase policy
 

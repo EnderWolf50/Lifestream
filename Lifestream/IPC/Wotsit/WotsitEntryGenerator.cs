@@ -98,7 +98,7 @@ public static class WotsitEntryGenerator
         {
             yield return new WotsitEntry
             {
-                DisplayName = "Open world select window",
+                DisplayName = Loc.T("Open world select window"),
                 SearchString = "open world select window - open travel window",
                 IconId = 55,
                 Callback = () => S.Gui.SelectWorldWindow.IsOpen = true,
@@ -108,7 +108,7 @@ public static class WotsitEntryGenerator
         {
             yield return new WotsitEntry
             {
-                DisplayName = "Auto-teleport to property",
+                DisplayName = Loc.T("Auto-teleport to property"),
                 SearchString = "auto-teleport to property",
                 IconId = 52,
                 Callback = () => TaskPropertyShortcut.Enqueue(TaskPropertyShortcut.PropertyType.Auto),
@@ -118,7 +118,7 @@ public static class WotsitEntryGenerator
         {
             yield return new WotsitEntry
             {
-                DisplayName = "Teleport to your private estate",
+                DisplayName = Loc.T("Teleport to your private estate"),
                 SearchString = "teleport to your private estate - teleport to home",
                 IconId = 52,
                 Callback = () => TaskPropertyShortcut.Enqueue(TaskPropertyShortcut.PropertyType.Home),
@@ -128,7 +128,7 @@ public static class WotsitEntryGenerator
         {
             yield return new WotsitEntry
             {
-                DisplayName = "Teleport to your free company estate",
+                DisplayName = Loc.T("Teleport to your free company estate"),
                 SearchString = "teleport to your free company estate - teleport to fc",
                 IconId = 52,
                 Callback = () => TaskPropertyShortcut.Enqueue(TaskPropertyShortcut.PropertyType.FC),
@@ -138,7 +138,7 @@ public static class WotsitEntryGenerator
         {
             yield return new WotsitEntry
             {
-                DisplayName = "Teleport to your apartment",
+                DisplayName = Loc.T("Teleport to your apartment"),
                 SearchString = "teleport to your apartment",
                 IconId = 52,
                 Callback = () => TaskPropertyShortcut.Enqueue(TaskPropertyShortcut.PropertyType.Apartment),
@@ -149,7 +149,7 @@ public static class WotsitEntryGenerator
             // TODO: each inn could be a separate entry in the future
             yield return new WotsitEntry
             {
-                DisplayName = "Teleport to an inn room",
+                DisplayName = Loc.T("Teleport to an inn room"),
                 SearchString = "teleport to an inn room",
                 IconId = 88,
                 Callback = () => TaskPropertyShortcut.Enqueue(TaskPropertyShortcut.PropertyType.Inn),
@@ -160,14 +160,14 @@ public static class WotsitEntryGenerator
         {
             var (name, icon) = Player.GrandCompany switch
             {
-                GrandCompany.Maelstrom => ("Maelstrom", 60313u),
-                GrandCompany.TwinAdder => ("Twin Adder", 60306u),
-                GrandCompany.ImmortalFlames => ("Immortal Flames", 60305u),
+                GrandCompany.Maelstrom => (Loc.T("Maelstrom"), 60313u),
+                GrandCompany.TwinAdder => (Loc.T("Twin Adder"), 60306u),
+                GrandCompany.ImmortalFlames => (Loc.T("Immortal Flames"), 60305u),
                 _ => throw new NotImplementedException(),
             };
             yield return new WotsitEntry
             {
-                DisplayName = "Teleport to your grand company - " + name,
+                DisplayName = Loc.T("Teleport to your grand company - ") + name,
                 SearchString = name + " - teleport to your grand company headquarters - teleport to gc hq",
                 IconId = icon,
                 Callback = () => TaskGCShortcut.Enqueue(Player.GrandCompany),
@@ -177,7 +177,7 @@ public static class WotsitEntryGenerator
         {
             yield return new WotsitEntry
             {
-                DisplayName = "Teleport to a market board",
+                DisplayName = Loc.T("Teleport to a market board"),
                 SearchString = "teleport to a market board - teleport to mb",
                 IconId = 63,
                 Callback = () => TaskMBShortcut.Enqueue(),
@@ -188,7 +188,7 @@ public static class WotsitEntryGenerator
         {
             yield return new WotsitEntry
             {
-                DisplayName = "Teleport to your island sanctuary",
+                DisplayName = Loc.T("Teleport to your island sanctuary"),
                 SearchString = "teleport to your island sanctuary - teleport to is",
                 IconId = 23,
                 Callback = () => TaskISShortcut.Enqueue(),
@@ -251,7 +251,7 @@ public static class WotsitEntryGenerator
             var searchStr = entry.Name + (!string.IsNullOrEmpty(entry.Alias) && entry.Alias != entry.Name ? " - " + entry.Alias : "");
             yield return new WotsitEntry
             {
-                DisplayName = $"Teleport to address {entry.Name}",
+                DisplayName = Loc.F("Teleport to address {0}", entry.Name),
                 SearchString = searchStr,
                 IconId = 52,
                 Callback = entry.GoTo,
@@ -265,7 +265,7 @@ public static class WotsitEntryGenerator
         {
             yield return new WotsitEntry
             {
-                DisplayName = $"Run alias {alias.Alias}",
+                DisplayName = Loc.F("Run alias {0}", alias.Alias),
                 SearchString = alias.Alias,
                 IconId = 55,
                 Callback = () => alias.Enqueue(),

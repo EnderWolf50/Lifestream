@@ -40,7 +40,7 @@ public static unsafe class TaskPropertyShortcut
     {
         if(P.TaskManager.IsBusy)
         {
-            DuoLog.Error($"Lifestream is busy");
+            DuoLog.Error(Loc.T($"Lifestream is busy"));
             return;
         }
         if(!Player.Available) return;
@@ -72,7 +72,7 @@ public static unsafe class TaskPropertyShortcut
                 }
                 else
                 {
-                    DuoLog.Error("Could not find private house");
+                    DuoLog.Error(Loc.T("Could not find private house"));
                 }
             }
             else if(propertyType == PropertyType.FC)
@@ -83,7 +83,7 @@ public static unsafe class TaskPropertyShortcut
                 }
                 else
                 {
-                    DuoLog.Error("Could not find free company house");
+                    DuoLog.Error(Loc.T("Could not find free company house"));
                 }
             }
             else if(propertyType == PropertyType.Shared_Estate)
@@ -96,7 +96,7 @@ public static unsafe class TaskPropertyShortcut
                 }
                 else
                 {
-                    DuoLog.Error("Could not find shared estate");
+                    DuoLog.Error(Loc.T("Could not find shared estate"));
                 }
             }
             else if(propertyType == PropertyType.Apartment)
@@ -107,7 +107,7 @@ public static unsafe class TaskPropertyShortcut
                 }
                 else
                 {
-                    DuoLog.Error("Could not find apartment");
+                    DuoLog.Error(Loc.T("Could not find apartment"));
                 }
             }
             else if(propertyType == PropertyType.Inn)
@@ -248,7 +248,7 @@ public static unsafe class TaskPropertyShortcut
             {
                 if(!Utils.IsInnUnlocked())
                 {
-                    DuoLog.Error($"Inn is not unlocked");
+                    DuoLog.Error(Loc.T($"Inn is not unlocked"));
                     return null;
                 }
                 return true;
@@ -256,7 +256,7 @@ public static unsafe class TaskPropertyShortcut
             var id = innIndex == null ? GetInnTerritoryId() : InnData.Keys.ElementAt(innIndex.Value);
             if(id == 0)
             {
-                DuoLog.Error($"No suitable inn found");
+                DuoLog.Error(Loc.T($"No suitable inn found"));
                 return;
             }
             PluginLog.Debug($"Inn territory: {ExcelTerritoryHelper.GetName(id)}");

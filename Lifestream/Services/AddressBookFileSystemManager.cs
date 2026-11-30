@@ -28,7 +28,7 @@ public class AddressBookFileSystemManager
         if(item.Entries == null)
         {
             item = null;
-            Notify.Error($"Item contains invalid data");
+            Notify.Error(Loc.T($"Item contains invalid data"));
         }
         item.IsDefault = false;
         item.GUID = Guid.NewGuid();
@@ -69,11 +69,11 @@ public class AddressBookFileSystemManager
                 }
                 if(entry == null)
                 {
-                    Notify.Error("Could not move");
+                    Notify.Error(Loc.T("Could not move"));
                 }
                 else if(folder == leaf.Value)
                 {
-                    Notify.Error($"Could not move to the same folder");
+                    Notify.Error(Loc.T($"Could not move to the same folder"));
                 }
                 else
                 {

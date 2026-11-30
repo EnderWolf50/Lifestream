@@ -15,7 +15,7 @@ public static class TerritoryWatcher
             ClientState_TerritoryChanged(Svc.ClientState.TerritoryType);
             if(Utils.IsInsideHouse() || Utils.IsInsideWorkshop() || Utils.IsInsidePrivateChambers())
             {
-                DuoLog.Warning($"Lifestream was loaded or updated while being inside house. Please re-enter house to ensure data reliability.");
+                DuoLog.Warning(Loc.T($"Lifestream was loaded or updated while being inside house. Please re-enter house to ensure data reliability."));
             }
         }
         Purgatory.Add(() =>

@@ -318,7 +318,7 @@ public class CustomAliasCommand
             {
                 if(!UIState.Instance()->IsAetheryteUnlocked(this.Aetheryte))
                 {
-                    error = $"Aethernet shard {Svc.Data.GetExcelSheet<Aetheryte>().GetRowOrDefault(this.Aetheryte)?.PlaceName.Value.Name ?? $"{this.Aetheryte}"} is not unlocked";
+                    error = Loc.F("Aethernet shard {0} is not unlocked", Svc.Data.GetExcelSheet<Aetheryte>().GetRowOrDefault(this.Aetheryte)?.PlaceName.Value.Name ?? $"{this.Aetheryte}");
                     return false;
                 }
             }
@@ -326,7 +326,7 @@ public class CustomAliasCommand
             {
                 if(!UIState.Instance()->IsUnlockLinkUnlockedOrQuestCompleted(69208))
                 {
-                    error = $"Firmament is not unlocked";
+                    error = Loc.T($"Firmament is not unlocked");
                     return false;
                 }
             }
@@ -335,7 +335,7 @@ public class CustomAliasCommand
         {
             if(!S.Data.DataStore.Worlds.Contains(ExcelWorldHelper.GetName(this.World)) && !S.Data.DataStore.DCWorlds.Contains(ExcelWorldHelper.GetName(this.World)))
             {
-                error = $"Can not visit {ExcelWorldHelper.GetName(this.World)} from {Player.CurrentWorld}";
+                error = Loc.F("Can not visit {0} from {1}", ExcelWorldHelper.GetName(this.World), Player.CurrentWorld);
                 return false;
             }
         }

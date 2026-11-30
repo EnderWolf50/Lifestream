@@ -70,6 +70,7 @@ public unsafe class Lifestream : IDalamudPlugin
     {
         P = this;
         ECommonsMain.Init(pluginInterface, this, Module.SplatoonAPI);
+        Loc.Init(pluginInterface);
 #if CUSTOMCS
         PluginLog.Warning($"Using custom FFXIVClientStructs");
         var gameVersion = DalamudReflector.TryGetDalamudStartInfo(out var ver) ? ver.GameVersion.ToString() : "unknown";
@@ -87,7 +88,7 @@ public unsafe class Lifestream : IDalamudPlugin
             CharaSelectOverlay = new();
             EzConfigGui.WindowSystem.AddWindow(CharaSelectOverlay);
             EzCmd.Add("/lifestream", ProcessCommand, null);
-            EzCmd.Add("/li", ProcessCommand, "Return to home world. Type /lifestream and switch to \"Help\" tab for a list of built-in shortcuts.");
+            EzCmd.Add("/li", ProcessCommand, Loc.T("Return to home world. Type /lifestream and switch to \"Help\" tab for a list of built-in shortcuts."));
             ProperOnLogin.RegisterAvailable(() =>
             {
                 Config.CharaMap[Player.CID] = Player.NameWithWorld;
@@ -141,7 +142,7 @@ public unsafe class Lifestream : IDalamudPlugin
                 }
                 else
                 {
-                    Notify.Error("Lifestream is busy");
+                    Notify.Error(Loc.T("Lifestream is busy"));
                 }
             }
         }
@@ -154,7 +155,7 @@ public unsafe class Lifestream : IDalamudPlugin
             }
             if(args.Length != 4 || !uint.TryParse(args[2], out var a) || !uint.TryParse(args[3], out var b))
             {
-                DuoLog.Error("Invalid arguments");
+                DuoLog.Error(Loc.T("Invalid arguments"));
                 return;
             }
 
@@ -170,16 +171,16 @@ public unsafe class Lifestream : IDalamudPlugin
         else if(arguments == "debug WotsitManager clear")
         {
             S.Ipc.WotsitManager.TryClearWotsit();
-            Notify.Info("WotsitManager cleared, see logs for details");
+            Notify.Info(Loc.T("WotsitManager cleared, see logs for details"));
         }
         else if(arguments == "debug WotsitManager init")
         {
             S.Ipc.WotsitManager.MaybeTryInit();
-            Notify.Info("WotsitManager reinitialized, see logs for details");
+            Notify.Info(Loc.T("WotsitManager reinitialized, see logs for details"));
         }
         else if(arguments == "stop")
         {
-            Notify.Info($"Discarding {TaskManager.NumQueuedTasks + (TaskManager.IsBusy ? 1 : 0)} tasks");
+            Notify.Info(Loc.F("Discarding {0} tasks", TaskManager.NumQueuedTasks + (TaskManager.IsBusy ? 1 : 0)));
             TaskManager.Abort();
             followPath?.Stop();
             TabUtility.TargetWorldID = 0;
@@ -192,7 +193,7 @@ public unsafe class Lifestream : IDalamudPlugin
         {
             if(S.InstanceHandler.GetInstance() == val)
             {
-                DuoLog.Warning($"Already in instance {val}");
+                DuoLog.Warning(Loc.F("Already in instance {0}", val));
             }
             else if(S.InstanceHandler.CanChangeInstance())
             {
@@ -200,7 +201,7 @@ public unsafe class Lifestream : IDalamudPlugin
             }
             else
             {
-                DuoLog.Error($"Can't change instance now");
+                DuoLog.Error(Loc.T($"Can't change instance now"));
             }
         }
         else if(arguments.EqualsIgnoreCaseAny("open", "select", "window", "w", "world", "travel"))
@@ -238,7 +239,7 @@ public unsafe class Lifestream : IDalamudPlugin
             if(innNum != null && !innNum.Value.InRange(0, TaskPropertyShortcut.InnData.Count))
             {
                 var num = 1;
-                DuoLog.Warning($"Invalid inn index. Valid inns are: \n{TaskPropertyShortcut.InnData.Select(s => $"{num++} - {Utils.GetInnNameFromTerritory(s.Key)}").Print("\n")}");
+                DuoLog.Warning(Loc.F("Invalid inn index. Valid inns are: \n{0}", TaskPropertyShortcut.InnData.Select(s => $"{num++} - {Utils.GetInnNameFromTerritory(s.Key)}").Print("\n")));
             }
             else
             {
@@ -275,7 +276,7 @@ public unsafe class Lifestream : IDalamudPlugin
                 }
                 else
                 {
-                    DuoLog.Error($"Could not parse input: {arglist[1]}");
+                    DuoLog.Error(Loc.F("Could not parse input: {0}", arglist[1]));
                 }
             }
         }
@@ -297,7 +298,7 @@ public unsafe class Lifestream : IDalamudPlugin
                 if(S.Data.DataStore.IslandNPCs.TryGetFirst(x => x.Value.Any(y => y.Contains(name, StringComparison.OrdinalIgnoreCase)), out var npc))
                     TaskISShortcut.Enqueue(npc.Key);
                 else
-                    DuoLog.Error($"Could not parse input: {name}");
+                    DuoLog.Error(Loc.F("Could not parse input: {0}", name));
             }
         }
         else if(arguments.EqualsIgnoreCaseAny("cosmic", "ardorum", "moon"))
@@ -313,7 +314,7 @@ public unsafe class Lifestream : IDalamudPlugin
             }
             else
             {
-                Notify.Error("Lifestream is busy");
+                Notify.Error(Loc.T("Lifestream is busy"));
             }
         }
         else if(arguments.EqualsIgnoreCase("occult"))
@@ -324,7 +325,7 @@ public unsafe class Lifestream : IDalamudPlugin
             }
             else
             {
-                Notify.Error("Lifestream is busy");
+                Notify.Error(Loc.T("Lifestream is busy"));
             }
         }
         else if(arguments.EqualsIgnoreCase("Firmament"))
@@ -335,7 +336,7 @@ public unsafe class Lifestream : IDalamudPlugin
             }
             else
             {
-                Notify.Error("Lifestream is busy");
+                Notify.Error(Loc.T("Lifestream is busy"));
             }
         }
         else if(arguments.StartsWithAny(StringComparison.OrdinalIgnoreCase, "tp"))
@@ -343,7 +344,7 @@ public unsafe class Lifestream : IDalamudPlugin
             var destination = primary[(primary.IndexOf("tp") + 2)..].Trim();
             if(destination == null || destination == "")
             {
-                DuoLog.Error($"Please type something");
+                DuoLog.Error(Loc.T($"Please type something"));
             }
             else
             {
@@ -358,7 +359,7 @@ public unsafe class Lifestream : IDalamudPlugin
         }
         else if(Utils.TryParseAddressBookEntry(arguments, out var entry))
         {
-            ChatPrinter.Green($"[Lifestream] Address parsed: {entry.GetAddressString()}");
+            ChatPrinter.Green(Loc.F("[Lifestream] Address parsed: {0}", entry.GetAddressString()));
             entry.GoTo();
         }
         else
@@ -410,7 +411,7 @@ public unsafe class Lifestream : IDalamudPlugin
                 }
                 else if(Utils.TryGetWorldFromDataCenter(primary, out var world, out var dc))
                 {
-                    Utils.DisplayInfo($"Random world from {Svc.Data.GetExcelSheet<WorldDCGroupType>().GetRow(dc).Name}: {world}");
+                    Utils.DisplayInfo(Loc.F("Random world from {0}: {1}", Svc.Data.GetExcelSheet<WorldDCGroupType>().GetRow(dc).Name, world));
                     TPAndChangeWorld(world, Player.Object.CurrentWorld.ValueNullable?.DataCenter.RowId != dc, gateway: gateway);
                 }
                 else
@@ -442,23 +443,23 @@ public unsafe class Lifestream : IDalamudPlugin
             {
                 if(isDcTransfer && !C.AllowDcTransfer)
                 {
-                    Notify.Error($"Data center transfers are not enabled in the configuration.");
+                    Notify.Error(Loc.T($"Data center transfers are not enabled in the configuration."));
                     return;
                 }
                 if(TaskManager.IsBusy)
                 {
-                    Notify.Error("Another task is in progress");
+                    Notify.Error(Loc.T("Another task is in progress"));
                     return;
                 }
             }
             if(!Player.Available)
             {
-                Notify.Error("No player");
+                Notify.Error(Loc.T("No player"));
                 return;
             }
             if(destinationWorld == Player.CurrentWorld)
             {
-                Notify.Error("Already in this world");
+                Notify.Error(Loc.T("Already in this world"));
                 return;
             }
             /*if(ActionManager.Instance()->GetActionStatus(ActionType.Spell, 5) != 0)
@@ -468,9 +469,9 @@ public unsafe class Lifestream : IDalamudPlugin
             }*/
             if(Svc.Party.Length > 1 && !C.LeavePartyBeforeWorldChange && !C.LeavePartyBeforeWorldChange)
             {
-                Notify.Warning("You must disband party in order to switch worlds");
+                Notify.Warning(Loc.T("You must disband party in order to switch worlds"));
             }
-            Utils.DisplayInfo($"Destination: {destinationWorld}");
+            Utils.DisplayInfo(Loc.F("Destination: {0}", destinationWorld));
             if(isDcTransfer)
             {
                 var type = DCVType.Unknown;
@@ -526,7 +527,7 @@ public unsafe class Lifestream : IDalamudPlugin
                 }
                 else
                 {
-                    DuoLog.Error($"Error - unknown data center visit type");
+                    DuoLog.Error(Loc.T($"Error - unknown data center visit type"));
                 }
                 PluginLog.Information($"Data center visit: {type}");
             }
@@ -538,7 +539,7 @@ public unsafe class Lifestream : IDalamudPlugin
                     TaskManager.EnqueueTask(new(WorldChange.LeaveAnyParty));
                 }*/
                 TaskTPAndChangeWorld.Enqueue(destinationWorld, gateway.Value.AdjustGateway(), false);
-                if(doNotify == true) TaskDesktopNotification.Enqueue($"Arrived to {destinationWorld}");
+                if(doNotify == true) TaskDesktopNotification.Enqueue(Loc.F("Arrived to {0}", destinationWorld));
                 CharaSelectVisit.EnqueueSecondary(noSecondaryTeleport, secondaryTeleport);
             }
         }
@@ -597,7 +598,7 @@ public unsafe class Lifestream : IDalamudPlugin
                 {
                     if(EzThrottler.Throttle("WarnTerminate", 1000))
                     {
-                        DuoLog.Warning($"Arrived to {ExcelWorldHelper.GetName(TabUtility.TargetWorldID)}. Game is shutting down in {EzThrottler.GetRemainingTime("TerminateGame") / 1000} seconds. Type \"/li stop\" to cancel.");
+                        DuoLog.Warning(Loc.F("Arrived to {0}. Game is shutting down in {1} seconds. Type \"/li stop\" to cancel.", ExcelWorldHelper.GetName(TabUtility.TargetWorldID), EzThrottler.GetRemainingTime("TerminateGame") / 1000));
                     }
                 }
             }
@@ -614,6 +615,7 @@ public unsafe class Lifestream : IDalamudPlugin
         Svc.Toasts.ErrorToast -= Toasts_ErrorToast;
         followPath?.Dispose();
         ECommonsMain.Dispose();
+        Loc.Dispose();
         P = null;
     }
 

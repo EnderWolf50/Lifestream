@@ -65,13 +65,13 @@ public class FollowPath : IDisposable
             if(S.Ipc.VnavmeshIPC.IsRunning())
             {
                 WaypointsInternal.Clear();
-                DuoLog.Error($"Detected vnavmesh movement, Lifestream will abort all tasks now.");
+                DuoLog.Error(Loc.T($"Detected vnavmesh movement, Lifestream will abort all tasks now."));
                 break;
             }
             if(EzThrottler.Check(FollowPathTime))
             {
                 WaypointsInternal.Clear();
-                DuoLog.Error($"Lifestream movement has timed out.");
+                DuoLog.Error(Loc.T($"Lifestream movement has timed out."));
                 break;
             }
 

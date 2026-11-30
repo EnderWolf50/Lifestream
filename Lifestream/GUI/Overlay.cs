@@ -201,7 +201,7 @@ public class Overlay : Window
 
         if(P.ActiveAetheryte.Value.ID == 70 && C.Firmament)
         {
-            var name = "Firmament";
+            var name = Loc.T("Firmament");
             ResizeButton($"{Pad}{name}");
             if(ImGui.Button($"{Pad}{name}", ButtonSizeAetheryte))
             {
@@ -270,7 +270,7 @@ public class Overlay : Window
         {
             for(var i = 1; i <= Math.Min(maxInstances, 9); i++)
             {
-                var name = $"Instance {TaskChangeInstance.InstanceNumbers[i]}";
+                var name = Loc.F("Instance {0}", TaskChangeInstance.InstanceNumbers[i]);
                 ResizeButton(name);
                 var d = S.InstanceHandler.GetInstance() == i;
                 if(ImGuiEx.Button($"{Pad}{name}", ButtonSizeInstance, !d))
@@ -282,13 +282,13 @@ public class Overlay : Window
         }
         else
         {
-            ImGuiEx.Text($"""
+            ImGuiEx.Text(Loc.T($"""
                 Instances available, 
                 but not initialized.
 
                 To initialize instances, 
                 access aetheryte once.
-                """);
+                """));
         }
     }
 
@@ -300,15 +300,15 @@ public class Overlay : Window
         }
         if(ImGui.BeginPopup($"LifestreamPopup{x.ID}"))
         {
-            if(ImGuiEx.CollectionCheckbox("Favorite", x.ID, C.Favorites))
+            if(ImGuiEx.CollectionCheckbox(Loc.T("Favorite"), x.ID, C.Favorites))
             {
                 PluginLog.Debug($"Rebuilding data store");
                 S.Data.DataStore = new();
                 EzConfig.Save();
             }
-            if(ImGuiEx.CollectionCheckbox("Hidden", x.ID, C.Hidden)) EzConfig.Save();
+            if(ImGuiEx.CollectionCheckbox(Loc.T("Hidden"), x.ID, C.Hidden)) EzConfig.Save();
             var newName = C.Renames.TryGetValue(x.ID, out var value) ? value : "";
-            ImGuiEx.Text($"Rename:");
+            ImGuiEx.Text(Loc.T($"Rename:"));
             ImGui.SetNextItemWidth(200f.Scale());
             if(ImGui.InputText($"##LifestreamRename", ref newName, 100))
             {
@@ -338,7 +338,7 @@ public class Overlay : Window
             {
                 TaskRemoveAfkStatus.Enqueue();
                 TaskChangeWorld.Enqueue(x);
-                TaskDesktopNotification.Enqueue($"Arrived to {x}");
+                TaskDesktopNotification.Enqueue(Loc.F("Arrived to {0}", x));
                 if(C.WorldVisitTPToAethernet && !C.WorldVisitTPTarget.IsNullOrEmpty() && !C.WorldVisitTPOnlyCmd)
                 {
                     P.TaskManager.Enqueue(() => Player.Interactable);

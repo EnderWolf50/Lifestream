@@ -13,7 +13,7 @@ public class VnavmeshIPC
         }
         catch(Exception e)
         {
-            DuoLog.Error($"Vnavmesh not found, navigation failed");
+            DuoLog.Error(Loc.T($"Vnavmesh not found, navigation failed"));
             e.LogInternal();
             return null;
         }

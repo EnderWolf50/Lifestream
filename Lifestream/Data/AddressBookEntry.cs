@@ -70,37 +70,37 @@ public class AddressBookEntry
     {
         if(Name == null)
         {
-            error = "Name is not a valid string";
+            error = Loc.T("Name is not a valid string");
             return false;
         }
         if(!TaiwanWorlds.GetPublicWorlds().Any(x => x.RowId == World))
         {
-            error = "World identifier is not valid";
+            error = Loc.T("World identifier is not valid");
             return false;
         }
         if(!Enum.GetValues<ResidentialAetheryteKind>().Contains(City))
         {
-            error = "Residential aetheryte is not valid";
+            error = Loc.T("Residential aetheryte is not valid");
             return false;
         }
         if(Ward < 1 || Ward > 30)
         {
-            error = "Ward number is out of range";
+            error = Loc.T("Ward number is out of range");
             return false;
         }
         if(Plot < 1 || Plot > 60)
         {
-            error = "Plot number is out of range";
+            error = Loc.T("Plot number is out of range");
             return false;
         }
         if(Apartment < 1)
         {
-            error = "Apartment number is out of range";
+            error = Loc.T("Apartment number is out of range");
             return false;
         }
         if(Name == null)
         {
-            error = "Alias is not a valid string";
+            error = Loc.T("Alias is not a valid string");
             return false;
         }
         error = null;

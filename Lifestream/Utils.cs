@@ -245,8 +245,8 @@ internal static unsafe partial class Utils
             {
                 if(S.TeleportService.TeleportToAetheryte(x.AetheryteId, wait: !additionalCommand.IsNullOrEmpty()))
                 {
-                    ChatPrinter.Green($"[Lifestream] Destination (Aethernet): {x.AetheryteData
-                        .Value.AethernetName.ValueNullable?.Name} at {ExcelTerritoryHelper.GetName(x.AetheryteData.Value.Territory.RowId)}");
+                    ChatPrinter.Green(Loc.F("[Lifestream] Destination (Aethernet): {0} at {1}", x.AetheryteData
+                        .Value.AethernetName.ValueNullable?.Name, ExcelTerritoryHelper.GetName(x.AetheryteData.Value.Territory.RowId)));
                     return true;
                 }
             }
@@ -257,8 +257,8 @@ internal static unsafe partial class Utils
             {
                 if(S.TeleportService.TeleportToAetheryte(x.AetheryteId, wait: !additionalCommand.IsNullOrEmpty()))
                 {
-                    ChatPrinter.Green($"[Lifestream] Destination (Place): {x.AetheryteData
-                        .Value.PlaceName.ValueNullable?.Name} at {ExcelTerritoryHelper.GetName(x.AetheryteData.Value.Territory.RowId)}");
+                    ChatPrinter.Green(Loc.F("[Lifestream] Destination (Place): {0} at {1}", x.AetheryteData
+                        .Value.PlaceName.ValueNullable?.Name, ExcelTerritoryHelper.GetName(x.AetheryteData.Value.Territory.RowId)));
                     return true;
                 }
             }
@@ -269,8 +269,8 @@ internal static unsafe partial class Utils
             {
                 if(S.TeleportService.TeleportToAetheryte(x.AetheryteId, wait: !additionalCommand.IsNullOrEmpty()))
                 {
-                    ChatPrinter.Green($"[Lifestream] Destination (Zone): {x.AetheryteData
-                        .Value.Territory.Value.PlaceName.Value.Name} at {ExcelTerritoryHelper.GetName(x.AetheryteData.Value.Territory.RowId)}");
+                    ChatPrinter.Green(Loc.F("[Lifestream] Destination (Zone): {0} at {1}", x.AetheryteData
+                        .Value.Territory.Value.PlaceName.Value.Name, ExcelTerritoryHelper.GetName(x.AetheryteData.Value.Territory.RowId)));
                     return true;
                 }
             }
@@ -366,7 +366,7 @@ internal static unsafe partial class Utils
                     }
                     if(x.Key.ID == 70)
                     {
-                        dict[TaskAetheryteAethernetTeleport.FirmamentAethernetId] = "Firmament";
+                        dict[TaskAetheryteAethernetTeleport.FirmamentAethernetId] = Loc.T("Firmament");
                     }
                 }
                 foreach(var x in S.Data.ResidentialAethernet.ZoneInfo)
@@ -596,7 +596,7 @@ internal static unsafe partial class Utils
 
     public static void DrawWorldSelector(ICollection<int> worldList)
     {
-        ImGuiEx.CollectionCheckbox("All", TaiwanWorlds.GetPublicWorlds().Select(x => (int)x.RowId), worldList);
+        ImGuiEx.CollectionCheckbox(Loc.T("All"), TaiwanWorlds.GetPublicWorlds().Select(x => (int)x.RowId), worldList);
         ImGui.Indent();
         var regions = Enum.GetValues<ExcelWorldHelper.Region>();
         foreach(var r in regions)
@@ -649,7 +649,7 @@ internal static unsafe partial class Utils
     {
         if(IsTravelBlocked(charaName, charaWorld, sourceWorld, targetWorld))
         {
-            var err = $"Character {charaName}@{ExcelWorldHelper.GetName(charaWorld)} can not travel from {ExcelWorldHelper.GetName(sourceWorld)} to {ExcelWorldHelper.GetName(targetWorld)}. Access Lifestream - Travel Block to change it.";
+            var err = Loc.F("Character {0}@{1} can not travel from {2} to {3}. Access Lifestream - Travel Block to change it.", charaName, ExcelWorldHelper.GetName(charaWorld), ExcelWorldHelper.GetName(sourceWorld), ExcelWorldHelper.GetName(targetWorld));
             Svc.Toasts.ShowError(err);
             Notify.Error(err);
             DuoLog.Error(err);
@@ -672,7 +672,7 @@ internal static unsafe partial class Utils
                 point = worldPos;
             }
             ImGui.BeginTooltip();
-            ImGuiEx.Text($"Point: {point:F2}\nLeft-click to finish");
+            ImGuiEx.Text(Loc.F("Point: {0:F2}\nLeft-click to finish", point));
             ImGui.EndTooltip();
             if(IsKeyPressed((int)Keys.LButton))
             {
@@ -702,7 +702,7 @@ internal static unsafe partial class Utils
                 point = worldPos.ToVector2();
             }
             ImGui.BeginTooltip();
-            ImGuiEx.Text($"Point: {point:F2}\nLeft-click to finish");
+            ImGuiEx.Text(Loc.F("Point: {0:F2}\nLeft-click to finish", point));
             ImGui.EndTooltip();
             if(IsKeyPressed((int)Keys.LButton))
             {
@@ -747,27 +747,27 @@ internal static unsafe partial class Utils
         {
             value = Player.Position.ToVector2();
         }
-        ImGuiEx.Tooltip("To player positon");
+        ImGuiEx.Tooltip(Loc.T("To player positon"));
         ImGui.SameLine(0, 1);
         if(ImGuiEx.IconButton(FontAwesomeIcon.Crosshairs, $"target{id}", enabled: Svc.Targets.Target != null))
         {
             value = Svc.Targets.Target.Position.ToVector2();
         }
-        ImGuiEx.Tooltip("To target positon");
+        ImGuiEx.Tooltip(Loc.T("To target positon"));
         ImGui.SameLine(0, 1);
         if(ImGuiEx.IconButton(FontAwesomeIcon.MousePointer, $"target{id}", enabled: Player.Interactable))
         {
             BeginScreenToWorldSelection(id, value);
         }
         ScreenToWorldSelector(id, ref value);
-        ImGuiEx.Tooltip("Select with mouse");
+        ImGuiEx.Tooltip(Loc.T("Select with mouse"));
         /*ImGui.SameLine(0, 1);
         if(ImGuiEx.IconButton(FontAwesomeIcon.Flag, $"flag{id}", enabled: Player.Interactable && AgentMap.Instance()->IsFlagMarkerSet == true))
         {
             var marker = AgentMap.Instance()->FlagMapMarker;
             value = new(marker.XFloat, marker.YFloat);
         }*/
-        ImGuiEx.Tooltip("To map flag");
+        ImGuiEx.Tooltip(Loc.T("To map flag"));
 
         ImGui.SameLine(0, 1);
         if(ImGuiEx.IconButton(FontAwesomeIcon.Brush, $"splatoon{id}"))
@@ -784,21 +784,21 @@ internal static unsafe partial class Utils
                     }
                     else
                     {
-                        Notify.Error("Element is not selected");
+                        Notify.Error(Loc.T("Element is not selected"));
                     }
                 }
                 else
                 {
-                    Notify.Error("Splatoon is not installed");
+                    Notify.Error(Loc.T("Splatoon is not installed"));
                 }
             }
             catch(Exception e)
             {
                 e.Log();
-                Notify.Error("An error occurred while retrieving element coordinates");
+                Notify.Error(Loc.T("An error occurred while retrieving element coordinates"));
             }
         }
-        ImGuiEx.Tooltip("From selected Splatoon element");
+        ImGuiEx.Tooltip(Loc.T("From selected Splatoon element"));
     }
 
     public static void DrawVector3Selector(string id, ref Vector3 value)
@@ -810,20 +810,20 @@ internal static unsafe partial class Utils
         {
             value = Player.Position;
         }
-        ImGuiEx.Tooltip("To player positon");
+        ImGuiEx.Tooltip(Loc.T("To player positon"));
         ImGui.SameLine(0, 1);
         if(ImGuiEx.IconButton(FontAwesomeIcon.Crosshairs, $"target{id}", enabled: Svc.Targets.Target != null))
         {
             value = Svc.Targets.Target.Position;
         }
-        ImGuiEx.Tooltip("To target positon");
+        ImGuiEx.Tooltip(Loc.T("To target positon"));
         ImGui.SameLine(0, 1);
         if(ImGuiEx.IconButton(FontAwesomeIcon.MousePointer, $"target{id}", enabled: Player.Interactable))
         {
             BeginScreenToWorldSelection(id, value);
         }
         ScreenToWorldSelector(id, ref value);
-        ImGuiEx.Tooltip("Select with mouse");
+        ImGuiEx.Tooltip(Loc.T("Select with mouse"));
         /*ImGui.SameLine(0, 1);
         if(ImGuiEx.IconButton(FontAwesomeIcon.Flag, $"flag{id}", enabled: Player.Interactable && AgentMap.Instance()->IsFlagMarkerSet == true))
         {
@@ -847,21 +847,21 @@ internal static unsafe partial class Utils
                     }
                     else
                     {
-                        Notify.Error("Element is not selected");
+                        Notify.Error(Loc.T("Element is not selected"));
                     }
                 }
                 else
                 {
-                    Notify.Error("Splatoon is not installed");
+                    Notify.Error(Loc.T("Splatoon is not installed"));
                 }
             }
             catch(Exception e)
             {
                 e.Log();
-                Notify.Error("An error occurred while retrieving element coordinates");
+                Notify.Error(Loc.T("An error occurred while retrieving element coordinates"));
             }
         }
-        ImGuiEx.Tooltip("From selected Splatoon element");
+        ImGuiEx.Tooltip(Loc.T("From selected Splatoon element"));
     }
 
     public static IEnumerable<uint> GetAllRegisteredAethernetDestinations()
@@ -884,7 +884,7 @@ internal static unsafe partial class Utils
             {
                 if(Svc.AetheryteList.Any(x => x.AetheryteId == (int)c))
                 {
-                    DuoLog.Warning($"{gateway} is not unlocked, but {c} is, adjusting.");
+                    DuoLog.Warning(Loc.F("{0} is not unlocked, but {1} is, adjusting.", gateway, c));
                     gateway = c;
                     break;
                 }
@@ -1190,12 +1190,12 @@ internal static unsafe partial class Utils
     {
         if(!Player.Available)
         {
-            Notify.Error($"Can not travel while character is not available");
+            Notify.Error(Loc.T($"Can not travel while character is not available"));
             return;
         }
         if(!S.Data.DataStore.DCWorlds.Contains(ExcelWorldHelper.GetName(entry.World)) && !S.Data.DataStore.Worlds.Contains(ExcelWorldHelper.GetName(entry.World)))
         {
-            Notify.Error($"Can not travel to {ExcelWorldHelper.GetName(entry.World)}");
+            Notify.Error(Loc.F("Can not travel to {0}", ExcelWorldHelper.GetName(entry.World)));
             return;
         }
         if(entry.IsQuickTravelAvailable())
@@ -1250,14 +1250,14 @@ internal static unsafe partial class Utils
     {
         var ret = false;
         var names = TabAddressBook.ResidentialNames;
-        if(ImGui.BeginCombo(name, names.SafeSelect(refConfigField) ?? $"{refConfigField}"))
+        if(ImGui.BeginCombo(name, Loc.T(names.SafeSelect(refConfigField) ?? $"{refConfigField}")))
         {
             var values = Enum.GetValues<ResidentialAetheryteKind>();
             foreach(var x in values)
             {
                 var equals = x == refConfigField;
                 if(x.RenderIcon(ImGui.CalcTextSize("A").Y)) ImGui.SameLine(0, 1);
-                if(ImGui.Selectable(names.SafeSelect(x) ?? $"{x}", equals))
+                if(ImGui.Selectable(Loc.T(names.SafeSelect(x) ?? $"{x}"), equals))
                 {
                     ret = true;
                     refConfigField = x;
@@ -1274,21 +1274,21 @@ internal static unsafe partial class Utils
         var builder = new StringBuilder();
         builder.Append(ExcelWorldHelper.GetName(entry.World));
         builder.Append(", ");
-        builder.Append(TabAddressBook.ResidentialNames.SafeSelect(entry.City) ?? "???");
-        builder.Append(", Ward ");
+        builder.Append(Loc.T(TabAddressBook.ResidentialNames.SafeSelect(entry.City) ?? "???"));
+        builder.Append(Loc.T(", Ward "));
         builder.Append(entry.Ward);
         if(entry.PropertyType == PropertyType.House)
         {
-            builder.Append(", Plot ");
+            builder.Append(Loc.T(", Plot "));
             builder.Append(entry.Plot);
         }
         if(entry.PropertyType == PropertyType.Apartment)
         {
-            builder.Append(", Apartment ");
+            builder.Append(Loc.T(", Apartment "));
             builder.Append(entry.Apartment);
             if(entry.ApartmentSubdivision)
             {
-                builder.Append(" (subdivision)");
+                builder.Append(Loc.T(" (subdivision)"));
             }
         }
         return builder.ToString();
@@ -1384,7 +1384,7 @@ internal static unsafe partial class Utils
 
     internal static string GetInnNameFromTerritory(uint tt)
     {
-        if(tt == 0) return "Autodetect";
+        if(tt == 0) return Loc.T("Autodetect");
         if(Svc.Data.GetExcelSheet<TerritoryType>().TryGetRow(tt, out var t))
         {
             var inn = Svc.Data.GetExcelSheet<TerritoryType>().FirstOrNull(x => x.PlaceNameRegion.ValueNullable?.RowId == t.PlaceNameRegion.Value.RowId && x.TerritoryIntendedUse.RowId == (int)TerritoryIntendedUseEnum.Inn);

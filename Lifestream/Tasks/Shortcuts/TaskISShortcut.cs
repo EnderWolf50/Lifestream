@@ -44,12 +44,12 @@ public static unsafe class TaskISShortcut
     {
         if(P.TaskManager.IsBusy)
         {
-            DuoLog.Error($"Lifestream is busy, could not process request");
+            DuoLog.Error(Loc.T($"Lifestream is busy, could not process request"));
             return;
         }
         if(!Player.Available)
         {
-            DuoLog.Error("Player not available");
+            DuoLog.Error(Loc.T("Player not available"));
             return;
         }
         if(returnHome)

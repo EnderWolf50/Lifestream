@@ -17,7 +17,7 @@ public class PaissaUtils
                 PluginLog.Error($"Error retrieving data: {responseData}");
                 return new PaissaResult
                 {
-                    FolderText = "Error: Unable to retrieve listings. See log for details.",
+                    FolderText = Loc.T("Error: Unable to retrieve listings. See log for details."),
                     Status = PaissaStatus.Error
                 };
             }
@@ -28,7 +28,7 @@ public class PaissaUtils
                 PluginLog.Error("Failed to deserialize PaissaResponse.");
                 return new PaissaResult
                 {
-                    FolderText = "Error: Invalid response format.",
+                    FolderText = Loc.T("Error: Invalid response format."),
                     Status = PaissaStatus.Error
                 };
             }
@@ -44,7 +44,7 @@ public class PaissaUtils
             });
             return new PaissaResult
             {
-                FolderText = "Success!",
+                FolderText = Loc.T("Success!"),
                 Status = PaissaStatus.Success
             }; ;
         }
@@ -53,7 +53,7 @@ public class PaissaUtils
             PluginLog.Error($"Exception in import task: {ex.Message}");
             return new PaissaResult
             {
-                FolderText = $"Error: {ex.Message}",
+                FolderText = Loc.F("Error: {0}", ex.Message),
                 Status = PaissaStatus.Error
             };
         }
@@ -148,9 +148,9 @@ public class PaissaUtils
         return status switch
         {
             PaissaStatus.Idle => "",
-            PaissaStatus.Progress => "Retrieving...",
-            PaissaStatus.Success => "Success!",
-            PaissaStatus.Error => "Error!",
+            PaissaStatus.Progress => Loc.T("Retrieving..."),
+            PaissaStatus.Success => Loc.T("Success!"),
+            PaissaStatus.Error => Loc.T("Error!"),
             _ => "",
         };
     }
@@ -171,9 +171,9 @@ public class PaissaUtils
     {
         return size switch
         {
-            0 => "Small",
-            1 => "Medium",
-            _ => "Large"
+            0 => Loc.T("Small"),
+            1 => Loc.T("Medium"),
+            _ => Loc.T("Large")
         };
     }
 
@@ -186,10 +186,10 @@ public class PaissaUtils
     {
         return purchaseSystem switch
         {
-            3 => "Free Company",
-            5 => "Individual",
-            7 => "Unrestricted",
-            _ => "N/A"
+            3 => Loc.T("Free Company"),
+            5 => Loc.T("Individual"),
+            7 => Loc.T("Unrestricted"),
+            _ => Loc.T("N/A")
         };
     }
 }

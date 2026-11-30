@@ -8,18 +8,18 @@ internal static unsafe class MainGui
     {
         PatreonBanner.DrawRight();
         ImGuiEx.EzTabBar("LifestreamTabs", PatreonBanner.Text,
-            ("Address Book", TabAddressBook.Draw, null, true),
-            ("House Registration", UIHouseReg.Draw, null, true),
-            ("Custom Alias", TabCustomAlias.Draw, null, true),
-            ("Utility", TabUtility.Draw, null, true),
-            ("Settings", UISettings.Draw, null, true),
-            ("Help", DrawHelp, null, true),
-            ("Debug", UIDebug.Draw, ImGuiColors.DalamudGrey3, true)
+            (Loc.T("Address Book"), TabAddressBook.Draw, null, true),
+            (Loc.T("House Registration"), UIHouseReg.Draw, null, true),
+            (Loc.T("Custom Alias"), TabCustomAlias.Draw, null, true),
+            (Loc.T("Utility"), TabUtility.Draw, null, true),
+            (Loc.T("Settings"), UISettings.Draw, null, true),
+            (Loc.T("Help"), DrawHelp, null, true),
+            (Loc.T("Debug"), UIDebug.Draw, ImGuiColors.DalamudGrey3, true)
             );
     }
 
     private static void DrawHelp()
     {
-        ImGuiEx.TextWrapped(Lang.Help);
+        ImGuiEx.TextWrapped(Loc.T(Lang.Help));
     }
 }

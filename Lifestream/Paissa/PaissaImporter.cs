@@ -12,7 +12,7 @@ public class PaissaImporter
 {
     private static Guid CurrentDrag = Guid.Empty;
     private string ID;
-    private string folderText = "No folder yet...";
+    private string folderText = Loc.T("No folder yet...");
     private bool buttonDisabled = false;
     private bool textToCopy = false;
     private DateTime disableEndTime;
@@ -38,7 +38,7 @@ public class PaissaImporter
         var isDisabled = buttonDisabled;
         if(isDisabled) ImGui.BeginDisabled();
 
-        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Download, "Import from PaissaDB", enabled: Player.Available))
+        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Download, Loc.T("Import from PaissaDB"), enabled: Player.Available))
         {
             PluginLog.Debug("PaissaDB import process initiated!");
             buttonDisabled = true;
@@ -83,17 +83,17 @@ public class PaissaImporter
     {
         if(book.Entries.Count == 0)
         {
-            ImGuiEx.Text("No houses are currently available for bidding!");
+            ImGuiEx.Text(Loc.T("No houses are currently available for bidding!"));
         }
         else if(ImGui.BeginTable($"##addressbook", 7, ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.SizingFixedFit))
         {
-            ImGui.TableSetupColumn("Name", ImGuiTableColumnFlags.WidthStretch);
-            ImGui.TableSetupColumn("Size");
-            ImGui.TableSetupColumn("Bids");
-            ImGui.TableSetupColumn("Allowed Tenants");
-            ImGui.TableSetupColumn("World");
-            ImGui.TableSetupColumn("Ward");
-            ImGui.TableSetupColumn("Plot");
+            ImGui.TableSetupColumn(Loc.T("Name"), ImGuiTableColumnFlags.WidthStretch);
+            ImGui.TableSetupColumn(Loc.T("Size"));
+            ImGui.TableSetupColumn(Loc.T("Bids"));
+            ImGui.TableSetupColumn(Loc.T("Allowed Tenants"));
+            ImGui.TableSetupColumn(Loc.T("World"));
+            ImGui.TableSetupColumn(Loc.T("Ward"));
+            ImGui.TableSetupColumn(Loc.T("Plot"));
             List<(Vector2 RowPos, Action AcceptDraw)> MoveCommands = [];
             ImGui.TableHeadersRow();
 
@@ -140,24 +140,24 @@ public class PaissaImporter
                 }
                 if(ImGui.BeginPopup($"ABMenu {entry.GUID}"))
                 {
-                    if(ImGui.MenuItem("Copy chat-friendly name to clipboard"))
+                    if(ImGui.MenuItem(Loc.T("Copy chat-friendly name to clipboard")))
                     {
                         Copy(entry.GetAddressString());
                     }
                     ImGui.Separator();
-                    if(ImGui.MenuItem("Export to Clipboard"))
+                    if(ImGui.MenuItem(Loc.T("Export to Clipboard")))
                     {
                         Copy(EzConfig.DefaultSerializationFactory.Serialize(entry, false));
                     }
                     if(entry.Alias != "")
                     {
-                        ImGui.MenuItem($"Enable Alias: {entry.Alias}", ref entry.AliasEnabled);
+                        ImGui.MenuItem(Loc.F("Enable Alias: {0}", entry.Alias), ref entry.AliasEnabled);
                     }
-                    if(ImGui.MenuItem("Edit..."))
+                    if(ImGui.MenuItem(Loc.T("Edit...")))
                     {
                         InputWardDetailDialog.Entry = entry;
                     }
-                    if(ImGui.MenuItem("Delete"))
+                    if(ImGui.MenuItem(Loc.T("Delete")))
                     {
                         if(ImGuiEx.Ctrl)
                         {
@@ -165,10 +165,10 @@ public class PaissaImporter
                         }
                         else
                         {
-                            Svc.Toasts.ShowError($"Hold CTRL and click to delete an entry");
+                            Svc.Toasts.ShowError(Loc.T($"Hold CTRL and click to delete an entry"));
                         }
                     }
-                    ImGuiEx.Tooltip($"Hold CTRL and click to delete");
+                    ImGuiEx.Tooltip(Loc.T($"Hold CTRL and click to delete"));
                     ImGui.EndPopup();
                 }
                 if(ImGui.BeginDragDropSource())
@@ -178,11 +178,11 @@ public class PaissaImporter
                     InternalLog.Verbose($"DragDropSource = {entry.GUID}");
                     if(book.SortMode == SortMode.Manual)
                     {
-                        ImGui.SetTooltip("Reorder or move to other folder");
+                        ImGui.SetTooltip(Loc.T("Reorder or move to other folder"));
                     }
                     else
                     {
-                        ImGui.SetTooltip("Move to other folder");
+                        ImGui.SetTooltip(Loc.T("Move to other folder"));
                     }
                     ImGui.EndDragDropSource();
                 }
@@ -235,7 +235,7 @@ public class PaissaImporter
 
                 ImGuiEx.Text($"{PaissaUtils.GetSizeString(entry.Size)}");
                 ImGui.SameLine();
-                ImGuiEx.Tooltip("Size");
+                ImGuiEx.Tooltip(Loc.T("Size"));
 
                 ImGui.TableNextColumn();
 
@@ -243,7 +243,7 @@ public class PaissaImporter
 
                 ImGuiEx.Text($"{entry.Bids}");
                 ImGui.SameLine();
-                ImGuiEx.Tooltip("Bids");
+                ImGuiEx.Tooltip(Loc.T("Bids"));
 
                 ImGui.TableNextColumn();
 
@@ -251,7 +251,7 @@ public class PaissaImporter
 
                 ImGuiEx.Text($"{PaissaUtils.GetAllowedTenantsStringFromPurchaseSystem(entry.AllowedTenants)}");
                 ImGui.SameLine();
-                ImGuiEx.Tooltip("Allowed Tenants");
+                ImGuiEx.Tooltip(Loc.T("Allowed Tenants"));
 
                 ImGui.TableNextColumn();
 
@@ -271,7 +271,7 @@ public class PaissaImporter
                 ImGui.TableNextColumn();
                 if(entry.City.RenderIcon())
                 {
-                    ImGuiEx.Tooltip($"{TabAddressBook.ResidentialNames.SafeSelect(entry.City)}");
+                    ImGuiEx.Tooltip($"{Loc.T(TabAddressBook.ResidentialNames.SafeSelect(entry.City) ?? "")}");
                     ImGui.SameLine(0, 1);
                 }
 
@@ -282,7 +282,7 @@ public class PaissaImporter
                 if(entry.PropertyType == PropertyType.House)
                 {
                     ImGuiEx.Text(Colors.TabGreen, Lang.SymbolPlot);
-                    ImGuiEx.Tooltip("Plot");
+                    ImGuiEx.Tooltip(Loc.T("Plot"));
                     ImGui.SameLine(0, 0);
                     ImGuiEx.Text($"{entry.Plot.FancyDigits()}");
                 }
@@ -291,12 +291,12 @@ public class PaissaImporter
                     if(!entry.ApartmentSubdivision)
                     {
                         ImGuiEx.Text(Colors.TabYellow, Lang.SymbolApartment);
-                        ImGuiEx.Tooltip("Apartment");
+                        ImGuiEx.Tooltip(Loc.T("Apartment"));
                     }
                     else
                     {
                         ImGuiEx.Text(Colors.TabYellow, Lang.SymbolSubdivision);
-                        ImGuiEx.Tooltip("Subdivision Apartment");
+                        ImGuiEx.Tooltip(Loc.T("Subdivision Apartment"));
                     }
                     ImGui.SameLine(0, 0);
                     ImGuiEx.Text($"{entry.Apartment.FancyDigits()}");

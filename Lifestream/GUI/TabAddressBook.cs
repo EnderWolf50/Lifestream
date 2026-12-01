@@ -145,7 +145,7 @@ public static unsafe class TabAddressBook
                 }
                 ImGui.SameLine();
                 ImGui.SetNextItemWidth(100f.Scale());
-                ImGuiEx.EnumCombo("##sort", ref book.SortMode, SortModeNames.ToDictionary(x => x.Key, x => Loc.T(x.Value)));
+                ImGuiEx.EnumCombo("##sort", ref book.SortMode, SortModeNames.ToDictionary(x => x.Key, x => Loc.Label(x.Value)));
                 ImGuiEx.Tooltip(Loc.T($"Select sort mode for this address book"));
                 ImGui.SameLine();
                 if(ImGui.Checkbox(Loc.T($"Default"), ref book.IsDefault))

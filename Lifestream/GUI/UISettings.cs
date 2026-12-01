@@ -21,10 +21,10 @@ internal static unsafe class UISettings
 
     internal static Dictionary<HouseEnterMode, string> HouseEnterModeNames() => new()
     {
-        [HouseEnterMode.None] = Loc.T("None"),
-        [HouseEnterMode.Walk_to_door] = Loc.T("Walk to door"),
-        [HouseEnterMode.Enter_house] = Loc.T("Enter house"),
-        [HouseEnterMode.Enter_workshop] = Loc.T("Enter workshop"),
+        [HouseEnterMode.None] = Loc.Label("None"),
+        [HouseEnterMode.Walk_to_door] = Loc.Label("Walk to door"),
+        [HouseEnterMode.Enter_house] = Loc.Label("Enter house"),
+        [HouseEnterMode.Enter_workshop] = Loc.Label("Enter workshop"),
     };
 
     internal static void Draw()
@@ -45,7 +45,7 @@ internal static unsafe class UISettings
         .Widget(() =>
         {
             ImGui.SetNextItemWidth(200f.Scale());
-            ImGuiEx.EnumCombo(Loc.T($"Teleport world change gateway"), ref C.WorldChangeAetheryte, Lang.WorldChangeAetherytes.ToDictionary(x => x.Key, x => Loc.T(x.Value)));
+            ImGuiEx.EnumCombo(Loc.Label("Teleport world change gateway"), ref C.WorldChangeAetheryte, Lang.WorldChangeAetherytes.ToDictionary(x => x.Key, x => Loc.Label(x.Value)));
             ImGuiEx.HelpMarker(Loc.T($"Where would you like to teleport for world changes"));
             ImGui.Checkbox(Loc.T($"Teleport to specific aethernet destination after world/dc visit"), ref C.WorldVisitTPToAethernet);
             if(C.WorldVisitTPToAethernet)
@@ -81,16 +81,16 @@ internal static unsafe class UISettings
         .Widget(() =>
         {
             ImGui.SetNextItemWidth(200f.Scale());
-            ImGuiEx.EnumCombo(Loc.T("\"/li\" command behavior"), ref C.LiCommandBehavior, new Dictionary<LiCommandBehavior, string>
+            ImGuiEx.EnumCombo(Loc.Label("\"/li\" command behavior"), ref C.LiCommandBehavior, new Dictionary<LiCommandBehavior, string>
             {
-                [LiCommandBehavior.Return_to_Home_World] = Loc.T("Return to Home World"),
-                [LiCommandBehavior.Open_World_Change_Menu] = Loc.T("Open World Change Menu"),
-                [LiCommandBehavior.Open_Configuration] = Loc.T("Open Configuration"),
-                [LiCommandBehavior.Do_Nothing] = Loc.T("Do Nothing"),
+                [LiCommandBehavior.Return_to_Home_World] = Loc.Label("Return to Home World"),
+                [LiCommandBehavior.Open_World_Change_Menu] = Loc.Label("Open World Change Menu"),
+                [LiCommandBehavior.Open_Configuration] = Loc.Label("Open Configuration"),
+                [LiCommandBehavior.Do_Nothing] = Loc.Label("Do Nothing"),
             });
             ImGui.Checkbox(Loc.T("When teleporting to your own apartment, enter inside"), ref C.EnterMyApartment);
             ImGui.SetNextItemWidth(150f.Scale());
-            ImGuiEx.EnumCombo(Loc.T("When teleporting to your/fc house, perform this action"), ref C.HouseEnterMode, HouseEnterModeNames());
+            ImGuiEx.EnumCombo(Loc.Label("When teleporting to your/fc house, perform this action"), ref C.HouseEnterMode, HouseEnterModeNames());
             ImGui.SetNextItemWidth(150f.Scale());
             if(ImGui.BeginCombo(Loc.T("Preferred Inn"), Utils.GetInnNameFromTerritory(C.PreferredInn), ImGuiComboFlags.HeightLarge))
             {
@@ -343,18 +343,18 @@ internal static unsafe class UISettings
                 {
                     ImGui.Indent();
                     ImGui.SetNextItemWidth(200f.Scale());
-                    ImGuiEx.EnumCombo(Loc.T("Horizontal base position"), ref C.PosHorizontal, new Dictionary<BasePositionHorizontal, string>
+                    ImGuiEx.EnumCombo(Loc.Label("Horizontal base position"), ref C.PosHorizontal, new Dictionary<BasePositionHorizontal, string>
                     {
-                        [BasePositionHorizontal.Middle] = Loc.T("Middle"),
-                        [BasePositionHorizontal.Left] = Loc.T("Left"),
-                        [BasePositionHorizontal.Right] = Loc.T("Right"),
+                        [BasePositionHorizontal.Middle] = Loc.Label("Middle"),
+                        [BasePositionHorizontal.Left] = Loc.Label("Left"),
+                        [BasePositionHorizontal.Right] = Loc.Label("Right"),
                     });
                     ImGui.SetNextItemWidth(200f.Scale());
-                    ImGuiEx.EnumCombo(Loc.T("Vertical base position"), ref C.PosVertical, new Dictionary<BasePositionVertical, string>
+                    ImGuiEx.EnumCombo(Loc.Label("Vertical base position"), ref C.PosVertical, new Dictionary<BasePositionVertical, string>
                     {
-                        [BasePositionVertical.Middle] = Loc.T("Middle"),
-                        [BasePositionVertical.Top] = Loc.T("Top"),
-                        [BasePositionVertical.Bottom] = Loc.T("Bottom"),
+                        [BasePositionVertical.Middle] = Loc.Label("Middle"),
+                        [BasePositionVertical.Top] = Loc.Label("Top"),
+                        [BasePositionVertical.Bottom] = Loc.Label("Bottom"),
                     });
                     ImGui.SetNextItemWidth(200f.Scale());
                     ImGui.DragFloat2(Loc.T("Offset"), ref C.Offset);
@@ -366,7 +366,7 @@ internal static unsafe class UISettings
 
                 ImGui.SetNextItemWidth(100f.Scale());
                 fixed(int* ptr = &C.ButtonWidthArray[0])
-                fixed(byte* sptr = Loc.U8("Button left/right padding", nullTerminated: true))
+                fixed(byte* sptr = Loc.U8("Button left/right padding", nullTerminated: true, stableId: true))
                 {
                     ImGuiNative.InputInt3(sptr, ptr, ImGuiInputTextFlags.None);
                 }

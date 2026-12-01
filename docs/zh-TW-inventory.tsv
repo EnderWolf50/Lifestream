@@ -300,19 +300,19 @@ b45231840b	Lifestream/GUI/TabCustomAlias.cs	91	internal-id	-	~Command	Command=�
 434d6e1712	Lifestream/GUI/TabCustomAlias.cs	112	preserve	-				
 5fbbece2e6	Lifestream/GUI/TabCustomAlias.cs	133	translate	P1	Create move command after this command with player's position and territory		在此指令之後，以玩家的位置與區域建立移動指令	
 1486dbbb3e	Lifestream/GUI/TabCustomAlias.cs	137	translate	P1	Command {0}: {1}{2}	Command=項目#Addon:1783:0;Command=指令#Addon:4965:0	指令 {0}：{1}{2}	
-f98a10dcb9	Lifestream/GUI/TabCustomAlias.cs	147	translate	P1	Teleport to Aetheryte	Teleport=傳送#Addon:186:0;Aetheryte=乙太之光#Addon:8511:0	傳送至乙太之光	
-824f61b2a0	Lifestream/GUI/TabCustomAlias.cs	148	translate	P1	Move to point		移動至指定點	
-62cdfff41f	Lifestream/GUI/TabCustomAlias.cs	149	translate	P1	Navmesh to point		以 Navmesh 移動至指定點	
-635b28faaf	Lifestream/GUI/TabCustomAlias.cs	150	translate	P1	Change world	World=World#Addon:13634:0	切換 World	
-fc9844a0bd	Lifestream/GUI/TabCustomAlias.cs	151	translate	P1	Use Aethernet	Aethernet=都市傳送網#Addon:2720:0	使用都市傳送網	
-9d66318284	Lifestream/GUI/TabCustomAlias.cs	152	translate	P1	Circular movement		環形移動	
-1462b7e51e	Lifestream/GUI/TabCustomAlias.cs	153	translate	P1	Interact		互動	
-e2b944a61f	Lifestream/GUI/TabCustomAlias.cs	154	translate	P1	Mount Up	Mount=乘上坐騎#Addon:774:0	乘上坐騎	
-ac51297cc1	Lifestream/GUI/TabCustomAlias.cs	155	translate	P1	Select Yes	Yes=是#Addon:576:0	選擇「是」	
-69c3591fd7	Lifestream/GUI/TabCustomAlias.cs	156	translate	P1	Select List Option		選擇清單項目	
-b896284920	Lifestream/GUI/TabCustomAlias.cs	157	translate	P1	Confirm Contents Finder	Contents Finder=任務搜尋器#Addon:2500:0	確認任務搜尋器	
-055a8edfa4	Lifestream/GUI/TabCustomAlias.cs	158	translate	P1	Wait for Transition		等待切換	
-2bb2a81f06	Lifestream/GUI/TabCustomAlias.cs	159	translate	P1	Return to Home World	Return to Home World=返回原始 World#Lobby:1117:3	返回原始 World	
+f98a10dcb9	Lifestream/GUI/TabCustomAlias.cs	147	translate	P1	Teleport to Aetheryte	Teleport=傳送#Addon:186:0;Aetheryte=乙太之光#Addon:8511:0	傳送至乙太之光	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+824f61b2a0	Lifestream/GUI/TabCustomAlias.cs	148	translate	P1	Move to point		移動至指定點	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+62cdfff41f	Lifestream/GUI/TabCustomAlias.cs	149	translate	P1	Navmesh to point		以 Navmesh 移動至指定點	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+635b28faaf	Lifestream/GUI/TabCustomAlias.cs	150	translate	P1	Change world	World=World#Addon:13634:0	切換 World	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+fc9844a0bd	Lifestream/GUI/TabCustomAlias.cs	151	translate	P1	Use Aethernet	Aethernet=都市傳送網#Addon:2720:0	使用都市傳送網	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+9d66318284	Lifestream/GUI/TabCustomAlias.cs	152	translate	P1	Circular movement		環形移動	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+1462b7e51e	Lifestream/GUI/TabCustomAlias.cs	153	translate	P1	Interact		互動	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+e2b944a61f	Lifestream/GUI/TabCustomAlias.cs	154	translate	P1	Mount Up	Mount=乘上坐騎#Addon:774:0	乘上坐騎	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+ac51297cc1	Lifestream/GUI/TabCustomAlias.cs	155	translate	P1	Select Yes	Yes=是#Addon:576:0	選擇「是」	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+69c3591fd7	Lifestream/GUI/TabCustomAlias.cs	156	translate	P1	Select List Option		選擇清單項目	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+b896284920	Lifestream/GUI/TabCustomAlias.cs	157	translate	P1	Confirm Contents Finder	Contents Finder=任務搜尋器#Addon:2500:0	確認任務搜尋器	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+055a8edfa4	Lifestream/GUI/TabCustomAlias.cs	158	translate	P1	Wait for Transition		等待區域轉換	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+2bb2a81f06	Lifestream/GUI/TabCustomAlias.cs	159	translate	P1	Return to Home World	Return to Home World=返回原始 World#Lobby:1117:3	返回原始 World	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
 6f25bfec2b	Lifestream/GUI/TabCustomAlias.cs	169	preserve	-	 {0:F1}			
 61c295656c	Lifestream/GUI/TabCustomAlias.cs	173	preserve	-	 {0:F1} [{1}]			
 b1cda3d392	Lifestream/GUI/TabCustomAlias.cs	180	preserve	-	 [{0}]			
@@ -332,69 +332,70 @@ ac843096f9	Lifestream/GUI/TabCustomAlias.cs	287	translate	P1	Copy		複製
 0a72e6e032	Lifestream/GUI/TabCustomAlias.cs	299	translate	P1	Run		執行	
 661e80b876	Lifestream/GUI/TabCustomAlias.cs	304	translate	P1	Run and continue		執行並繼續	
 ecc8946e69	Lifestream/GUI/TabCustomAlias.cs	311	translate	P1	Alias kind		別名類型	
-a7cb6f83cc	Lifestream/GUI/TabCustomAlias.cs	317	translate	P1	Select aetheryte to teleport to		選擇要傳送的乙太之光	
-6e97a313ae	Lifestream/GUI/TabCustomAlias.cs	319	translate	P1	Skip teleport if already at aetheryte within this range		若已在乙太之光的此範圍內則略過傳送	
-b1a105c5b3	Lifestream/GUI/TabCustomAlias.cs	324	internal-id	-	walktopoint{0}			
-55d612534e	Lifestream/GUI/TabCustomAlias.cs	329	internal-id	-				
-540db4ae36	Lifestream/GUI/TabCustomAlias.cs	330	translate	P1	Scatter. Double-click to input manually.		分散範圍。按兩下可手動輸入。	
-b8cacd9950	Lifestream/GUI/TabCustomAlias.cs	341	translate	P1	Restrict movement to zone	zone=區域#glossary	限制只在此區域移動	
-6d88874ad2	Lifestream/GUI/TabCustomAlias.cs	341	translate	P1	No Restriction		不限制	
-5349b784bf	Lifestream/GUI/TabCustomAlias.cs	359	translate	P1	Remove Requirement	!Requirement=所需能力#Addon:13291:0	移除條件	
-e245af94c4	Lifestream/GUI/TabCustomAlias.cs	366	translate	P1	Set to {0}		設為 {0}	
-09d138afc8	Lifestream/GUI/TabCustomAlias.cs	369	internal-id	-	SpreadTerritory			
-2dc3dfa86b	Lifestream/GUI/TabCustomAlias.cs	371	translate	P1	Copy this property to adjacent commands...		將此屬性複製到相鄰的指令…	
-db3531177c	Lifestream/GUI/TabCustomAlias.cs	372	internal-id	-	SpreadTerritory			
-2978c9bec9	Lifestream/GUI/TabCustomAlias.cs	374	translate	P1	Copy territory requirement:\n{0}		複製區域條件：\n{0}	
-5b7e5009c5	Lifestream/GUI/TabCustomAlias.cs	375	translate	P1	Up or down until command number:		向上或向下直到指令編號：	
-f04407603c	Lifestream/GUI/TabCustomAlias.cs	377	internal-id	-				
-217029c67e	Lifestream/GUI/TabCustomAlias.cs	379	translate	P1	OK		確定	
-6ac84521f6	Lifestream/GUI/TabCustomAlias.cs	384	translate	P1	To all the commands within this alias		複製到此別名內的所有指令	
-4e624fc6c5	Lifestream/GUI/TabCustomAlias.cs	397	translate	P1	Use TextAdvance for movement. Flight settings are inherited from TextAdvance.		使用 TextAdvance 移動。飛行設定沿用 TextAdvance 的設定。	
-bb0c1ab6b6	Lifestream/GUI/TabCustomAlias.cs	408	translate	P1	Extra Points:		額外的點：	
-d76f039411	Lifestream/GUI/TabCustomAlias.cs	414	internal-id	-	Point{0}			
-6cd131d7f6	Lifestream/GUI/TabCustomAlias.cs	416	internal-id	-	walktopointextra{0}{1}			
-6daec3af25	Lifestream/GUI/TabCustomAlias.cs	430	translate	P1	Add Extra Point		新增額外的點	
-55954fca72	Lifestream/GUI/TabCustomAlias.cs	434	translate	P1	Random point will be selected. Scatter will remain the same across all points.		將隨機選擇一個點。所有點的分散範圍相同。	
-bb06029e48	Lifestream/GUI/TabCustomAlias.cs	441	translate	P1	"Fly for movement. Don't forget to use ""Mount Up"" command before. "	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	飛行移動。別忘了先使用「乘上坐騎」指令。	
-871923481a	Lifestream/GUI/TabCustomAlias.cs	449	translate	P1	Select world	Select World=選擇 World#Lobby:1158:3	選擇 World	
-e65b682ac9	Lifestream/GUI/TabCustomAlias.cs	455	translate	P1	Select aethernet shard to teleport to	Aethernet Shard=都市傳送網#PlaceName:1231:0;Aethernet Shard=內部乙太之光#PlaceName:1300:0;Aethernet Shard=城內乙太之晶#Aetheryte:1:0;Aethernet Shard=簡易乙太之光#EObjName:2003395:0;Aethernet Shard=島內乙太之光#EObjName:2009421:0;Aethernet Shard=臨時乙太之光#EObjName:2011142:0	選擇要傳送的城內乙太之晶	
-dc3bea41e4	Lifestream/GUI/TabCustomAlias.cs	455	translate	P1	- Not selected -		- 未選擇 -	
-f9cdace3e4	Lifestream/GUI/TabCustomAlias.cs	457	internal-id	-	Filter{0}			
-ea4d8715d5	Lifestream/GUI/TabCustomAlias.cs	459	internal-id	-				
-e55f01fe72	Lifestream/GUI/TabCustomAlias.cs	459	translate	P1	Filter		篩選	
-bed2c9a616	Lifestream/GUI/TabCustomAlias.cs	469	preserve	-	{0}:			
-c8e7de269c	Lifestream/GUI/TabCustomAlias.cs	476	preserve	-	{0}			
-c37a5a4631	Lifestream/GUI/TabCustomAlias.cs	490	internal-id	-	circular			
-66eed61b49	Lifestream/GUI/TabCustomAlias.cs	492	preserve	-	1			
-ffce040232	Lifestream/GUI/TabCustomAlias.cs	493	preserve	-	1			
-02f234959d	Lifestream/GUI/TabCustomAlias.cs	497	translate	P1	Center point: 	Center=中#Addon:14104:0	中心點：	
-f1fdb465ac	Lifestream/GUI/TabCustomAlias.cs	499	internal-id	-	center			
-ff02edce36	Lifestream/GUI/TabCustomAlias.cs	502	translate	P1	Exit point: 		離開點：	
-54ab12aab7	Lifestream/GUI/TabCustomAlias.cs	504	internal-id	-	exit{0}			
-461c412706	Lifestream/GUI/TabCustomAlias.cs	505	translate	P1	Finish by walking to exit point		最後步行到離開點	
-dc0d507fd0	Lifestream/GUI/TabCustomAlias.cs	508	translate	P1	Precision: 		精確度：	
-b4cb667469	Lifestream/GUI/TabCustomAlias.cs	511	internal-id	-				
-0811fcb891	Lifestream/GUI/TabCustomAlias.cs	514	translate	P1	Tolerance: 		容許度：	
-e395143cfc	Lifestream/GUI/TabCustomAlias.cs	517	internal-id	-				
-6c2bc4eb13	Lifestream/GUI/TabCustomAlias.cs	520	translate	P1	Distance limit: 	Distance=距離#Addon:6691:0	距離上限：	
-87125a706c	Lifestream/GUI/TabCustomAlias.cs	523	internal-id	-				
-c8f38bd92b	Lifestream/GUI/TabCustomAlias.cs	539	internal-id	-				
-c0eb1c7a70	Lifestream/GUI/TabCustomAlias.cs	541	preserve	-	-			
-fa0ba1a6ee	Lifestream/GUI/TabCustomAlias.cs	544	internal-id	-				
-972bf1f699	Lifestream/GUI/TabCustomAlias.cs	552	translate	P1	To target: {0:F1}		與目標距離：{0:F1}	
-490f307312	Lifestream/GUI/TabCustomAlias.cs	562	translate	P1	Data ID	!ID=編號#Addon:1897:0	Data ID	
-09a159f1a6	Lifestream/GUI/TabCustomAlias.cs	564	translate	P1	Target		目標	
-cc64b6e5cd	Lifestream/GUI/TabCustomAlias.cs	568	translate	P1	Approach before interacting to this distance		互動前先靠近至此距離	
-01634b41c8	Lifestream/GUI/TabCustomAlias.cs	572	translate	P1	Only mount up if enabled in configuration		僅在設定中啟用時乘上坐騎	
-47de140076	Lifestream/GUI/TabCustomAlias.cs	576	translate	P1	List entries that you would like to select/confirm:		列出要選擇／確認的項目：	
-261b14a205	Lifestream/GUI/TabCustomAlias.cs	577	preserve	-	ItemLst			
-0f7491972e	Lifestream/GUI/TabCustomAlias.cs	577	preserve	-	~1			
-c9ed6eab5c	Lifestream/GUI/TabCustomAlias.cs	577	preserve	-	2			
-a5a659d506	Lifestream/GUI/TabCustomAlias.cs	586	internal-id	-				
-9ae062faa7	Lifestream/GUI/TabCustomAlias.cs	599	translate	P1	Add New Option		新增選項	
-7ec72c06f1	Lifestream/GUI/TabCustomAlias.cs	601	preserve	-				
-cd590596f5	Lifestream/GUI/TabCustomAlias.cs	607	translate	P1	Skip on screen fade		畫面淡出時略過	
-51d7c8dc49	Lifestream/GUI/TabCustomAlias.cs	612	translate	P1	Require territory change		需要切換區域	
+55d612534e	Lifestream/GUI/TabCustomAlias.cs	313	internal-id	-				
+a7cb6f83cc	Lifestream/GUI/TabCustomAlias.cs	325	translate	P1	Select aetheryte to teleport to		選擇要傳送的乙太之光	
+6e97a313ae	Lifestream/GUI/TabCustomAlias.cs	327	translate	P1	Skip teleport if already at aetheryte within this range		若已在乙太之光的此範圍內則略過傳送	
+b1a105c5b3	Lifestream/GUI/TabCustomAlias.cs	332	internal-id	-	walktopoint{0}			
+f04407603c	Lifestream/GUI/TabCustomAlias.cs	337	internal-id	-				
+540db4ae36	Lifestream/GUI/TabCustomAlias.cs	338	translate	P1	Scatter. Double-click to input manually.		分散範圍。按兩下可手動輸入。	
+b8cacd9950	Lifestream/GUI/TabCustomAlias.cs	349	translate	P1	Restrict movement to zone	zone=區域#glossary	限制只在此區域移動	
+6d88874ad2	Lifestream/GUI/TabCustomAlias.cs	349	translate	P1	No Restriction		不限制	
+5349b784bf	Lifestream/GUI/TabCustomAlias.cs	367	translate	P1	Remove Requirement	!Requirement=所需能力#Addon:13291:0	移除條件	
+e245af94c4	Lifestream/GUI/TabCustomAlias.cs	374	translate	P1	Set to {0}		設為 {0}	
+09d138afc8	Lifestream/GUI/TabCustomAlias.cs	377	internal-id	-	SpreadTerritory			
+2dc3dfa86b	Lifestream/GUI/TabCustomAlias.cs	379	translate	P1	Copy this property to adjacent commands...		將此屬性複製到相鄰的指令…	
+db3531177c	Lifestream/GUI/TabCustomAlias.cs	380	internal-id	-	SpreadTerritory			
+2978c9bec9	Lifestream/GUI/TabCustomAlias.cs	382	translate	P1	Copy territory requirement:\n{0}		複製區域條件：\n{0}	
+5b7e5009c5	Lifestream/GUI/TabCustomAlias.cs	383	translate	P1	Up or down until command number:		向上或向下直到指令編號：	
+ea4d8715d5	Lifestream/GUI/TabCustomAlias.cs	385	internal-id	-				
+217029c67e	Lifestream/GUI/TabCustomAlias.cs	387	translate	P1	OK		確定	
+6ac84521f6	Lifestream/GUI/TabCustomAlias.cs	392	translate	P1	To all the commands within this alias		複製到此別名內的所有指令	
+4e624fc6c5	Lifestream/GUI/TabCustomAlias.cs	405	translate	P1	Use TextAdvance for movement. Flight settings are inherited from TextAdvance.		使用 TextAdvance 移動。飛行設定沿用 TextAdvance 的設定。	
+bb0c1ab6b6	Lifestream/GUI/TabCustomAlias.cs	416	translate	P1	Extra Points:		額外的點：	
+d76f039411	Lifestream/GUI/TabCustomAlias.cs	422	internal-id	-	Point{0}			
+6cd131d7f6	Lifestream/GUI/TabCustomAlias.cs	424	internal-id	-	walktopointextra{0}{1}			
+6daec3af25	Lifestream/GUI/TabCustomAlias.cs	438	translate	P1	Add Extra Point		新增額外的點	
+55954fca72	Lifestream/GUI/TabCustomAlias.cs	442	translate	P1	Random point will be selected. Scatter will remain the same across all points.		將隨機選擇一個點。所有點的分散範圍相同。	
+bb06029e48	Lifestream/GUI/TabCustomAlias.cs	449	translate	P1	"Fly for movement. Don't forget to use ""Mount Up"" command before. "	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	飛行移動。別忘了先使用「乘上坐騎」指令。	
+871923481a	Lifestream/GUI/TabCustomAlias.cs	457	translate	P1	Select world	Select World=選擇 World#Lobby:1158:3	選擇 World	
+e65b682ac9	Lifestream/GUI/TabCustomAlias.cs	463	translate	P1	Select aethernet shard to teleport to	Aethernet Shard=都市傳送網#PlaceName:1231:0;Aethernet Shard=內部乙太之光#PlaceName:1300:0;Aethernet Shard=城內乙太之晶#Aetheryte:1:0;Aethernet Shard=簡易乙太之光#EObjName:2003395:0;Aethernet Shard=島內乙太之光#EObjName:2009421:0;Aethernet Shard=臨時乙太之光#EObjName:2011142:0	選擇要傳送的城內乙太之晶	
+dc3bea41e4	Lifestream/GUI/TabCustomAlias.cs	463	translate	P1	- Not selected -		- 未選擇 -	
+f9cdace3e4	Lifestream/GUI/TabCustomAlias.cs	465	internal-id	-	Filter{0}			
+b4cb667469	Lifestream/GUI/TabCustomAlias.cs	467	internal-id	-				
+e55f01fe72	Lifestream/GUI/TabCustomAlias.cs	467	translate	P1	Filter		篩選	
+bed2c9a616	Lifestream/GUI/TabCustomAlias.cs	477	preserve	-	{0}:			
+c8e7de269c	Lifestream/GUI/TabCustomAlias.cs	484	preserve	-	{0}			
+c37a5a4631	Lifestream/GUI/TabCustomAlias.cs	498	internal-id	-	circular			
+66eed61b49	Lifestream/GUI/TabCustomAlias.cs	500	preserve	-	1			
+ffce040232	Lifestream/GUI/TabCustomAlias.cs	501	preserve	-	1			
+02f234959d	Lifestream/GUI/TabCustomAlias.cs	505	translate	P1	Center point: 	Center=中#Addon:14104:0	中心點：	
+f1fdb465ac	Lifestream/GUI/TabCustomAlias.cs	507	internal-id	-	center			
+ff02edce36	Lifestream/GUI/TabCustomAlias.cs	510	translate	P1	Exit point: 		離開點：	
+54ab12aab7	Lifestream/GUI/TabCustomAlias.cs	512	internal-id	-	exit{0}			
+461c412706	Lifestream/GUI/TabCustomAlias.cs	513	translate	P1	Finish by walking to exit point		最後步行到離開點	
+dc0d507fd0	Lifestream/GUI/TabCustomAlias.cs	516	translate	P1	Precision: 		精確度：	
+e395143cfc	Lifestream/GUI/TabCustomAlias.cs	519	internal-id	-				
+0811fcb891	Lifestream/GUI/TabCustomAlias.cs	522	translate	P1	Tolerance: 		容許度：	
+87125a706c	Lifestream/GUI/TabCustomAlias.cs	525	internal-id	-				
+6c2bc4eb13	Lifestream/GUI/TabCustomAlias.cs	528	translate	P1	Distance limit: 	Distance=距離#Addon:6691:0	距離上限：	
+c8f38bd92b	Lifestream/GUI/TabCustomAlias.cs	531	internal-id	-				
+fa0ba1a6ee	Lifestream/GUI/TabCustomAlias.cs	547	internal-id	-				
+c0eb1c7a70	Lifestream/GUI/TabCustomAlias.cs	549	preserve	-	-			
+a5a659d506	Lifestream/GUI/TabCustomAlias.cs	552	internal-id	-				
+972bf1f699	Lifestream/GUI/TabCustomAlias.cs	560	translate	P1	To target: {0:F1}		與目標距離：{0:F1}	
+490f307312	Lifestream/GUI/TabCustomAlias.cs	570	translate	P1	Data ID	!ID=編號#Addon:1897:0	Data ID	
+09a159f1a6	Lifestream/GUI/TabCustomAlias.cs	572	translate	P1	Target		目標	
+cc64b6e5cd	Lifestream/GUI/TabCustomAlias.cs	576	translate	P1	Approach before interacting to this distance		互動前先靠近至此距離	
+01634b41c8	Lifestream/GUI/TabCustomAlias.cs	580	translate	P1	Only mount up if enabled in configuration		僅在設定中啟用時乘上坐騎	
+47de140076	Lifestream/GUI/TabCustomAlias.cs	584	translate	P1	List entries that you would like to select/confirm:		列出要選擇／確認的項目：	
+261b14a205	Lifestream/GUI/TabCustomAlias.cs	585	preserve	-	ItemLst			
+0f7491972e	Lifestream/GUI/TabCustomAlias.cs	585	preserve	-	~1			
+c9ed6eab5c	Lifestream/GUI/TabCustomAlias.cs	585	preserve	-	2			
+7ec72c06f1	Lifestream/GUI/TabCustomAlias.cs	594	preserve	-				
+9ae062faa7	Lifestream/GUI/TabCustomAlias.cs	607	translate	P1	Add New Option		新增選項	
+8541f214ec	Lifestream/GUI/TabCustomAlias.cs	609	preserve	-				
+cd590596f5	Lifestream/GUI/TabCustomAlias.cs	615	translate	P1	Skip on screen fade		畫面淡出時略過	
+51d7c8dc49	Lifestream/GUI/TabCustomAlias.cs	620	translate	P1	Require territory change		需要切換區域	
 d764acd693	Lifestream/GUI/TabMultipath.cs	17	translate	P1	Add		新增	
 015f893be4	Lifestream/GUI/TabMultipath.cs	25	translate	P1	Paste		貼上	
 ee8064a331	Lifestream/GUI/TabMultipath.cs	30	preserve	-	 - copy			
@@ -866,7 +867,7 @@ b3e72e5c7f	Lifestream/GUI/UISettings.cs	20	preserve	-
 ad3dc34123	Lifestream/GUI/UISettings.cs	24	translate	P1	None		無	
 80ec78a05e	Lifestream/GUI/UISettings.cs	25	translate	P1	Walk to door		走到門口	
 d003418bc9	Lifestream/GUI/UISettings.cs	26	translate	P1	Enter house		進入房屋	
-83c63e45ce	Lifestream/GUI/UISettings.cs	27	translate	P1	Enter workshop		進入工坊	
+83c63e45ce	Lifestream/GUI/UISettings.cs	27	translate	P1	Enter workshop		進入公會工坊	
 9fc3146441	Lifestream/GUI/UISettings.cs	32	translate	P1	General		一般	
 c744f1ee32	Lifestream/GUI/UISettings.cs	32	translate	P1	Overlay	overlay=覆蓋層#glossary	覆蓋層	
 eae7707bbc	Lifestream/GUI/UISettings.cs	32	translate	P1	Expert		進階	

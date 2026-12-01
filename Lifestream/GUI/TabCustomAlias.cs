@@ -189,7 +189,7 @@ public static class TabCustomAlias
         }
         else if(x.Kind == CustomAliasKind.Use_Aethernet)
         {
-            return $" [{Utils.KnownAetherytes.SafeSelect(x.Aetheryte, x.Aetheryte.ToString())}]";
+            return $" [{Utils.AethernetDisplayName(x.Aetheryte, Utils.KnownAetherytes.SafeSelect(x.Aetheryte, x.Aetheryte.ToString()))}]";
         }
         else if(x.Kind == CustomAliasKind.Change_world)
         {
@@ -460,14 +460,14 @@ public static class TabCustomAlias
         if(command.Kind == CustomAliasKind.Use_Aethernet)
         {
             ImGui.SetNextItemWidth(150f.Scale());
-            if(ImGui.BeginCombo(Loc.T("Select aethernet shard to teleport to"), command.Aetheryte == 0 ? Loc.T("- Not selected -") : Utils.KnownAetherytes.SafeSelect(command.Aetheryte, command.Aetheryte.ToString()), ImGuiComboFlags.HeightLarge))
+            if(ImGui.BeginCombo(Loc.T("Select aethernet shard to teleport to"), command.Aetheryte == 0 ? Loc.T("- Not selected -") : Utils.AethernetDisplayName(command.Aetheryte, Utils.KnownAetherytes.SafeSelect(command.Aetheryte, command.Aetheryte.ToString())), ImGuiComboFlags.HeightLarge))
             {
                 ref var filter = ref Ref<string>.Get($"Filter{command.ID}");
                 ImGui.SetNextItemWidth(200f);
                 ImGui.InputTextWithHint("##filter", Loc.T("Filter"), ref filter, 50);
                 foreach(var x in Utils.KnownAetherytesByCategories)
                 {
-                    bool shouldHide(ref string filter, KeyValuePair<uint, string> v) => filter.Length > 0 && !v.Value.Contains(filter, StringComparison.OrdinalIgnoreCase) && !x.Key.Contains(filter, StringComparison.OrdinalIgnoreCase);
+                    bool shouldHide(ref string filter, KeyValuePair<uint, string> v) => filter.Length > 0 && !v.Value.Contains(filter, StringComparison.OrdinalIgnoreCase) && !Utils.AethernetDisplayName(v.Key, v.Value).Contains(filter, StringComparison.OrdinalIgnoreCase) && !x.Key.Contains(filter, StringComparison.OrdinalIgnoreCase);
                     foreach(var v in x.Value)
                     {
                         if(!shouldHide(ref filter, v)) goto Display;
@@ -481,7 +481,7 @@ public static class TabCustomAlias
                         if(shouldHide(ref filter, v)) continue;
                         var sel = command.Aetheryte == v.Key;
                         if(sel && ImGui.IsWindowAppearing()) ImGui.SetScrollHereY();
-                        if(ImGui.Selectable($"{v.Value}##{v.Key}", sel))
+                        if(ImGui.Selectable($"{Utils.AethernetDisplayName(v.Key, v.Value)}##{v.Key}", sel))
                         {
                             command.Aetheryte = v.Key;
                         }

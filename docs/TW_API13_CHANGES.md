@@ -31,6 +31,7 @@ Reference changes not ported:
 - Version and repository metadata: the `Version` and `RepoUrl` edits in `83077d0`, `f4b088d`, `b982d18`, `da828c5`, `851230d`, `8d1b5f7`.
 - `Lifestream/CSExtensions/AddonAreaMapExtensions.cs` rewrite in `83077d0`: replaces a C# extension block with a static method for an older compiler. This build compiles the original, and the offset (1968) is unchanged.
 - Behaviour changes: the Taiwan world aliases and `NormalizeTaiwanWorldName` (English and short names such as Bahamut or 巴哈 for `/li`, `b982d18`, `da828c5`); the single-column Taiwan layout of the travel window (`b982d18`, `851230d`); the retainer shortcut `/li ren` and the custom alias actions (`8d1b5f7`).
+- Firmament name (2026-12-02): the aethernet name table (`Utils.KnownAetherytesByCategories`) stores the Firmament entry as upstream's English `Firmament` again. The localization had stored `Loc.T("Firmament")`, and `GetAethernetNameWithOverrides` hands that name to the `AethernetTeleportToFirmament` and `AethernetTeleportById` IPC, custom `Use_Aethernet` aliases and `/li firmament`, whose matcher (`TaskTryTpToAethernetDestination.cs`) compares with English `Firmament`: under `tw` every one failed with `No destination 蒼天街 found`, so Questionable stalled on Firmament steps. `Utils.AethernetDisplayName` translates the entry where the custom-alias tab draws and filters it.
 
 ## Build and package
 
@@ -59,6 +60,7 @@ Last verified build: 2026-11-27, commit `5a58a29b170f9717a74d4c34000dd1239225abd
 Pending (settings and aliases): with Dalamud language `tw`, check the `/li` shortcut and house-entry choices, housing override, overlay position options and button-padding field, and command labels in Custom Alias. Check the same controls after switching to English. The zone instance wording is 分流 in `tw`.
 
 Pending (kept-English decisions): with Dalamud language `tw`, check the `/li` autocompletion overlay (`DC World` → `資料中心`, `World` → `伺服器`), settings, address book, custom alias, help tab and plugin installer description/punchline show `伺服器`; switch to English and check the original English returns.
+- Firmament name: with Dalamud language `tw`, stand at the Foundation aetheryte with the Firmament enabled and run `/li firmament`, a custom alias set to 蒼天街, and a Questionable step that teleports to the Firmament; each one reaches the Firmament. The custom-alias aethernet combo shows and filters 蒼天街; in English it shows `Firmament` as upstream.
 
 Confirmed in game: none.
 

@@ -1967,175 +1967,175 @@ cd8148cca1	Lifestream/Utils.cs	66	internal-id	-	Use InitiateTravelFromCharaSelec
 0fd19e2ad9	Lifestream/Utils.cs	248	translate	P0	[Lifestream] Destination (Aethernet): {0} at {1}	Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0;Aethernet=都市傳送網#Addon:2720:0;Aethernet=傳送網#Addon:2735:0	[Lifestream] 目的地（都市傳送網）：{1} 的 {0}	
 f56d3ed91d	Lifestream/Utils.cs	260	translate	P0	[Lifestream] Destination (Place): {0} at {1}	Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0;!Place=佈置#Addon:1751:0;!Place=名次#Addon:9118:0;!Place=對象#Addon:9318:0	[Lifestream] 目的地（地點）：{1} 的 {0}	
 44d032df08	Lifestream/Utils.cs	272	translate	P0	[Lifestream] Destination (Zone): {0} at {1}	Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0;zone=區域#glossary	[Lifestream] 目的地（區域）：{1} 的 {0}	
-b2d5032c3b	Lifestream/Utils.cs	369	translate	P1	Firmament		蒼天街	
-e3d7a1704f	Lifestream/Utils.cs	408	parser	-	Dalamud.FindAnything			
-ee44f3dce8	Lifestream/Utils.cs	419	internal-id	-	Lumina.Excel.Sheets.{0}			
-5e7818fb7a	Lifestream/Utils.cs	422	preserve	-	GetExcelSheet			
-d1f4f02935	Lifestream/Utils.cs	422	preserve	-	GetRow			
-2679bc5e57	Lifestream/Utils.cs	437	preserve	-	GetRow			
-d7997ce602	Lifestream/Utils.cs	454	parser	-	^<([a-z]+):([0-9]+):([a-z]+)>$			
-99c95d6e49	Lifestream/Utils.cs	457	parser	-	^<QuestDialogueText:([a-z_/0-9]+):([0-9]+):([a-z]+)>$			
-e4c3fc808d	Lifestream/Utils.cs	466	preserve	-	@			
-d55d3c1af9	Lifestream/Utils.cs	532	preserve	-	#{0:X16}			
-f819036445	Lifestream/Utils.cs	539	parser	-	System.Windows.Forms			
-80d02ed8e3	Lifestream/Utils.cs	540	preserve	-	System.Windows.Forms.Clipboard			
-d243678427	Lifestream/Utils.cs	541	preserve	-	ContainsFileDropList			
-56d538f808	Lifestream/Utils.cs	543	preserve	-	GetFileDropList			
-3769b591fa	Lifestream/Utils.cs	546	preserve	-	{0}			
-6792f19300	Lifestream/Utils.cs	567	preserve	-	PlayerMounted			
-5ddd785e00	Lifestream/Utils.cs	568	preserve	-	DismountPlayer			
-191bb7d841	Lifestream/Utils.cs	570	log	-	Dismounting...			
-5967a6a7db	Lifestream/Utils.cs	575	preserve	-	PlayerMounted			
-6455ac8221	Lifestream/Utils.cs	599	translate	P1	All		全部	
-4adec85a2e	Lifestream/Utils.cs	652	translate	P0	Character {0}@{1} can not travel from {2} to {3}. Access Lifestream - Travel Block to change it.	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0;!Travel=地圖&移動#MainCommandCategory:4:1	角色 {0}@{1} 無法從 {2} 移動到 {3}。可在 Lifestream 的「移動封鎖」中變更。	
-34fa467f3d	Lifestream/Utils.cs	660	preserve	-	LifestreamGenericThrottle			
-05ffa7e594	Lifestream/Utils.cs	663	preserve	-	LifestreamGenericThrottle			
-a202670274	Lifestream/Utils.cs	667	internal-id	-	{0}_screenToWorldSelector			
-8db72a6161	Lifestream/Utils.cs	675	translate	P1	Point: {0:F2}\nLeft-click to finish		點：{0:F2}\n按左鍵完成	
-fd29c4161f	Lifestream/Utils.cs	686	internal-id	-	{0}_screenToWorldSelector			
-fa9f3dbef2	Lifestream/Utils.cs	696	internal-id	-	{0}_screenToWorldSelector			
-73ab883485	Lifestream/Utils.cs	705	translate	P1	Point: {0:F2}\nLeft-click to finish		點：{0:F2}\n按左鍵完成	
-d60b55752f	Lifestream/Utils.cs	716	internal-id	-	{0}_screenToWorldSelector			
-d303c5a6bd	Lifestream/Utils.cs	744	internal-id	-				
-93ea0aa23a	Lifestream/Utils.cs	746	internal-id	-	myPos{0}			
-c4b652ad9e	Lifestream/Utils.cs	750	translate	P1	To player positon		設為玩家位置	
-595c68b626	Lifestream/Utils.cs	752	internal-id	-	target{0}			
-c897ff7d19	Lifestream/Utils.cs	756	translate	P1	To target positon		設為目標位置	
-6fb68c82b7	Lifestream/Utils.cs	758	internal-id	-	target{0}			
-666eab48c6	Lifestream/Utils.cs	763	translate	P1	Select with mouse		用滑鼠選擇	
-23dfbae138	Lifestream/Utils.cs	770	translate	P1	To map flag	flag=旗標#glossary	設為地圖旗標	
-4274f08dc0	Lifestream/Utils.cs	773	internal-id	-	splatoon{0}			
-04ec5fbf00	Lifestream/Utils.cs	777	internal-id	-	Splatoon			
-49b346a3d5	Lifestream/Utils.cs	779	preserve	-	Splatoon.ConfigGui.CGuiLayouts.LayoutDrawSelector			
-6c64d68b6c	Lifestream/Utils.cs	779	preserve	-	CurrentElement			
-7640a9b9d7	Lifestream/Utils.cs	782	preserve	-	refX			
-3304b91085	Lifestream/Utils.cs	782	preserve	-	refZ			
-a1ac731a2a	Lifestream/Utils.cs	782	preserve	-	refY			
-92b11be094	Lifestream/Utils.cs	787	translate	P0	Element is not selected		尚未選擇元素	
-b453352ba8	Lifestream/Utils.cs	792	translate	P0	Splatoon is not installed		未安裝 Splatoon	
-4bddc4ef50	Lifestream/Utils.cs	798	translate	P0	An error occurred while retrieving element coordinates		取得元素座標時發生錯誤	
-d4341f5d10	Lifestream/Utils.cs	801	translate	P1	From selected Splatoon element		從選取的 Splatoon 元素取得	
-0e92ed9d10	Lifestream/Utils.cs	807	internal-id	-				
-5987e2cd24	Lifestream/Utils.cs	809	internal-id	-	myPos{0}			
-ff8511434b	Lifestream/Utils.cs	813	translate	P1	To player positon		設為玩家位置	
-76b4339116	Lifestream/Utils.cs	815	internal-id	-	target{0}			
-13b7bce573	Lifestream/Utils.cs	819	translate	P1	To target positon		設為目標位置	
-7cb3f368bc	Lifestream/Utils.cs	821	internal-id	-	target{0}			
-be372f71af	Lifestream/Utils.cs	826	translate	P1	Select with mouse		用滑鼠選擇	
-13c33b3bcb	Lifestream/Utils.cs	836	internal-id	-	splatoon{0}			
-1814db0ae6	Lifestream/Utils.cs	840	internal-id	-	Splatoon			
-80222f69f4	Lifestream/Utils.cs	842	preserve	-	Splatoon.ConfigGui.CGuiLayouts.LayoutDrawSelector			
-1914f21119	Lifestream/Utils.cs	842	preserve	-	CurrentElement			
-90289b93b5	Lifestream/Utils.cs	845	preserve	-	refX			
-a95fff263f	Lifestream/Utils.cs	845	preserve	-	refZ			
-9b60abf2cd	Lifestream/Utils.cs	845	preserve	-	refY			
-fce90fce56	Lifestream/Utils.cs	850	translate	P0	Element is not selected		尚未選擇元素	
-f26c771b71	Lifestream/Utils.cs	855	translate	P0	Splatoon is not installed		未安裝 Splatoon	
-b270453d13	Lifestream/Utils.cs	861	translate	P0	An error occurred while retrieving element coordinates		取得元素座標時發生錯誤	
-dfe3a76288	Lifestream/Utils.cs	864	translate	P1	From selected Splatoon element		從選取的 Splatoon 元素取得	
-c68153552d	Lifestream/Utils.cs	887	translate	P0	{0} is not unlocked, but {1} is, adjusting.		{0} 尚未解鎖，但 {1} 已解鎖，正在調整。	
-2e126d763e	Lifestream/Utils.cs	978	preserve	-	[Lifestream] {0}			
-834e169c06	Lifestream/Utils.cs	999	parser	-				
-9bb6d8c1e4	Lifestream/Utils.cs	1023	parser	-	(%worlds)%delimiter(%city)%delimiter(W|ward)%shortDelimiter%numeric%delimiter(P|plot)%shortDelimiter%numeric			
-34390a4949	Lifestream/Utils.cs	1024	log	-	Testing vs: {0}			
-ab8f2eb258	Lifestream/Utils.cs	1028	log	-	→Success: {0}			
-1950fb834b	Lifestream/Utils.cs	1034	parser	-	(%worlds)%delimiter(%city)%delimiter(W|ward)%shortDelimiter%numeric%optDelimiter(s|sub|subdivision)%delimiter(A|apartment)%shortDelimiter%numeric			
-6df8c8adb9	Lifestream/Utils.cs	1035	log	-	Testing vs: {0}			
-1cdaabafc9	Lifestream/Utils.cs	1039	log	-	→Success: {0}			
-0bd05724ce	Lifestream/Utils.cs	1045	parser	-	(%worlds)%delimiter(%city)%delimiter(W|ward)%shortDelimiter%numeric%delimiter(A|apartment)%shortDelimiter%numeric%optDelimiter(s|sub|subdivision)			
-feef53d60b	Lifestream/Utils.cs	1046	log	-	Testing vs: {0}			
-dcea4e3bcf	Lifestream/Utils.cs	1050	log	-	→Success: {0}			
-4608bdeb0e	Lifestream/Utils.cs	1056	parser	-	(%worlds)%delimiter(%city)%delimiter(W|ward)%shortDelimiter%numeric%delimiter(A|apartment)%shortDelimiter%numeric			
-5407df7b11	Lifestream/Utils.cs	1057	log	-	Testing vs: {0}			
-8893f66f6b	Lifestream/Utils.cs	1061	log	-	→Success: {0}			
-61e7fe1c74	Lifestream/Utils.cs	1067	parser	-	(%worlds)%delimiter(%city)%delimiter(W|ward|)%shortDelimiter%numeric%delimiter(P|plot|)%shortDelimiter%numeric			
-a5ab17703d	Lifestream/Utils.cs	1068	log	-	Testing vs: {0}			
-15dec9e6b2	Lifestream/Utils.cs	1072	log	-	→Success: {0}			
-0479989dd8	Lifestream/Utils.cs	1079	preserve	-	, 			
-c47a095e40	Lifestream/Utils.cs	1089	parser	-	goblet|the goblet|lavender beds|the lavender beds|lavender|lb|empy|empyreum|shiro|shirogane|mist	The Goblet=高腳孤丘#PlaceName:427:0;The Lavender Beds=薰衣草苗圃#PlaceName:426:0		
-69a62c4736	Lifestream/Utils.cs	1090	preserve	-	|			
-2fa00f62eb	Lifestream/Utils.cs	1090	internal-id	-	|[a-z]{3,30}			
-02886f13a9	Lifestream/Utils.cs	1091	parser	-	%worlds			
-8da64f490f	Lifestream/Utils.cs	1092	parser	-	%delimiter			
-28311914ff	Lifestream/Utils.cs	1092	parser	-	[\\s\\.\\,\\-\\(\\)\\t]{1,10}			
-10e92b510d	Lifestream/Utils.cs	1093	parser	-	%optDelimiter			
-29e502e848	Lifestream/Utils.cs	1093	parser	-	[\\s\\.\\,\\-\\(\\)\\t]{0,10}			
-999512a4c8	Lifestream/Utils.cs	1094	parser	-	%city			
-7999d032b0	Lifestream/Utils.cs	1095	parser	-	%shortDelimiter			
-872950a273	Lifestream/Utils.cs	1095	parser	-	[\\s\\.\\-\\t]{0,3}			
-45d4147581	Lifestream/Utils.cs	1096	parser	-	%numeric			
-c5052024d1	Lifestream/Utils.cs	1096	parser	-	([0-9]{1,2})			
-78f00cb1d9	Lifestream/Utils.cs	1136	parser	-	mist			
-2a54dd9afe	Lifestream/Utils.cs	1140	parser	-	goblet			
-bfe1357c57	Lifestream/Utils.cs	1144	parser	-	empy			
-1800c85c82	Lifestream/Utils.cs	1148	parser	-	shiro			
-e5a0665b57	Lifestream/Utils.cs	1152	parser	-	lavender			
-dba6d66cf3	Lifestream/Utils.cs	1152	parser	-	beds			
-cb496a8990	Lifestream/Utils.cs	1152	parser	-	lb			
-36f5d645e9	Lifestream/Utils.cs	1161	parser	-	TeleporterPlugin			
-20c971d9f4	Lifestream/Utils.cs	1193	translate	P0	Can not travel while character is not available	!Not Available=現在無法領取任務。#Addon:3681:0	目前無法取得角色，無法移動	
-78ea912bb2	Lifestream/Utils.cs	1198	translate	P0	Can not travel to {0}		無法移動到 {0}	
-8fbb3c195e	Lifestream/Utils.cs	1232	preserve	-	GeneratedHousingData.json			
-efe5bd6cb6	Lifestream/Utils.cs	1253	preserve	-	{0}			
-aac304bb3b	Lifestream/Utils.cs	1259	preserve	-	A			
-21b99920c1	Lifestream/Utils.cs	1260	preserve	-	{0}			
-dd5a1055fc	Lifestream/Utils.cs	1276	preserve	-	, 			
-290ee7ce81	Lifestream/Utils.cs	1277	preserve	-	???			
-e1914687c9	Lifestream/Utils.cs	1278	translate	P1	, Ward 	Ward=區#Addon:6351:0	，區號 	
-72e58022e1	Lifestream/Utils.cs	1282	translate	P1	, Plot 	Plot=號#Addon:6378:0	，土地編號 	
-c1227ec9cb	Lifestream/Utils.cs	1287	translate	P1	, Apartment 	Apartment=公寓#Addon:6710:0;Apartment=選擇房間#Addon:6777:0	，公寓 	
-304c6fa0d8	Lifestream/Utils.cs	1291	translate	P1	 (subdivision)		（擴建區）	
-2ec09eb888	Lifestream/Utils.cs	1333	preserve	-	_TitleMenu			
-8137c0b134	Lifestream/Utils.cs	1337	preserve	-	TitleDCWorldMap			
-fcf94f75ab	Lifestream/Utils.cs	1338	preserve	-	TitleConnect			
-446891c02c	Lifestream/Utils.cs	1379	preserve	-	{0}			
-078a26cc41	Lifestream/Utils.cs	1387	translate	P1	Autodetect		自動偵測	
-50839b603c	Lifestream/Utils.cs	1396	preserve	-	???			
-fac5705708	Lifestream/Utils.cs	1460	internal-id	-	Inventory	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0		
-9d94efd2d7	Lifestream/Utils.cs	1461	preserve	-	InventoryLarge			
-307b9959bc	Lifestream/Utils.cs	1462	preserve	-	AreaMap			
-357d3930b7	Lifestream/Utils.cs	1463	preserve	-	InventoryRetainerLarge			
-ec89c7f590	Lifestream/Utils.cs	1464	internal-id	-	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0		
-d57453617e	Lifestream/Utils.cs	1465	internal-id	-	Bank			
-3abc78f077	Lifestream/Utils.cs	1466	preserve	-	RetainerTask			
-3dd3d36681	Lifestream/Utils.cs	1467	preserve	-	RetainerList			
-422726000a	Lifestream/Utils.cs	1468	preserve	-	SelectYesNo			
-8d8fd47e79	Lifestream/Utils.cs	1469	preserve	-	SelectString			
-b241fd0cc9	Lifestream/Utils.cs	1470	preserve	-	SystemMenu			
-293f0f1bbe	Lifestream/Utils.cs	1471	preserve	-	MountNoteBook			
-b70a2a9aaa	Lifestream/Utils.cs	1472	preserve	-	FriendList			
-2b9d565940	Lifestream/Utils.cs	1473	preserve	-	BlackList			
-53c1723c77	Lifestream/Utils.cs	1474	internal-id	-	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0		
-b9d9ef04c9	Lifestream/Utils.cs	1475	preserve	-	ItemSearch			
-079310704c	Lifestream/Utils.cs	1476	preserve	-	MonsterNote			
-03395156ff	Lifestream/Utils.cs	1477	preserve	-	GatheringNote			
-3ae27465d8	Lifestream/Utils.cs	1478	preserve	-	RecipeNote			
-cc8da6e3e4	Lifestream/Utils.cs	1479	preserve	-	ContentsFinder			
-d04fc3944c	Lifestream/Utils.cs	1480	preserve	-	LookingForGroup			
-758a08db05	Lifestream/Utils.cs	1481	internal-id	-	Journal	Journal=日誌#Addon:450:0		
-40995191c0	Lifestream/Utils.cs	1482	preserve	-	ContentsInfo			
-be4df47a3e	Lifestream/Utils.cs	1483	preserve	-	SocialList			
-a194547f7a	Lifestream/Utils.cs	1484	internal-id	-	Macro	macro=巨集#glossary		
-ebfe5b5e2d	Lifestream/Utils.cs	1485	preserve	-	ConfigKeybind			
-8279a0cb1d	Lifestream/Utils.cs	1486	preserve	-	GSInfoGeneral			
-8710b9695b	Lifestream/Utils.cs	1487	preserve	-	ContentsInfo			
-18feb8f28d	Lifestream/Utils.cs	1488	preserve	-	PartyMemberList			
-39c4230537	Lifestream/Utils.cs	1489	preserve	-	ContentsFinderConfirm			
-b139eb6372	Lifestream/Utils.cs	1490	preserve	-	SelectString			
-7f8283bb20	Lifestream/Utils.cs	1502	preserve	-	AreaMap			
-4e0a8f1aca	Lifestream/Utils.cs	1668	preserve	-	SelectYesno			
-82a4aef74d	Lifestream/Utils.cs	1673	parser	-	 			
-c2a9061f38	Lifestream/Utils.cs	1673	parser	-				
-997e97cf16	Lifestream/Utils.cs	1675	parser	-	 			
-4f5a46c5fc	Lifestream/Utils.cs	1675	parser	-				
-2696116a2b	Lifestream/Utils.cs	1676	parser	-	 			
-b40ce54337	Lifestream/Utils.cs	1676	parser	-				
-56e3695e59	Lifestream/Utils.cs	1679	log	-	SelectYesno {0} addon {1}			
-030fd2cb67	Lifestream/Utils.cs	1695	preserve	-	WorldTravelSelect			
-d20c668ded	Lifestream/Utils.cs	1702	parser	-				
-607472d26f	Lifestream/Utils.cs	1712	preserve	-	TelepotTown			
-61e7328ba0	Lifestream/Utils.cs	1719	parser	-				
-63651be351	Lifestream/Utils.cs	1772	preserve	-	SelectString			
-ea43841d36	Lifestream/Utils.cs	1781	log	-	TrySelectSpecificEntry: selecting {0}/{1} as requested by {2}			
-9c786e4c89	Lifestream/Utils.cs	1800	preserve	-	{0}@{1}			
-56e8c552c0	Lifestream/Utils.cs	1812	preserve	-	{0}@{1}			
+b2d5032c3b	Lifestream/Utils.cs	369	translate	P1	Firmament		蒼天街	"wrapped at use: Utils.AethernetDisplayName; the entry stays English because the Firmament teleport matches ""Firmament"""
+e3d7a1704f	Lifestream/Utils.cs	411	parser	-	Dalamud.FindAnything			
+ee44f3dce8	Lifestream/Utils.cs	422	internal-id	-	Lumina.Excel.Sheets.{0}			
+5e7818fb7a	Lifestream/Utils.cs	425	preserve	-	GetExcelSheet			
+d1f4f02935	Lifestream/Utils.cs	425	preserve	-	GetRow			
+2679bc5e57	Lifestream/Utils.cs	440	preserve	-	GetRow			
+d7997ce602	Lifestream/Utils.cs	457	parser	-	^<([a-z]+):([0-9]+):([a-z]+)>$			
+99c95d6e49	Lifestream/Utils.cs	460	parser	-	^<QuestDialogueText:([a-z_/0-9]+):([0-9]+):([a-z]+)>$			
+e4c3fc808d	Lifestream/Utils.cs	469	preserve	-	@			
+d55d3c1af9	Lifestream/Utils.cs	535	preserve	-	#{0:X16}			
+f819036445	Lifestream/Utils.cs	542	parser	-	System.Windows.Forms			
+80d02ed8e3	Lifestream/Utils.cs	543	preserve	-	System.Windows.Forms.Clipboard			
+d243678427	Lifestream/Utils.cs	544	preserve	-	ContainsFileDropList			
+56d538f808	Lifestream/Utils.cs	546	preserve	-	GetFileDropList			
+3769b591fa	Lifestream/Utils.cs	549	preserve	-	{0}			
+6792f19300	Lifestream/Utils.cs	570	preserve	-	PlayerMounted			
+5ddd785e00	Lifestream/Utils.cs	571	preserve	-	DismountPlayer			
+191bb7d841	Lifestream/Utils.cs	573	log	-	Dismounting...			
+5967a6a7db	Lifestream/Utils.cs	578	preserve	-	PlayerMounted			
+6455ac8221	Lifestream/Utils.cs	602	translate	P1	All		全部	
+4adec85a2e	Lifestream/Utils.cs	655	translate	P0	Character {0}@{1} can not travel from {2} to {3}. Access Lifestream - Travel Block to change it.	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0;!Travel=地圖&移動#MainCommandCategory:4:1	角色 {0}@{1} 無法從 {2} 移動到 {3}。可在 Lifestream 的「移動封鎖」中變更。	
+34fa467f3d	Lifestream/Utils.cs	663	preserve	-	LifestreamGenericThrottle			
+05ffa7e594	Lifestream/Utils.cs	666	preserve	-	LifestreamGenericThrottle			
+a202670274	Lifestream/Utils.cs	670	internal-id	-	{0}_screenToWorldSelector			
+8db72a6161	Lifestream/Utils.cs	678	translate	P1	Point: {0:F2}\nLeft-click to finish		點：{0:F2}\n按左鍵完成	
+fd29c4161f	Lifestream/Utils.cs	689	internal-id	-	{0}_screenToWorldSelector			
+fa9f3dbef2	Lifestream/Utils.cs	699	internal-id	-	{0}_screenToWorldSelector			
+73ab883485	Lifestream/Utils.cs	708	translate	P1	Point: {0:F2}\nLeft-click to finish		點：{0:F2}\n按左鍵完成	
+d60b55752f	Lifestream/Utils.cs	719	internal-id	-	{0}_screenToWorldSelector			
+d303c5a6bd	Lifestream/Utils.cs	747	internal-id	-				
+93ea0aa23a	Lifestream/Utils.cs	749	internal-id	-	myPos{0}			
+c4b652ad9e	Lifestream/Utils.cs	753	translate	P1	To player positon		設為玩家位置	
+595c68b626	Lifestream/Utils.cs	755	internal-id	-	target{0}			
+c897ff7d19	Lifestream/Utils.cs	759	translate	P1	To target positon		設為目標位置	
+6fb68c82b7	Lifestream/Utils.cs	761	internal-id	-	target{0}			
+666eab48c6	Lifestream/Utils.cs	766	translate	P1	Select with mouse		用滑鼠選擇	
+23dfbae138	Lifestream/Utils.cs	773	translate	P1	To map flag	flag=旗標#glossary	設為地圖旗標	
+4274f08dc0	Lifestream/Utils.cs	776	internal-id	-	splatoon{0}			
+04ec5fbf00	Lifestream/Utils.cs	780	internal-id	-	Splatoon			
+49b346a3d5	Lifestream/Utils.cs	782	preserve	-	Splatoon.ConfigGui.CGuiLayouts.LayoutDrawSelector			
+6c64d68b6c	Lifestream/Utils.cs	782	preserve	-	CurrentElement			
+7640a9b9d7	Lifestream/Utils.cs	785	preserve	-	refX			
+3304b91085	Lifestream/Utils.cs	785	preserve	-	refZ			
+a1ac731a2a	Lifestream/Utils.cs	785	preserve	-	refY			
+92b11be094	Lifestream/Utils.cs	790	translate	P0	Element is not selected		尚未選擇元素	
+b453352ba8	Lifestream/Utils.cs	795	translate	P0	Splatoon is not installed		未安裝 Splatoon	
+4bddc4ef50	Lifestream/Utils.cs	801	translate	P0	An error occurred while retrieving element coordinates		取得元素座標時發生錯誤	
+d4341f5d10	Lifestream/Utils.cs	804	translate	P1	From selected Splatoon element		從選取的 Splatoon 元素取得	
+0e92ed9d10	Lifestream/Utils.cs	810	internal-id	-				
+5987e2cd24	Lifestream/Utils.cs	812	internal-id	-	myPos{0}			
+ff8511434b	Lifestream/Utils.cs	816	translate	P1	To player positon		設為玩家位置	
+76b4339116	Lifestream/Utils.cs	818	internal-id	-	target{0}			
+13b7bce573	Lifestream/Utils.cs	822	translate	P1	To target positon		設為目標位置	
+7cb3f368bc	Lifestream/Utils.cs	824	internal-id	-	target{0}			
+be372f71af	Lifestream/Utils.cs	829	translate	P1	Select with mouse		用滑鼠選擇	
+13c33b3bcb	Lifestream/Utils.cs	839	internal-id	-	splatoon{0}			
+1814db0ae6	Lifestream/Utils.cs	843	internal-id	-	Splatoon			
+80222f69f4	Lifestream/Utils.cs	845	preserve	-	Splatoon.ConfigGui.CGuiLayouts.LayoutDrawSelector			
+1914f21119	Lifestream/Utils.cs	845	preserve	-	CurrentElement			
+90289b93b5	Lifestream/Utils.cs	848	preserve	-	refX			
+a95fff263f	Lifestream/Utils.cs	848	preserve	-	refZ			
+9b60abf2cd	Lifestream/Utils.cs	848	preserve	-	refY			
+fce90fce56	Lifestream/Utils.cs	853	translate	P0	Element is not selected		尚未選擇元素	
+f26c771b71	Lifestream/Utils.cs	858	translate	P0	Splatoon is not installed		未安裝 Splatoon	
+b270453d13	Lifestream/Utils.cs	864	translate	P0	An error occurred while retrieving element coordinates		取得元素座標時發生錯誤	
+dfe3a76288	Lifestream/Utils.cs	867	translate	P1	From selected Splatoon element		從選取的 Splatoon 元素取得	
+c68153552d	Lifestream/Utils.cs	890	translate	P0	{0} is not unlocked, but {1} is, adjusting.		{0} 尚未解鎖，但 {1} 已解鎖，正在調整。	
+2e126d763e	Lifestream/Utils.cs	981	preserve	-	[Lifestream] {0}			
+834e169c06	Lifestream/Utils.cs	1002	parser	-				
+9bb6d8c1e4	Lifestream/Utils.cs	1026	parser	-	(%worlds)%delimiter(%city)%delimiter(W|ward)%shortDelimiter%numeric%delimiter(P|plot)%shortDelimiter%numeric			
+34390a4949	Lifestream/Utils.cs	1027	log	-	Testing vs: {0}			
+ab8f2eb258	Lifestream/Utils.cs	1031	log	-	→Success: {0}			
+1950fb834b	Lifestream/Utils.cs	1037	parser	-	(%worlds)%delimiter(%city)%delimiter(W|ward)%shortDelimiter%numeric%optDelimiter(s|sub|subdivision)%delimiter(A|apartment)%shortDelimiter%numeric			
+6df8c8adb9	Lifestream/Utils.cs	1038	log	-	Testing vs: {0}			
+1cdaabafc9	Lifestream/Utils.cs	1042	log	-	→Success: {0}			
+0bd05724ce	Lifestream/Utils.cs	1048	parser	-	(%worlds)%delimiter(%city)%delimiter(W|ward)%shortDelimiter%numeric%delimiter(A|apartment)%shortDelimiter%numeric%optDelimiter(s|sub|subdivision)			
+feef53d60b	Lifestream/Utils.cs	1049	log	-	Testing vs: {0}			
+dcea4e3bcf	Lifestream/Utils.cs	1053	log	-	→Success: {0}			
+4608bdeb0e	Lifestream/Utils.cs	1059	parser	-	(%worlds)%delimiter(%city)%delimiter(W|ward)%shortDelimiter%numeric%delimiter(A|apartment)%shortDelimiter%numeric			
+5407df7b11	Lifestream/Utils.cs	1060	log	-	Testing vs: {0}			
+8893f66f6b	Lifestream/Utils.cs	1064	log	-	→Success: {0}			
+61e7fe1c74	Lifestream/Utils.cs	1070	parser	-	(%worlds)%delimiter(%city)%delimiter(W|ward|)%shortDelimiter%numeric%delimiter(P|plot|)%shortDelimiter%numeric			
+a5ab17703d	Lifestream/Utils.cs	1071	log	-	Testing vs: {0}			
+15dec9e6b2	Lifestream/Utils.cs	1075	log	-	→Success: {0}			
+0479989dd8	Lifestream/Utils.cs	1082	preserve	-	, 			
+c47a095e40	Lifestream/Utils.cs	1092	parser	-	goblet|the goblet|lavender beds|the lavender beds|lavender|lb|empy|empyreum|shiro|shirogane|mist	The Goblet=高腳孤丘#PlaceName:427:0;The Lavender Beds=薰衣草苗圃#PlaceName:426:0		
+69a62c4736	Lifestream/Utils.cs	1093	preserve	-	|			
+2fa00f62eb	Lifestream/Utils.cs	1093	internal-id	-	|[a-z]{3,30}			
+02886f13a9	Lifestream/Utils.cs	1094	parser	-	%worlds			
+8da64f490f	Lifestream/Utils.cs	1095	parser	-	%delimiter			
+28311914ff	Lifestream/Utils.cs	1095	parser	-	[\\s\\.\\,\\-\\(\\)\\t]{1,10}			
+10e92b510d	Lifestream/Utils.cs	1096	parser	-	%optDelimiter			
+29e502e848	Lifestream/Utils.cs	1096	parser	-	[\\s\\.\\,\\-\\(\\)\\t]{0,10}			
+999512a4c8	Lifestream/Utils.cs	1097	parser	-	%city			
+7999d032b0	Lifestream/Utils.cs	1098	parser	-	%shortDelimiter			
+872950a273	Lifestream/Utils.cs	1098	parser	-	[\\s\\.\\-\\t]{0,3}			
+45d4147581	Lifestream/Utils.cs	1099	parser	-	%numeric			
+c5052024d1	Lifestream/Utils.cs	1099	parser	-	([0-9]{1,2})			
+78f00cb1d9	Lifestream/Utils.cs	1139	parser	-	mist			
+2a54dd9afe	Lifestream/Utils.cs	1143	parser	-	goblet			
+bfe1357c57	Lifestream/Utils.cs	1147	parser	-	empy			
+1800c85c82	Lifestream/Utils.cs	1151	parser	-	shiro			
+e5a0665b57	Lifestream/Utils.cs	1155	parser	-	lavender			
+dba6d66cf3	Lifestream/Utils.cs	1155	parser	-	beds			
+cb496a8990	Lifestream/Utils.cs	1155	parser	-	lb			
+36f5d645e9	Lifestream/Utils.cs	1164	parser	-	TeleporterPlugin			
+20c971d9f4	Lifestream/Utils.cs	1196	translate	P0	Can not travel while character is not available	!Not Available=現在無法領取任務。#Addon:3681:0	目前無法取得角色，無法移動	
+78ea912bb2	Lifestream/Utils.cs	1201	translate	P0	Can not travel to {0}		無法移動到 {0}	
+8fbb3c195e	Lifestream/Utils.cs	1235	preserve	-	GeneratedHousingData.json			
+efe5bd6cb6	Lifestream/Utils.cs	1256	preserve	-	{0}			
+aac304bb3b	Lifestream/Utils.cs	1262	preserve	-	A			
+21b99920c1	Lifestream/Utils.cs	1263	preserve	-	{0}			
+dd5a1055fc	Lifestream/Utils.cs	1279	preserve	-	, 			
+290ee7ce81	Lifestream/Utils.cs	1280	preserve	-	???			
+e1914687c9	Lifestream/Utils.cs	1281	translate	P1	, Ward 	Ward=區#Addon:6351:0	，區號 	
+72e58022e1	Lifestream/Utils.cs	1285	translate	P1	, Plot 	Plot=號#Addon:6378:0	，土地編號 	
+c1227ec9cb	Lifestream/Utils.cs	1290	translate	P1	, Apartment 	Apartment=公寓#Addon:6710:0;Apartment=選擇房間#Addon:6777:0	，公寓 	
+304c6fa0d8	Lifestream/Utils.cs	1294	translate	P1	 (subdivision)		（擴建區）	
+2ec09eb888	Lifestream/Utils.cs	1336	preserve	-	_TitleMenu			
+8137c0b134	Lifestream/Utils.cs	1340	preserve	-	TitleDCWorldMap			
+fcf94f75ab	Lifestream/Utils.cs	1341	preserve	-	TitleConnect			
+446891c02c	Lifestream/Utils.cs	1382	preserve	-	{0}			
+078a26cc41	Lifestream/Utils.cs	1390	translate	P1	Autodetect		自動偵測	
+50839b603c	Lifestream/Utils.cs	1399	preserve	-	???			
+fac5705708	Lifestream/Utils.cs	1463	internal-id	-	Inventory	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0		
+9d94efd2d7	Lifestream/Utils.cs	1464	preserve	-	InventoryLarge			
+307b9959bc	Lifestream/Utils.cs	1465	preserve	-	AreaMap			
+357d3930b7	Lifestream/Utils.cs	1466	preserve	-	InventoryRetainerLarge			
+ec89c7f590	Lifestream/Utils.cs	1467	internal-id	-	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0		
+d57453617e	Lifestream/Utils.cs	1468	internal-id	-	Bank			
+3abc78f077	Lifestream/Utils.cs	1469	preserve	-	RetainerTask			
+3dd3d36681	Lifestream/Utils.cs	1470	preserve	-	RetainerList			
+422726000a	Lifestream/Utils.cs	1471	preserve	-	SelectYesNo			
+8d8fd47e79	Lifestream/Utils.cs	1472	preserve	-	SelectString			
+b241fd0cc9	Lifestream/Utils.cs	1473	preserve	-	SystemMenu			
+293f0f1bbe	Lifestream/Utils.cs	1474	preserve	-	MountNoteBook			
+b70a2a9aaa	Lifestream/Utils.cs	1475	preserve	-	FriendList			
+2b9d565940	Lifestream/Utils.cs	1476	preserve	-	BlackList			
+53c1723c77	Lifestream/Utils.cs	1477	internal-id	-	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0		
+b9d9ef04c9	Lifestream/Utils.cs	1478	preserve	-	ItemSearch			
+079310704c	Lifestream/Utils.cs	1479	preserve	-	MonsterNote			
+03395156ff	Lifestream/Utils.cs	1480	preserve	-	GatheringNote			
+3ae27465d8	Lifestream/Utils.cs	1481	preserve	-	RecipeNote			
+cc8da6e3e4	Lifestream/Utils.cs	1482	preserve	-	ContentsFinder			
+d04fc3944c	Lifestream/Utils.cs	1483	preserve	-	LookingForGroup			
+758a08db05	Lifestream/Utils.cs	1484	internal-id	-	Journal	Journal=日誌#Addon:450:0		
+40995191c0	Lifestream/Utils.cs	1485	preserve	-	ContentsInfo			
+be4df47a3e	Lifestream/Utils.cs	1486	preserve	-	SocialList			
+a194547f7a	Lifestream/Utils.cs	1487	internal-id	-	Macro	macro=巨集#glossary		
+ebfe5b5e2d	Lifestream/Utils.cs	1488	preserve	-	ConfigKeybind			
+8279a0cb1d	Lifestream/Utils.cs	1489	preserve	-	GSInfoGeneral			
+8710b9695b	Lifestream/Utils.cs	1490	preserve	-	ContentsInfo			
+18feb8f28d	Lifestream/Utils.cs	1491	preserve	-	PartyMemberList			
+39c4230537	Lifestream/Utils.cs	1492	preserve	-	ContentsFinderConfirm			
+b139eb6372	Lifestream/Utils.cs	1493	preserve	-	SelectString			
+7f8283bb20	Lifestream/Utils.cs	1505	preserve	-	AreaMap			
+4e0a8f1aca	Lifestream/Utils.cs	1671	preserve	-	SelectYesno			
+82a4aef74d	Lifestream/Utils.cs	1676	parser	-	 			
+c2a9061f38	Lifestream/Utils.cs	1676	parser	-				
+997e97cf16	Lifestream/Utils.cs	1678	parser	-	 			
+4f5a46c5fc	Lifestream/Utils.cs	1678	parser	-				
+2696116a2b	Lifestream/Utils.cs	1679	parser	-	 			
+b40ce54337	Lifestream/Utils.cs	1679	parser	-				
+56e3695e59	Lifestream/Utils.cs	1682	log	-	SelectYesno {0} addon {1}			
+030fd2cb67	Lifestream/Utils.cs	1698	preserve	-	WorldTravelSelect			
+d20c668ded	Lifestream/Utils.cs	1705	parser	-				
+607472d26f	Lifestream/Utils.cs	1715	preserve	-	TelepotTown			
+61e7328ba0	Lifestream/Utils.cs	1722	parser	-				
+63651be351	Lifestream/Utils.cs	1775	preserve	-	SelectString			
+ea43841d36	Lifestream/Utils.cs	1784	log	-	TrySelectSpecificEntry: selecting {0}/{1} as requested by {2}			
+9c786e4c89	Lifestream/Utils.cs	1803	preserve	-	{0}@{1}			
+56e8c552c0	Lifestream/Utils.cs	1815	preserve	-	{0}@{1}			

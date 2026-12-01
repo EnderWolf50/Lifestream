@@ -366,7 +366,7 @@ internal static unsafe partial class Utils
                     }
                     if(x.Key.ID == 70)
                     {
-                        dict[TaskAetheryteAethernetTeleport.FirmamentAethernetId] = Loc.T("Firmament");
+                        dict[TaskAetheryteAethernetTeleport.FirmamentAethernetId] = "Firmament";
                     }
                 }
                 foreach(var x in S.Data.ResidentialAethernet.ZoneInfo)
@@ -396,6 +396,9 @@ internal static unsafe partial class Utils
     {
         return (P.ActiveAetheryte == null || !P.ActiveAetheryte.Value.IsAetheryte) && Utils.GetReachableAetheryte(x => x.IsAetheryte()) != null;
     }
+
+    // The Firmament entry stays English: the Firmament teleport and its IPC match "Firmament". Translate it only where drawn.
+    public static string AethernetDisplayName(uint id, string name) => id == TaskAetheryteAethernetTeleport.FirmamentAethernetId ? Loc.T(name) : name;
 
     public static string GetAethernetNameWithOverrides(uint id)
     {

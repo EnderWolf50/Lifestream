@@ -9,7 +9,7 @@ f1c8fe7705	Lifestream/Data/AddressBookEntry.cs	64	external-schema	-	{0}, {1}, W{
 7a28d3e147	Lifestream/Data/AddressBookEntry.cs	64	preserve	-				
 4abc03bca1	Lifestream/Data/AddressBookEntry.cs	66	preserve	-				
 3423f743b1	Lifestream/Data/AddressBookEntry.cs	73	translate	P0	Name is not a valid string	string=字串#Addon:3632:0	名稱不是有效的字串	
-4fd60a8e3d	Lifestream/Data/AddressBookEntry.cs	78	translate	P0	World identifier is not valid	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World 識別碼無效	
+4fd60a8e3d	Lifestream/Data/AddressBookEntry.cs	78	translate	P0	World identifier is not valid	World=伺服器#glossary	伺服器識別碼無效	
 df95678808	Lifestream/Data/AddressBookEntry.cs	83	translate	P0	Residential aetheryte is not valid		住宅區乙太之光無效	
 d4c4ce9ab4	Lifestream/Data/AddressBookEntry.cs	88	translate	P0	Ward number is out of range	Ward=區#Addon:6351:0	區號超出範圍	
 bd96f994d8	Lifestream/Data/AddressBookEntry.cs	93	translate	P0	Plot number is out of range	Plot=號#Addon:6378:0	土地號碼超出範圍	
@@ -92,7 +92,7 @@ c6d7d5c98b	Lifestream/GUI/InputWardDetailDialog.cs	32	internal-id	-
 f301d8c352	Lifestream/GUI/InputWardDetailDialog.cs	42	internal-id	-				
 f23cffa68c	Lifestream/GUI/InputWardDetailDialog.cs	45	parser	-				
 fe07f067a4	Lifestream/GUI/InputWardDetailDialog.cs	47	translate	P1	Alias conflict found: this alias already set for {0}		別名衝突：此別名已設定給 {0}	
-d749539de5	Lifestream/GUI/InputWardDetailDialog.cs	53	translate	P1	World:	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World：	
+d749539de5	Lifestream/GUI/InputWardDetailDialog.cs	53	translate	P1	World:	World=伺服器#glossary	伺服器：	
 e5f7da6a7a	Lifestream/GUI/InputWardDetailDialog.cs	59	translate	P1	Residential District:		冒險者住宅區：	
 e3c6bd81c5	Lifestream/GUI/InputWardDetailDialog.cs	63	internal-id	-	##resdis			
 8fb74e8dae	Lifestream/GUI/InputWardDetailDialog.cs	66	translate	P1	Ward:	Ward=區#Addon:6351:0	區：	
@@ -196,9 +196,9 @@ b17ffa8040	Lifestream/GUI/SearchHelperOverlay.cs	128	internal-id	-	Custom sequen
 7f0a8fdc9b	Lifestream/GUI/SearchHelperOverlay.cs	129	internal-id	-	Custom alias			
 c8249f97b1	Lifestream/GUI/SearchHelperOverlay.cs	130	translate	P1	Custom Alias		自訂別名	wrapped at use: Lifestream/GUI/SearchHelperOverlay.cs:239
 1d28697b95	Lifestream/GUI/SearchHelperOverlay.cs	137	translate	P1	Address Book	Address=地址#Addon:6369:0	地址簿	wrapped at use: Lifestream/GUI/SearchHelperOverlay.cs:239
-d51f2e66b5	Lifestream/GUI/SearchHelperOverlay.cs	145	translate	P1	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World	wrapped at use: Lifestream/GUI/SearchHelperOverlay.cs:239
+d51f2e66b5	Lifestream/GUI/SearchHelperOverlay.cs	145	translate	P1	World	World=伺服器#glossary	伺服器	wrapped at use: Lifestream/GUI/SearchHelperOverlay.cs:239
 12d34770d8	Lifestream/GUI/SearchHelperOverlay.cs	145	internal-id	-	Travel to {0}	Travel=地圖&移動#MainCommandCategory:4:1		
-8f6e598330	Lifestream/GUI/SearchHelperOverlay.cs	153	translate	P1	DC World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	DC World	wrapped at use: Lifestream/GUI/SearchHelperOverlay.cs:239
+8f6e598330	Lifestream/GUI/SearchHelperOverlay.cs	153	translate	P1	DC World	!World=伺服器#glossary	資料中心	wrapped at use: Lifestream/GUI/SearchHelperOverlay.cs:239
 5f06946641	Lifestream/GUI/SearchHelperOverlay.cs	153	internal-id	-	Travel to {0} (cross-DC)	Travel=地圖&移動#MainCommandCategory:4:1		
 f7f193fcae	Lifestream/GUI/SearchHelperOverlay.cs	162	parser	-	/li 			
 07f69e3457	Lifestream/GUI/SearchHelperOverlay.cs	166	parser	-	/li			
@@ -232,8 +232,8 @@ f9edfe0f53	Lifestream/GUI/TabAddressBook.cs	19	translate	P1	Empyreum		穹頂皓�
 b8c3424e66	Lifestream/GUI/TabAddressBook.cs	24	translate	P1	Manual (drag and drop)		手動（拖放）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
 a59680deaa	Lifestream/GUI/TabAddressBook.cs	25	translate	P1	Name (A-Z)		名稱（A-Z）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
 669a3f3f60	Lifestream/GUI/TabAddressBook.cs	26	translate	P1	Name (Z-A)		名稱（Z-A）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
-6ffa251764	Lifestream/GUI/TabAddressBook.cs	27	translate	P1	World (A-Z)	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World（A-Z）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
-9cdee8de7f	Lifestream/GUI/TabAddressBook.cs	28	translate	P1	World (Z-A)	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World（Z-A）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
+6ffa251764	Lifestream/GUI/TabAddressBook.cs	27	translate	P1	World (A-Z)	World=伺服器#glossary	伺服器（A-Z）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
+9cdee8de7f	Lifestream/GUI/TabAddressBook.cs	28	translate	P1	World (Z-A)	World=伺服器#glossary	伺服器（Z-A）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
 c6bc53c885	Lifestream/GUI/TabAddressBook.cs	29	translate	P1	Plot (1-9)	Plot=號#Addon:6378:0	號（1-9）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
 7ff5aedba5	Lifestream/GUI/TabAddressBook.cs	30	translate	P1	Plot (9-1)	Plot=號#Addon:6378:0	號（9-1）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
 086e761143	Lifestream/GUI/TabAddressBook.cs	31	translate	P1	Ward (1-9)	Ward=區#Addon:6351:0	區（1-9）	wrapped at use: Lifestream/GUI/TabAddressBook.cs:148
@@ -252,7 +252,7 @@ da362f7d48	Lifestream/GUI/TabAddressBook.cs	131	translate	P0	Could not paste fro
 36bbf2ec61	Lifestream/GUI/TabAddressBook.cs	158	translate	P1	Default book automatically opens when you open plugin first time in a game session.	plugin=插件#glossary	每次遊戲期間第一次開啟插件時，會自動開啟預設地址簿。	
 5e8dbf7bd0	Lifestream/GUI/TabAddressBook.cs	162	internal-id	-				
 c383e97978	Lifestream/GUI/TabAddressBook.cs	164	translate	P1	Name		名稱	
-a83f59a400	Lifestream/GUI/TabAddressBook.cs	165	translate	P1	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World	
+a83f59a400	Lifestream/GUI/TabAddressBook.cs	165	translate	P1	World	World=伺服器#glossary	伺服器	
 1ee0d9dcde	Lifestream/GUI/TabAddressBook.cs	166	translate	P1	Ward	Ward=區#Addon:6351:0	區	
 7048d3b326	Lifestream/GUI/TabAddressBook.cs	167	translate	P1	Plot	Plot=號#Addon:6378:0	號	
 762194c863	Lifestream/GUI/TabAddressBook.cs	185	internal-id	-	House{0}			
@@ -303,7 +303,7 @@ b45231840b	Lifestream/GUI/TabCustomAlias.cs	91	internal-id	-	~Command	Command=�
 f98a10dcb9	Lifestream/GUI/TabCustomAlias.cs	147	translate	P1	Teleport to Aetheryte	Teleport=傳送#Addon:186:0;Aetheryte=乙太之光#Addon:8511:0	傳送至乙太之光	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
 824f61b2a0	Lifestream/GUI/TabCustomAlias.cs	148	translate	P1	Move to point		移動至指定點	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
 62cdfff41f	Lifestream/GUI/TabCustomAlias.cs	149	translate	P1	Navmesh to point		以 Navmesh 移動至指定點	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
-635b28faaf	Lifestream/GUI/TabCustomAlias.cs	150	translate	P1	Change world	World=World#Addon:13634:0	切換 World	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+635b28faaf	Lifestream/GUI/TabCustomAlias.cs	150	translate	P1	Change world	World=伺服器#glossary	切換伺服器	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
 fc9844a0bd	Lifestream/GUI/TabCustomAlias.cs	151	translate	P1	Use Aethernet	Aethernet=都市傳送網#Addon:2720:0	使用都市傳送網	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
 9d66318284	Lifestream/GUI/TabCustomAlias.cs	152	translate	P1	Circular movement		環形移動	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
 1462b7e51e	Lifestream/GUI/TabCustomAlias.cs	153	translate	P1	Interact		互動	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
@@ -312,7 +312,7 @@ ac51297cc1	Lifestream/GUI/TabCustomAlias.cs	155	translate	P1	Select Yes	Yes=是#
 69c3591fd7	Lifestream/GUI/TabCustomAlias.cs	156	translate	P1	Select List Option		選擇清單項目	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
 b896284920	Lifestream/GUI/TabCustomAlias.cs	157	translate	P1	Confirm Contents Finder	Contents Finder=任務搜尋器#Addon:2500:0	確認任務搜尋器	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
 055a8edfa4	Lifestream/GUI/TabCustomAlias.cs	158	translate	P1	Wait for Transition		等待區域轉換	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
-2bb2a81f06	Lifestream/GUI/TabCustomAlias.cs	159	translate	P1	Return to Home World	Return to Home World=返回原始 World#Lobby:1117:3	返回原始 World	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
+2bb2a81f06	Lifestream/GUI/TabCustomAlias.cs	159	translate	P1	Return to Home World	!Return to Home World=返回原始 World#Lobby:1117:3;World=伺服器#glossary	返回原始伺服器	wrapped at use: Lifestream/GUI/TabCustomAlias.cs:137 (Loc.T) and :314 (Loc.Label)
 6f25bfec2b	Lifestream/GUI/TabCustomAlias.cs	169	preserve	-	 {0:F1}			
 61c295656c	Lifestream/GUI/TabCustomAlias.cs	173	preserve	-	 {0:F1} [{1}]			
 b1cda3d392	Lifestream/GUI/TabCustomAlias.cs	180	preserve	-	 [{0}]			
@@ -357,7 +357,7 @@ d76f039411	Lifestream/GUI/TabCustomAlias.cs	422	internal-id	-	Point{0}
 6daec3af25	Lifestream/GUI/TabCustomAlias.cs	438	translate	P1	Add Extra Point		新增額外的點	
 55954fca72	Lifestream/GUI/TabCustomAlias.cs	442	translate	P1	Random point will be selected. Scatter will remain the same across all points.		將隨機選擇一個點。所有點的分散範圍相同。	
 bb06029e48	Lifestream/GUI/TabCustomAlias.cs	449	translate	P1	"Fly for movement. Don't forget to use ""Mount Up"" command before. "	Mount=乘上坐騎#Addon:774:0;Mount=坐騎#Addon:4964:0;Mount=搭乘機動兵器#Addon:11382:0	飛行移動。別忘了先使用「乘上坐騎」指令。	
-871923481a	Lifestream/GUI/TabCustomAlias.cs	457	translate	P1	Select world	Select World=選擇 World#Lobby:1158:3	選擇 World	
+871923481a	Lifestream/GUI/TabCustomAlias.cs	457	translate	P1	Select world	!Select World=選擇 World#Lobby:1158:3;World=伺服器#glossary	選擇伺服器	
 e65b682ac9	Lifestream/GUI/TabCustomAlias.cs	463	translate	P1	Select aethernet shard to teleport to	Aethernet Shard=都市傳送網#PlaceName:1231:0;Aethernet Shard=內部乙太之光#PlaceName:1300:0;Aethernet Shard=城內乙太之晶#Aetheryte:1:0;Aethernet Shard=簡易乙太之光#EObjName:2003395:0;Aethernet Shard=島內乙太之光#EObjName:2009421:0;Aethernet Shard=臨時乙太之光#EObjName:2011142:0	選擇要傳送的城內乙太之晶	
 dc3bea41e4	Lifestream/GUI/TabCustomAlias.cs	463	translate	P1	- Not selected -		- 未選擇 -	
 f9cdace3e4	Lifestream/GUI/TabCustomAlias.cs	465	internal-id	-	Filter{0}			
@@ -425,7 +425,7 @@ d1f769b00a	Lifestream/GUI/TabMultipath.cs	129	translate	P1	To cursor		設為游�
 9b0804dba6	Lifestream/GUI/TabTravelBan.cs	19	translate	P1	Add new entry		新增項目	
 40596ae096	Lifestream/GUI/TabTravelBan.cs	30	internal-id	-	Bantable			
 c13a6ada73	Lifestream/GUI/TabTravelBan.cs	32	internal-id	-				
-7ed8cfe781	Lifestream/GUI/TabTravelBan.cs	33	translate	P1	Character name and world	Character Name=角色名#Addon:14055:0;Character Name=姓名#Lobby:2038:3;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	角色名與 World	
+7ed8cfe781	Lifestream/GUI/TabTravelBan.cs	33	translate	P1	Character name and world	Character Name=角色名#Addon:14055:0;Character Name=姓名#Lobby:2038:3;World=伺服器#glossary	角色名與伺服器	
 9bb150e648	Lifestream/GUI/TabTravelBan.cs	34	translate	P1	Travel source	!Travel=地圖&移動#MainCommandCategory:4:1	移動起點	
 fe2c4e75a4	Lifestream/GUI/TabTravelBan.cs	35	translate	P1	Travel destination	!Travel=地圖&移動#MainCommandCategory:4:1	移動目的地	
 6e93638e15	Lifestream/GUI/TabTravelBan.cs	36	internal-id	-				
@@ -434,11 +434,11 @@ f3ae478c20	Lifestream/GUI/TabTravelBan.cs	45	internal-id	-
 e6a580c79b	Lifestream/GUI/TabTravelBan.cs	49	translate	P1	Character name	Character Name=角色名#Addon:14055:0;Character Name=姓名#Lobby:2038:3	角色名	
 f6a9b15dc9	Lifestream/GUI/TabTravelBan.cs	52	preserve	-	@			
 bd6b9d4548	Lifestream/GUI/TabTravelBan.cs	60	internal-id	-				
-a80cf6da26	Lifestream/GUI/TabTravelBan.cs	60	translate	P1	{0} worlds		{0} 個 World	
+a80cf6da26	Lifestream/GUI/TabTravelBan.cs	60	translate	P1	{0} worlds		{0} 個伺服器	
 28b4493ce5	Lifestream/GUI/TabTravelBan.cs	68	internal-id	-				
-23a6cac499	Lifestream/GUI/TabTravelBan.cs	68	translate	P1	{0} worlds		{0} 個 World	
+23a6cac499	Lifestream/GUI/TabTravelBan.cs	68	translate	P1	{0} worlds		{0} 個伺服器	
 837d4051f7	Lifestream/GUI/TabUtility.cs	13	translate	P1	Disabled		停用	
-441fcd4312	Lifestream/GUI/TabUtility.cs	21	translate	P1	Shutdown game upon arriving to the world	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	抵達 World 時關閉遊戲	
+441fcd4312	Lifestream/GUI/TabUtility.cs	21	translate	P1	Shutdown game upon arriving to the world	World=伺服器#glossary	抵達伺服器時關閉遊戲	
 ca92d97c68	Lifestream/GUI/TabUtility.cs	27	translate	P1	Import house listings from PaissaDB		從 PaissaDB 匯入房屋清單	
 0583772bd7	Lifestream/GUI/UIDebug.cs	44	internal-id	-	debug			
 b69919bdbc	Lifestream/GUI/UIDebug.cs	46	translate	P2	Data editor		資料編輯器	
@@ -512,7 +512,7 @@ cae677c230	Lifestream/GUI/UIDebug.cs	353	internal-id	-	name
 b3ecd432bd	Lifestream/GUI/UIDebug.cs	355	internal-id	-	dest			
 f8afab7e53	Lifestream/GUI/UIDebug.cs	356	internal-id	-	nologin			
 f9fa38212a	Lifestream/GUI/UIDebug.cs	357	translate	P2	Chara name		角色名	
-05bb864c7d	Lifestream/GUI/UIDebug.cs	358	translate	P2	Chara world	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	角色所在的 World	
+05bb864c7d	Lifestream/GUI/UIDebug.cs	358	translate	P2	Chara world	World=伺服器#glossary	角色所在的伺服器	
 6b6c27624b	Lifestream/GUI/UIDebug.cs	359	translate	P2	Destination	Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0	目的地	
 f5c95e9882	Lifestream/GUI/UIDebug.cs	360	translate	P2	No login		不登入	
 b47d95086a	Lifestream/GUI/UIDebug.cs	361	preserve	-	CanInitiateTravelFromCharaSelectList: {0}			
@@ -678,7 +678,7 @@ a358fc1bf3	Lifestream/GUI/UIDebug.cs	774	translate	P2	Copy		複製
 6e44271b49	Lifestream/GUI/UIDebug.cs	774	external-schema	-	new Vector3({0}f, {1}f, {2}f);			
 cdb0303dc3	Lifestream/GUI/UIDebug.cs	777	preserve	-	{0}			
 b93fc14edb	Lifestream/GUI/UIDebug.cs	785	preserve	-	TPW			
-cd1fc806bb	Lifestream/GUI/UIDebug.cs	787	translate	P2	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World	
+cd1fc806bb	Lifestream/GUI/UIDebug.cs	787	translate	P2	World	World=伺服器#glossary	伺服器	
 a4c15521e9	Lifestream/GUI/UIDebug.cs	788	preserve	-	Resi			
 2470e01d5c	Lifestream/GUI/UIDebug.cs	789	translate	P2	Ward	Ward=區#Addon:6351:0	區	
 594ba58f6e	Lifestream/GUI/UIDebug.cs	790	translate	P2	Go		前往	
@@ -751,7 +751,7 @@ cab546ab17	Lifestream/GUI/UIHouseReg.cs	24	translate	P1	Private House	!Private=�
 15867cfbe5	Lifestream/GUI/UIHouseReg.cs	28	translate	P1	Please log in to be able to create and edit registrations. 		請登入以建立和編輯登記。	
 85965a5245	Lifestream/GUI/UIHouseReg.cs	33	preserve	-	DragDropHPD			
 436643a01f	Lifestream/GUI/UIHouseReg.cs	34	preserve	-				
-01803016b5	Lifestream/GUI/UIHouseReg.cs	40	translate	P1	All Worlds		所有 World	
+01803016b5	Lifestream/GUI/UIHouseReg.cs	40	translate	P1	All Worlds		所有伺服器	
 938f3baa88	Lifestream/GUI/UIHouseReg.cs	48	internal-id	-				
 4f54f249a1	Lifestream/GUI/UIHouseReg.cs	48	translate	P1	Search...		搜尋…	
 974a490b0a	Lifestream/GUI/UIHouseReg.cs	60	internal-id	-				
@@ -874,16 +874,16 @@ eae7707bbc	Lifestream/GUI/UISettings.cs	32	translate	P1	Expert		進階
 776865ecd8	Lifestream/GUI/UISettings.cs	32	translate	P1	Service Accounts		遊戲帳號	
 faa86ebea3	Lifestream/GUI/UISettings.cs	32	translate	P1	Travel Block	!Travel=地圖&移動#MainCommandCategory:4:1	移動封鎖	
 644026edb7	Lifestream/GUI/UISettings.cs	44	translate	P1	Teleport Configuration	Teleport=傳送#Addon:186:0	傳送設定	
-33152c6e38	Lifestream/GUI/UISettings.cs	48	translate	P1	Teleport world change gateway	Teleport=傳送#Addon:186:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	切換 World 時的傳送地點	
-03faf261d9	Lifestream/GUI/UISettings.cs	49	translate	P1	Where would you like to teleport for world changes	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	切換 World 時要傳送到哪裡	
-324b5ca447	Lifestream/GUI/UISettings.cs	50	translate	P1	Teleport to specific aethernet destination after world/dc visit	Teleport=傳送#Addon:186:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	跨 World／DC 移動後傳送到指定的都市傳送網目的地	
+33152c6e38	Lifestream/GUI/UISettings.cs	48	translate	P1	Teleport world change gateway	Teleport=傳送#Addon:186:0;World=伺服器#glossary	切換伺服器時的傳送地點	
+03faf261d9	Lifestream/GUI/UISettings.cs	49	translate	P1	Where would you like to teleport for world changes	World=伺服器#glossary	切換伺服器時要傳送到哪裡	
+324b5ca447	Lifestream/GUI/UISettings.cs	50	translate	P1	Teleport to specific aethernet destination after world/dc visit	Teleport=傳送#Addon:186:0;World=伺服器#glossary	跨伺服器／DC 移動後傳送到指定的都市傳送網目的地	
 d01584cb05	Lifestream/GUI/UISettings.cs	55	translate	P1	"Aethernet destination, as if you'd use in ""/li"" command"	Aethernet=都市傳送網#Addon:2720:0;Aethernet=傳送網#Addon:2735:0	都市傳送網目的地，寫法同「/li」指令	
 5a5c0126be	Lifestream/GUI/UISettings.cs	56	translate	P1	Only teleport from command but not from overlay	overlay=覆蓋層#glossary	只在使用指令時傳送，使用覆蓋層時不傳送	
 f312b5343b	Lifestream/GUI/UISettings.cs	59	translate	P1	Add firmament location into Foundation aetheryte		在伊修加爾德下層的乙太之光加入蒼天街	
-e9ec7b59f7	Lifestream/GUI/UISettings.cs	60	translate	P1	Automatically leave non cross-world party upon changing world	Cross-world Party=跨界組隊#Addon:10902:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	切換 World 時自動離開非跨界組隊的小隊	
+e9ec7b59f7	Lifestream/GUI/UISettings.cs	60	translate	P1	Automatically leave non cross-world party upon changing world	Cross-world Party=跨界組隊#Addon:10902:0;World=伺服器#glossary	切換伺服器時自動離開非跨界組隊的小隊	
 7e0ce81558	Lifestream/GUI/UISettings.cs	61	translate	P1	Show teleport destination in chat		在訊息視窗顯示傳送目的地	
 9cd6a253d5	Lifestream/GUI/UISettings.cs	62	translate	P1	Show teleport destination in popup notifications		在彈出通知中顯示傳送目的地	
-f8672261bd	Lifestream/GUI/UISettings.cs	63	translate	P1	Retry same-world failed world visits	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	同 DC 內跨界傳送失敗時重試	
+f8672261bd	Lifestream/GUI/UISettings.cs	63	translate	P1	Retry same-world failed world visits	World=伺服器#glossary	同伺服器跨界傳送失敗時重試	
 faf6376175	Lifestream/GUI/UISettings.cs	66	translate	P1	Interval between retries, seconds		重試間隔（秒）	
 8ffcfc99a5	Lifestream/GUI/UISettings.cs	68	translate	P1	+ up to		＋最多	
 079df1db93	Lifestream/GUI/UISettings.cs	71	translate	P1	seconds		秒	
@@ -892,8 +892,8 @@ faf6376175	Lifestream/GUI/UISettings.cs	66	translate	P1	Interval between retries
 135bcf66af	Lifestream/GUI/UISettings.cs	77	preserve	-	NotificationMaster			
 f008a979d3	Lifestream/GUI/UISettings.cs	80	translate	P1	Shortcuts	!Shortcuts=快捷鍵#Addon:1306:0	快捷指令	
 e4509b9881	Lifestream/GUI/UISettings.cs	84	translate	P1	"""/li"" command behavior"		「/li」指令行為	
-cf3a4be334	Lifestream/GUI/UISettings.cs	86	translate	P1	Return to Home World	Return to Home World=返回原始 World#Lobby:1117:3	返回原始 World	
-1c0a100f45	Lifestream/GUI/UISettings.cs	87	translate	P1	Open World Change Menu	World=World#Addon:13634:0	開啟 World 切換選單	
+cf3a4be334	Lifestream/GUI/UISettings.cs	86	translate	P1	Return to Home World	!Return to Home World=返回原始 World#Lobby:1117:3;World=伺服器#glossary	返回原始伺服器	
+1c0a100f45	Lifestream/GUI/UISettings.cs	87	translate	P1	Open World Change Menu	World=伺服器#glossary	開啟伺服器切換選單	
 b90c3de632	Lifestream/GUI/UISettings.cs	88	translate	P1	Open Configuration		開啟設定	
 457004ceb8	Lifestream/GUI/UISettings.cs	89	translate	P1	Do Nothing		不執行動作	
 727b7dd591	Lifestream/GUI/UISettings.cs	91	translate	P1	When teleporting to your own apartment, enter inside		傳送到自己的公寓時進入房間	
@@ -933,9 +933,9 @@ f65503d4fc	Lifestream/GUI/UISettings.cs	207	translate	P1	From left		從左側起
 63b0085539	Lifestream/GUI/UISettings.cs	215	translate	P1	Leave party before switching data center	Leave Party=退隊#Addon:312:0;Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3	切換 DC 前先退隊	
 3533eab694	Lifestream/GUI/UISettings.cs	216	translate	P1	Teleport to gateway aetheryte before switching data center if not in sanctuary	Teleport=傳送#Addon:186:0;Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3	若不在休息區，切換 DC 前先傳送到指定的乙太之光	
 aa3a266662	Lifestream/GUI/UISettings.cs	217	translate	P1	Teleport to gateway aetheryte after completing data center travel	Teleport=傳送#Addon:186:0;Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3	完成 DC 移動後傳送到指定的乙太之光	
-1b6841e854	Lifestream/GUI/UISettings.cs	218	translate	P1	Allow alternative world during DC transfer	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	DC 移動時允許改用其他 World	
-4ed0e405f9	Lifestream/GUI/UISettings.cs	219	translate	P1	If destination world isn't available but some other world on targeted data center is, it will be selected instead. Normal world visit will be enqueued after logging in.	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3;World Visit=跨界傳送#Addon:12510:0;World Visit=正在預約申請跨界傳送#Addon:12520:0;World Visit=傳送預約狀態#Addon:12524:0;World Visit=造訪 World#Lobby:2021:3	若目的地 World 無法使用，但目標 DC 的其他 World 可用，將改選該 World。登入後會排入一般的跨界傳送。	
-89b464df62	Lifestream/GUI/UISettings.cs	220	translate	P1	Retry data center transfer if destination world is not available	Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;!Not Available=現在無法領取任務。#Addon:3681:0	目的地 World 無法使用時重試 DC 移動	
+1b6841e854	Lifestream/GUI/UISettings.cs	218	translate	P1	Allow alternative world during DC transfer	World=伺服器#glossary	DC 移動時允許改用其他伺服器	
+4ed0e405f9	Lifestream/GUI/UISettings.cs	219	translate	P1	If destination world isn't available but some other world on targeted data center is, it will be selected instead. Normal world visit will be enqueued after logging in.	Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3;World Visit=跨界傳送#Addon:12510:0;World Visit=正在預約申請跨界傳送#Addon:12520:0;World Visit=傳送預約狀態#Addon:12524:0;World Visit=造訪 World#Lobby:2021:3;World=伺服器#glossary	若目的地伺服器無法使用，但目標 DC 的其他伺服器可用，將改選該伺服器。登入後會排入一般的跨界傳送。	
+89b464df62	Lifestream/GUI/UISettings.cs	220	translate	P1	Retry data center transfer if destination world is not available	Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3;!Not Available=現在無法領取任務。#Addon:3681:0;World=伺服器#glossary	目的地伺服器無法使用時重試 DC 移動	
 d63ddd269a	Lifestream/GUI/UISettings.cs	223	translate	P1	Max retries		最大重試次數	
 581f6bf613	Lifestream/GUI/UISettings.cs	225	translate	P1	Interval between retries, seconds		重試間隔（秒）	
 8719d0347c	Lifestream/GUI/UISettings.cs	229	translate	P1	Address Book	Address=地址#Addon:6369:0	地址簿	
@@ -952,13 +952,13 @@ c29bfdc315	Lifestream/GUI/UISettings.cs	242	parser	-
 507acfbc44	Lifestream/GUI/UISettings.cs	247	translate	P1	Use Sprint when auto-moving	Sprint=衝刺#Addon:9147:0	自動移動時使用衝刺	
 4a4612d8af	Lifestream/GUI/UISettings.cs	248	translate	P1	Use Peloton when auto-moving		自動移動時使用速行	
 beac41fc82	Lifestream/GUI/UISettings.cs	250	translate	P1	Character Select Menu	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色選擇畫面	
-ea929b68e8	Lifestream/GUI/UISettings.cs	251	translate	P1	Enable Data center and World visit from Character Select Menu	Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3;World Visit=跨界傳送#Addon:12510:0;World Visit=正在預約申請跨界傳送#Addon:12520:0;World Visit=傳送預約狀態#Addon:12524:0;World Visit=造訪 World#Lobby:2021:3;Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	允許從角色選擇畫面前往其他 DC 遊玩或造訪 World	
-510ea6b674	Lifestream/GUI/UISettings.cs	252	translate	P1	Use world visit instead of DC visit to travel to same world on guest DC	World Visit=跨界傳送#Addon:12510:0;World Visit=正在預約申請跨界傳送#Addon:12520:0;World Visit=傳送預約狀態#Addon:12524:0;World Visit=造訪 World#Lobby:2021:3;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	在造訪的 DC 內前往同一 DC 的其他 World 時，使用跨界傳送取代 DC 移動	
+ea929b68e8	Lifestream/GUI/UISettings.cs	251	translate	P1	Enable Data center and World visit from Character Select Menu	Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3;World Visit=跨界傳送#Addon:12510:0;World Visit=正在預約申請跨界傳送#Addon:12520:0;World Visit=傳送預約狀態#Addon:12524:0;World Visit=造訪 World#Lobby:2021:3;Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	允許從角色選擇畫面前往其他 DC 遊玩或跨界傳送	
+510ea6b674	Lifestream/GUI/UISettings.cs	252	translate	P1	Use world visit instead of DC visit to travel to same world on guest DC	World Visit=跨界傳送#Addon:12510:0;World Visit=正在預約申請跨界傳送#Addon:12520:0;World Visit=傳送預約狀態#Addon:12524:0;World Visit=造訪 World#Lobby:2021:3;World=伺服器#glossary	在造訪的 DC 內前往同一 DC 的其他伺服器時，使用跨界傳送取代 DC 移動	
 716f0f1cdd	Lifestream/GUI/UISettings.cs	254	translate	P1	Wotsit Integration		Wotsit 整合	
 d65f79b03b	Lifestream/GUI/UISettings.cs	257	translate	P1	Enable Wotsit Integration for teleporting to Aethernet destinations	Aethernet=都市傳送網#Addon:2720:0;Aethernet=傳送網#Addon:2735:0	啟用 Wotsit 整合以傳送到都市傳送網目的地	
 929daa3129	Lifestream/GUI/UISettings.cs	258	preserve	-	Dalamud.FindAnything			
 c9f794a396	Lifestream/GUI/UISettings.cs	258	preserve	-	Wotsit			
-374b3f4411	Lifestream/GUI/UISettings.cs	263	translate	P1	Include world select window	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	包含 World 選擇視窗	
+374b3f4411	Lifestream/GUI/UISettings.cs	263	translate	P1	Include world select window	World=伺服器#glossary	包含伺服器選擇視窗	
 6e6e909a50	Lifestream/GUI/UISettings.cs	267	translate	P1	Include auto-teleport to property		包含自動傳送到房產	
 66fd887b63	Lifestream/GUI/UISettings.cs	271	translate	P1	Include teleport to private estate	Private Estate=房屋#Addon:6488:0;Private Estate=個人房屋#Addon:6538:0	包含傳送到個人房屋	
 103da20159	Lifestream/GUI/UISettings.cs	275	translate	P1	Include teleport to free company estate	Free Company Estate=公會房屋#Addon:6470:0	包含傳送到公會房屋	
@@ -988,7 +988,7 @@ bd0cd1d710	Lifestream/GUI/UISettings.cs	356	translate	P1	Top		上方
 f4cf737b73	Lifestream/GUI/UISettings.cs	360	translate	P1	Offset		偏移	
 49b2c3271f	Lifestream/GUI/UISettings.cs	369	translate	P1	Button left/right padding		按鈕左／右內距	
 66d775e173	Lifestream/GUI/UISettings.cs	374	translate	P1	Aetheryte button top/bottom padding	Aetheryte=乙太之光#Addon:8511:0	乙太之光按鈕上下留白	
-db40015b8f	Lifestream/GUI/UISettings.cs	376	translate	P1	World button top/bottom padding	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World 按鈕上下留白	
+db40015b8f	Lifestream/GUI/UISettings.cs	376	translate	P1	World button top/bottom padding	World=伺服器#glossary	伺服器按鈕上下留白	
 d4533f2544	Lifestream/GUI/UISettings.cs	379	translate	P1	Left-align text on buttons		按鈕文字靠左對齊	
 df40a95728	Lifestream/GUI/UISettings.cs	383	translate	P1	Left padding, spaces		左側留白（空格數）	
 58eab5c1bd	Lifestream/GUI/UISettings.cs	388	translate	P1	Instance changer	instance=分流#glossary	分流切換	
@@ -1018,14 +1018,14 @@ c763a12a9f	Lifestream/GUI/UISettings.cs	523	translate	P1	Teleport delay (ms)	Tel
 c39bc824e6	Lifestream/GUI/UISettings.cs	527	translate	P1	Enable this option for faster teleports but be careful that you may get stuck.		啟用此選項可加快傳送，但請注意可能會卡住。	
 fafed7450a	Lifestream/GUI/UISettings.cs	528	translate	P1	Hide progress bar		隱藏進度條	
 0db164309d	Lifestream/GUI/UISettings.cs	529	translate	P1	Hiding progress bar leaves you with no way to stop Lifestream from executing it's tasks.		隱藏進度條後，你將無法停止 Lifestream 執行中的任務。	
-eb880616bf	Lifestream/GUI/UISettings.cs	530	translate	P1	Don't walk to nearby aetheryte on world change command from greater distance	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	執行切換 World 的指令時，若離最近的乙太之光太遠，就不走過去	
+eb880616bf	Lifestream/GUI/UISettings.cs	530	translate	P1	Don't walk to nearby aetheryte on world change command from greater distance	World=伺服器#glossary	執行切換伺服器的指令時，若離最近的乙太之光太遠，就不走過去	
 02e57a32a2	Lifestream/GUI/UISettings.cs	531	translate	P1	Progress overlay at top of the sreen	overlay=覆蓋層#glossary	進度覆蓋層顯示在畫面頂部	
 737d9abfc4	Lifestream/GUI/UISettings.cs	532	translate	P1	Allow custom alias and house alias to override built-in commands		允許自訂別名與房屋別名覆寫內建指令	
 0265d82e7d	Lifestream/GUI/UISettings.cs	534	translate	P1	Warning! Other plugins may rely on built-in commands. Ensure that it is not the case if you decide to enable this option and override commands.		警告！其他插件可能依賴內建指令。若決定啟用此選項並覆寫指令，請先確認沒有這種情況。	
 7fa465c79b	Lifestream/GUI/Windows/CharaSelectOverlay.cs	12	preserve	-				
 a3ade76ea6	Lifestream/GUI/Windows/CharaSelectOverlay.cs	16	preserve	-				
 1d462e320e	Lifestream/GUI/Windows/CharaSelectOverlay.cs	29	preserve	-	{0}@{1}			
-1563979cc1	Lifestream/GUI/Windows/CharaSelectOverlay.cs	39	translate	P1	Error: for world {0} no data found	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;!No Data=無數據#Lobby:868:3	錯誤：找不到 World {0} 的資料	
+1563979cc1	Lifestream/GUI/Windows/CharaSelectOverlay.cs	39	translate	P1	Error: for world {0} no data found	!No Data=無數據#Lobby:868:3;World=伺服器#glossary	錯誤：找不到伺服器 {0} 的資料	
 96e1808b20	Lifestream/GUI/Windows/CharaSelectOverlay.cs	45	translate	P1	No available destinations	!Available Destinations=其他 World#Addon:12513:0	沒有可用的目的地	
 a9a573262f	Lifestream/GUI/Windows/CharaSelectOverlay.cs	53	translate	P1	Character not found: {0}@{1}	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0;!Not Found=不存在#OnlineStatus:9:6	找不到角色：{0}@{1}	
 4950ec78c4	Lifestream/GUI/Windows/CharaSelectOverlay.cs	58	translate	P1	Do not log in after transfer		移動後不登入	
@@ -1038,7 +1038,7 @@ b0b6114b0d	Lifestream/GUI/Windows/CharaSelectOverlay.cs	68	preserve	-	{0}{1}
 40c4eb0407	Lifestream/GUI/Windows/CharaSelectOverlay.cs	86	preserve	-				
 49da2e685d	Lifestream/GUI/Windows/CharaSelectOverlay.cs	87	preserve	-				
 ce7b852521	Lifestream/GUI/Windows/CharaSelectOverlay.cs	92	log	-	Reconnecting to valid DC with: {0}, world={1} (1)			
-0699bb8c15	Lifestream/GUI/Windows/CharaSelectOverlay.cs	110	translate	P1	Unable to display world selection.	!World Selection=選擇 World組#Lobby:2030:3	無法顯示 World 選擇。	
+0699bb8c15	Lifestream/GUI/Windows/CharaSelectOverlay.cs	110	translate	P1	Unable to display world selection.	!World Selection=選擇 World組#Lobby:2030:3;World=伺服器#glossary	無法顯示伺服器選擇。	
 e553bd3c49	Lifestream/GUI/Windows/CharaSelectOverlay.cs	117	preserve	-	SelectYesno			
 efcb84fb19	Lifestream/GUI/Windows/CharaSelectOverlay.cs	118	preserve	-	SelectOk			
 35de32803a	Lifestream/GUI/Windows/CharaSelectOverlay.cs	119	preserve	-	ContextMenu			
@@ -1055,9 +1055,9 @@ a399962d49	Lifestream/GUI/Windows/CharaSelectOverlay.cs	204	log	-	CharaSelectVis
 25235bf822	Lifestream/GUI/Windows/CharaSelectOverlay.cs	220	preserve	-	Lifestream CharaSelect background			
 11d5e07fa8	Lifestream/GUI/Windows/GameCloseWindow.cs	9	translate	P1	Disabled		停用	
 8e9470266f	Lifestream/GUI/Windows/GameCloseWindow.cs	11	preserve	-	Lifestream Scheduler			
-fcf33ef219	Lifestream/GUI/Windows/GameCloseWindow.cs	21	translate	P1	Inactive, select target world	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	未啟用，請選擇目標 World	
+fcf33ef219	Lifestream/GUI/Windows/GameCloseWindow.cs	21	translate	P1	Inactive, select target world	World=伺服器#glossary	未啟用，請選擇目標伺服器	
 f547952e98	Lifestream/GUI/Windows/GameCloseWindow.cs	25	translate	P1	Active		啟用中	
-4017a83b72	Lifestream/GUI/Windows/GameCloseWindow.cs	27	translate	P1	Shutdown game upon arriving to:		抵達以下 World 時關閉遊戲：	
+4017a83b72	Lifestream/GUI/Windows/GameCloseWindow.cs	27	translate	P1	Shutdown game upon arriving to:		抵達以下伺服器時關閉遊戲：	
 518c501544	Lifestream/GUI/Windows/SelectWorldWindow.cs	8	preserve	-	Lifestream: Select World	Select World=選擇 World#Lobby:1158:3		
 6c4b6a184e	Lifestream/GUI/Windows/SelectWorldWindow.cs	18	translate	P1	No available destinations	!Available Destinations=其他 World#Addon:12513:0	沒有可用的目的地	
 05ecc32f43	Lifestream/GUI/Windows/SelectWorldWindow.cs	22	internal-id	-	LifestreamSelectWorld			
@@ -1108,7 +1108,7 @@ ce23e768c5	Lifestream/IPC/Wotsit/WotsitEntry.cs	14	preserve	-	 - {0}
 ba6c6446fc	Lifestream/IPC/Wotsit/WotsitEntry.cs	14	preserve	-				
 b2cc7232f4	Lifestream/IPC/Wotsit/WotsitEntry.cs	17	translate	P1	Teleport to 	Teleport=傳送#Addon:186:0	傳送到 	
 fde3e96184	Lifestream/IPC/Wotsit/WotsitEntry.cs	29	preserve	-	"{0}(""{1}"", ""{2}"", {3})"			
-a0d1f1cc39	Lifestream/IPC/Wotsit/WotsitEntryGenerator.cs	101	translate	P1	Open world select window	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	開啟 World 選擇視窗	
+a0d1f1cc39	Lifestream/IPC/Wotsit/WotsitEntryGenerator.cs	101	translate	P1	Open world select window	World=伺服器#glossary	開啟伺服器選擇視窗	
 d4744bc813	Lifestream/IPC/Wotsit/WotsitEntryGenerator.cs	102	internal-id	-	open world select window - open travel window	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		
 3174ef6d2e	Lifestream/IPC/Wotsit/WotsitEntryGenerator.cs	111	translate	P1	Auto-teleport to property		自動傳送到房產	
 1615eac272	Lifestream/IPC/Wotsit/WotsitEntryGenerator.cs	112	internal-id	-	auto-teleport to property			
@@ -1162,7 +1162,7 @@ dc1bd9596a	Lifestream/Lang.cs	11	preserve	-	
 506b5800a6	Lifestream/Lang.cs	13	preserve	-				
 c835c0d71e	Lifestream/Lang.cs	14	preserve	-	0123456789			
 d4a902d857	Lifestream/Lang.cs	14	preserve	-				
-630f83c3bd	Lifestream/Lang.cs	16	translate	P1	"-- Main Travel --\n\n/li → go to your home world\n/li <world> → go to specified world\n/li <datacenter> → go to a random world of specified data center\n/li <aethernet> → go to specified aethernet destination\n/li <world>, tp <location> → go to specified aetheryte destination of specified world\n/li <world>, tp <aethernet> → go to specified aethernet destination of specified world\n\n-- Market Board --\n\n/li mb → go to market board\n/li <world> mb → go to market board of specified world\n\n-- Estates --\n\n/li auto → go to your private estate, shared estate, FC estate or apartment, based on configured preference\n/li shared → go to your shared estate, based on configured preference\n/li home → go to your private estate, alias: /li home|house|private\n/li fc → go to your FC estate, alias: /li fc|free|company|free company\n/li apt → go to your apartment, alias: /li apt|apartment\n/li ws → go to your FC's workshop, alias: /li ws|workshop\n\n/li <district> <ward> <plot> → go to specified plot in current world\n/li <world> <district> <ward> <plot> → go to specified plot of specified world\nExamples: /li lavender 1 30, /li goblet 1 30, /li mist 1 30\n\n-- Grand Company --\n\n/li gc → go to your grand company, alias: /li gc|hcc\n/li gc <grandcompany> → go to specified grand company, alias: /li gc|hcc <grandcompany>\n/li gcc → go to your grand company city's FC chest, alias: /li gc|hcc\n/li gcc <grandcompany> → go to specified grand company city's FC chest, alias: /li gc|hcc <grandcompany>\nUsing ""hc"" or ""hcc"" instead of ""gc"" or ""gcc"" moves to you to your home world first\n\n-- Others --\n\n/li cosmic → go to Cosmic Exploration area, alias: /li cosmic|moon|ardorum\n/li island → go to Island Sanctuary\n/li firmament → - go to Firmamnent\n/li w → open world travel window, alias: /li w|world|open|select\n/lifestream → open plugin configuration "	!Travel=地圖&移動#MainCommandCategory:4:1;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3;Market Board=市場佈告板#PlaceName:1281:0;Private Estate=房屋#Addon:6488:0;Private Estate=個人房屋#Addon:6538:0;Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;Current World=目前 World#Addon:12516:0;Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64;Others=NPC#Addon:2945:0;Others=其他#Addon:3146:0;Others=他人#Addon:7691:0;Others=其他玩家#Addon:12369:0;Cosmic Exploration=宇宙探索#Addon:3849:0;Island Sanctuary=開拓無人島#Addon:15101:0;plugin=插件#glossary;shared estate=共用房屋#glossary	-- 主要移動 --\n\n/li → 前往你的原始 World\n/li <world> → 前往指定的 World\n/li <datacenter> → 前往指定 DC 的隨機 World\n/li <aethernet> → 前往指定的都市傳送網目的地\n/li <world>, tp <location> → 前往指定 World 的指定乙太之光目的地\n/li <world>, tp <aethernet> → 前往指定 World 的指定都市傳送網目的地\n\n-- 市場佈告板 --\n\n/li mb → 前往市場佈告板\n/li <world> mb → 前往指定 World 的市場佈告板\n\n-- 房屋 --\n\n/li auto → 依設定的偏好前往你的個人房屋、共用房屋、公會房屋或公寓\n/li shared → 依設定的偏好前往你的共用房屋\n/li home → 前往你的個人房屋，別名：/li home|house|private\n/li fc → 前往你的公會房屋，別名：/li fc|free|company|free company\n/li apt → 前往你的公寓，別名：/li apt|apartment\n/li ws → 前往你的公會工坊，別名：/li ws|workshop\n\n/li <district> <ward> <plot> → 前往目前 World 的指定土地\n/li <world> <district> <ward> <plot> → 前往指定 World 的指定土地\n範例：/li lavender 1 30, /li goblet 1 30, /li mist 1 30\n\n-- 軍隊 --\n\n/li gc → 前往所屬軍隊，別名：/li gc|hcc\n/li gc <grandcompany> → 前往指定的軍隊，別名：/li gc|hcc <grandcompany>\n/li gcc → 前往所屬軍隊所在城市的公會儲物櫃，別名：/li gc|hcc\n/li gcc <grandcompany> → 前往指定軍隊所在城市的公會儲物櫃，別名：/li gc|hcc <grandcompany>\n使用「hc」或「hcc」取代「gc」或「gcc」會先移動到你的原始 World\n\n-- 其他 --\n\n/li cosmic → 前往宇宙探索區域，別名：/li cosmic|moon|ardorum\n/li island → 前往開拓無人島\n/li firmament → - 前往蒼天街\n/li w → 開啟 World 移動視窗，別名：/li w|world|open|select\n/lifestream → 開啟插件設定 	wrapped at use: Lifestream/GUI/MainGui.cs:23; glossary: shared estate=共用房屋
+630f83c3bd	Lifestream/Lang.cs	16	translate	P1	"-- Main Travel --\n\n/li → go to your home world\n/li <world> → go to specified world\n/li <datacenter> → go to a random world of specified data center\n/li <aethernet> → go to specified aethernet destination\n/li <world>, tp <location> → go to specified aetheryte destination of specified world\n/li <world>, tp <aethernet> → go to specified aethernet destination of specified world\n\n-- Market Board --\n\n/li mb → go to market board\n/li <world> mb → go to market board of specified world\n\n-- Estates --\n\n/li auto → go to your private estate, shared estate, FC estate or apartment, based on configured preference\n/li shared → go to your shared estate, based on configured preference\n/li home → go to your private estate, alias: /li home|house|private\n/li fc → go to your FC estate, alias: /li fc|free|company|free company\n/li apt → go to your apartment, alias: /li apt|apartment\n/li ws → go to your FC's workshop, alias: /li ws|workshop\n\n/li <district> <ward> <plot> → go to specified plot in current world\n/li <world> <district> <ward> <plot> → go to specified plot of specified world\nExamples: /li lavender 1 30, /li goblet 1 30, /li mist 1 30\n\n-- Grand Company --\n\n/li gc → go to your grand company, alias: /li gc|hcc\n/li gc <grandcompany> → go to specified grand company, alias: /li gc|hcc <grandcompany>\n/li gcc → go to your grand company city's FC chest, alias: /li gc|hcc\n/li gcc <grandcompany> → go to specified grand company city's FC chest, alias: /li gc|hcc <grandcompany>\nUsing ""hc"" or ""hcc"" instead of ""gc"" or ""gcc"" moves to you to your home world first\n\n-- Others --\n\n/li cosmic → go to Cosmic Exploration area, alias: /li cosmic|moon|ardorum\n/li island → go to Island Sanctuary\n/li firmament → - go to Firmamnent\n/li w → open world travel window, alias: /li w|world|open|select\n/lifestream → open plugin configuration "	!Travel=地圖&移動#MainCommandCategory:4:1;!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3;Market Board=市場佈告板#PlaceName:1281:0;Private Estate=房屋#Addon:6488:0;Private Estate=個人房屋#Addon:6538:0;Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Current World=目前 World#Addon:12516:0;Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64;Others=NPC#Addon:2945:0;Others=其他#Addon:3146:0;Others=他人#Addon:7691:0;Others=其他玩家#Addon:12369:0;Cosmic Exploration=宇宙探索#Addon:3849:0;Island Sanctuary=開拓無人島#Addon:15101:0;plugin=插件#glossary;shared estate=共用房屋#glossary;World=伺服器#glossary	-- 主要移動 --\n\n/li → 前往你的原始伺服器\n/li <world> → 前往指定的伺服器\n/li <datacenter> → 前往指定 DC 的隨機伺服器\n/li <aethernet> → 前往指定的都市傳送網目的地\n/li <world>, tp <location> → 前往指定伺服器的指定乙太之光目的地\n/li <world>, tp <aethernet> → 前往指定伺服器的指定都市傳送網目的地\n\n-- 市場佈告板 --\n\n/li mb → 前往市場佈告板\n/li <world> mb → 前往指定伺服器的市場佈告板\n\n-- 房屋 --\n\n/li auto → 依設定的偏好前往你的個人房屋、共用房屋、公會房屋或公寓\n/li shared → 依設定的偏好前往你的共用房屋\n/li home → 前往你的個人房屋，別名：/li home|house|private\n/li fc → 前往你的公會房屋，別名：/li fc|free|company|free company\n/li apt → 前往你的公寓，別名：/li apt|apartment\n/li ws → 前往你的公會工坊，別名：/li ws|workshop\n\n/li <district> <ward> <plot> → 前往目前伺服器的指定土地\n/li <world> <district> <ward> <plot> → 前往指定伺服器的指定土地\n範例：/li lavender 1 30, /li goblet 1 30, /li mist 1 30\n\n-- 軍隊 --\n\n/li gc → 前往所屬軍隊，別名：/li gc|hcc\n/li gc <grandcompany> → 前往指定的軍隊，別名：/li gc|hcc <grandcompany>\n/li gcc → 前往所屬軍隊所在城市的公會儲物櫃，別名：/li gc|hcc\n/li gcc <grandcompany> → 前往指定軍隊所在城市的公會儲物櫃，別名：/li gc|hcc <grandcompany>\n使用「hc」或「hcc」取代「gc」或「gcc」會先移動到你的原始伺服器\n\n-- 其他 --\n\n/li cosmic → 前往宇宙探索區域，別名：/li cosmic|moon|ardorum\n/li island → 前往開拓無人島\n/li firmament → - 前往蒼天街\n/li w → 開啟伺服器移動視窗，別名：/li w|world|open|select\n/lifestream → 開啟插件設定 	wrapped at use: Lifestream/GUI/MainGui.cs:23; glossary: shared estate=共用房屋
 cf88eeaa44	Lifestream/Lang.cs	63	parser	-	\\[.*?\\]			
 71fafdca22	Lifestream/Lang.cs	63	parser	-				
 7836532465	Lifestream/Lang.cs	66	parser	-	Move to the company workshop	Company Workshop=公會工坊#Addon:2122:0		
@@ -1305,7 +1305,7 @@ c28c9ad22f	Lifestream/Lifestream.cs	75	log	-	Using custom FFXIVClientStructs
 5bad0c5af6	Lifestream/Lifestream.cs	77	preserve	-	/cs.json			
 5fddda45de	Lifestream/Lifestream.cs	90	preserve	-	/lifestream			
 3e8778e835	Lifestream/Lifestream.cs	91	preserve	-	/li			
-eecdf05939	Lifestream/Lifestream.cs	91	translate	P0	"Return to home world. Type /lifestream and switch to ""Help"" tab for a list of built-in shortcuts."	Return to Home World=返回原始 World#Lobby:1117:3	返回原始 World。輸入 /lifestream 並切換到「說明」分頁可查看內建快捷指令清單。	
+eecdf05939	Lifestream/Lifestream.cs	91	translate	P0	"Return to home world. Type /lifestream and switch to ""Help"" tab for a list of built-in shortcuts."	!Return to Home World=返回原始 World#Lobby:1117:3;World=伺服器#glossary	返回原始伺服器。輸入 /lifestream 並切換到「說明」分頁可查看內建快捷指令清單。	
 89b64616dd	Lifestream/Lifestream.cs	111	log	-	CharaSelectListMenuError encountered			
 a2a037ba17	Lifestream/Lifestream.cs	112	preserve	-	CharaSelectListMenuError			
 ba71390fa1	Lifestream/Lifestream.cs	121	preserve	-				
@@ -1423,13 +1423,13 @@ fee7784160	Lifestream/Lifestream.cs	373	preserve	-
 2fb5654204	Lifestream/Lifestream.cs	404	log	-	Same dc/{0}/{1}			
 3020a35b2e	Lifestream/Lifestream.cs	407	preserve	-				
 6a587fe2a5	Lifestream/Lifestream.cs	409	log	-	Cross dc/{0}/{1}			
-6b4438464f	Lifestream/Lifestream.cs	414	translate	P0	Random world from {0}: {1}	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	從 {0} 隨機選擇的 World：{1}	
+6b4438464f	Lifestream/Lifestream.cs	414	translate	P0	Random world from {0}: {1}	World=伺服器#glossary	從 {0} 隨機選擇的伺服器：{1}	
 d118387ace	Lifestream/Lifestream.cs	432	preserve	-	/li {0}			
 ef36e978cc	Lifestream/Lifestream.cs	446	translate	P0	Data center transfers are not enabled in the configuration.	Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3	設定中未啟用 DC 移動。	
 18958bf607	Lifestream/Lifestream.cs	451	translate	P0	Another task is in progress		有其他任務正在進行	
 b4fbcdbaf8	Lifestream/Lifestream.cs	457	translate	P0	No player		沒有玩家	
-e0eeca6109	Lifestream/Lifestream.cs	462	translate	P0	Already in this world	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	已在此 World	
-837dac1bd6	Lifestream/Lifestream.cs	472	translate	P0	You must disband party in order to switch worlds	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Disband Party=解散#Addon:313:0	必須解散小隊才能切換 World	
+e0eeca6109	Lifestream/Lifestream.cs	462	translate	P0	Already in this world	World=伺服器#glossary	已在此伺服器	
+837dac1bd6	Lifestream/Lifestream.cs	472	translate	P0	You must disband party in order to switch worlds	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;Disband Party=解散#Addon:313:0	必須解散小隊才能切換伺服器	
 2ea6c2d46a	Lifestream/Lifestream.cs	474	translate	P0	Destination: {0}	Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0	目的地：{0}	
 ca53a17913	Lifestream/Lifestream.cs	478	log	-	Home DC is null ??????			
 098c1bfa41	Lifestream/Lifestream.cs	479	log	-	Current DC is null ??????			
@@ -1452,8 +1452,8 @@ a56144c67d	Lifestream/Lifestream.cs	722	preserve	-	ChatMonitorError
 7b5efe491a	Lifestream/Lifestream.cs	742	internal-id	-	48 89 01 48 8D 05 ?? ?? ?? ?? 48 89 81 ?? ?? ?? ?? 48 8D 05 ?? ?? ?? ?? 48 89 81 ?? ?? ?? ?? 48 8B 05 ?? ?? ?? ?? 48 8B 48 68			
 f0d144ceb8	Lifestream/Lifestream.cs	762	parser	-				
 b9512fabc1	Lifestream/Lifestream.cs	771	parser	-				
-d63c0fd1ec	Lifestream/Lifestream.json	5	hardcoded	P0	- One click to teleport to any world or aethernet destination\n- Click on aetheryte shards inside zone map to teleport to them	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;zone=區域#glossary	- 一鍵傳送到任一 World 或都市傳送網目的地\n- 點擊區域地圖上的城內乙太之晶即可傳送	
-dcf9ad778f	Lifestream/Lifestream.json	7	hardcoded	P0	A plugin to speed up Aethernet travel and World changing.	plugin=插件#glossary;Aethernet=都市傳送網#Addon:2720:0;Aethernet=傳送網#Addon:2735:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	加快都市傳送網移動與 World 切換的插件。	
+d63c0fd1ec	Lifestream/Lifestream.json	5	hardcoded	P0	- One click to teleport to any world or aethernet destination\n- Click on aetheryte shards inside zone map to teleport to them	zone=區域#glossary;World=伺服器#glossary	- 一鍵傳送到任一伺服器或都市傳送網目的地\n- 點擊區域地圖上的城內乙太之晶即可傳送	
+dcf9ad778f	Lifestream/Lifestream.json	7	hardcoded	P0	A plugin to speed up Aethernet travel and World changing.	plugin=插件#glossary;Aethernet=都市傳送網#Addon:2720:0;Aethernet=傳送網#Addon:2735:0;World=伺服器#glossary	加快都市傳送網移動與伺服器切換的插件。	
 bd77598240	Lifestream/Movement/FollowPath.cs	34	preserve	-	Lifestream.PathIsRunning			
 e24d405f46	Lifestream/Movement/FollowPath.cs	37	preserve	-	FollowPathTime			
 01252a0dc9	Lifestream/Movement/FollowPath.cs	68	translate	P0	Detected vnavmesh movement, Lifestream will abort all tasks now.		偵測到 vnavmesh 移動，Lifestream 將中止所有任務。	
@@ -1509,7 +1509,7 @@ b496de0a8c	Lifestream/Paissa/PaissaImporter.cs	90	translate	P1	Name		名稱
 3e6c8f197e	Lifestream/Paissa/PaissaImporter.cs	91	translate	P1	Size		尺寸	
 8f0265844d	Lifestream/Paissa/PaissaImporter.cs	92	translate	P1	Bids		參加人數	
 512d9c349d	Lifestream/Paissa/PaissaImporter.cs	93	translate	P1	Allowed Tenants	!Tenants=室友#Addon:16218:0	可購買對象	
-395f2b0b38	Lifestream/Paissa/PaissaImporter.cs	94	translate	P1	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World	
+395f2b0b38	Lifestream/Paissa/PaissaImporter.cs	94	translate	P1	World	World=伺服器#glossary	伺服器	
 3e8ba09643	Lifestream/Paissa/PaissaImporter.cs	95	translate	P1	Ward	Ward=區#Addon:6351:0	區	
 21a62a4a98	Lifestream/Paissa/PaissaImporter.cs	96	translate	P1	Plot	Plot=號#Addon:6378:0	號	
 71eceff830	Lifestream/Paissa/PaissaImporter.cs	114	internal-id	-	House{0}			
@@ -1668,7 +1668,7 @@ b078407192	Lifestream/Services/AddressBookFileSystemManager.cs	54	preserve	-	Mov
 a1305cf32f	Lifestream/Services/AddressBookFileSystemManager.cs	72	translate	P0	Could not move		無法移動	
 7d5b3f7f8e	Lifestream/Services/AddressBookFileSystemManager.cs	76	translate	P0	Could not move to the same folder	folder=資料夾#glossary	無法移動到同一個資料夾	
 9ebe716f47	Lifestream/Services/ContextMenuManager.cs	43	preserve	-	Lifestream			
-001b526194	Lifestream/Services/ContextMenuManager.cs	57	translate	P1	To Home World	Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	前往原始 World	
+001b526194	Lifestream/Services/ContextMenuManager.cs	57	translate	P1	To Home World	!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	前往原始伺服器	
 b14f28877e	Lifestream/Services/ContextMenuManager.cs	67	preserve	-	ContextMenu			
 8f02809ec6	Lifestream/Services/CustomAliasFileSystemManager.cs	11	preserve	-	CustomAlias			
 e79782e0f7	Lifestream/Services/DtrManager.cs	10	preserve	-				

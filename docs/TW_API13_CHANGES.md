@@ -13,6 +13,7 @@
 ## Changes
 
 - Localize the shortcut, house-entry, overlay anchor and custom alias action choices, including the custom alias action headers. The native overlay button-padding label uses the `tw` catalog and is encoded as null-terminated UTF-8 for `InputInt3`.
+- Traditional Chinese kept-English decisions and World glossary (2026-12-01): changed `DC World` to `資料中心` (`SearchHelperOverlay.cs`) and replaced `World` with `伺服器` across `Lifestream/Localization/zh-TW.json` and the manifest `Description` and `Punchline` in `Lifestream/Lifestream.json`.
 
 - Combo labels and the option names of the settings, address book sort, house-entry and custom alias combos use `Loc.Label`: ECommons' `EnumCombo` uses each name as the option's `Selectable` ID and the label as the combo and search-box ID, so English keeps upstream's names and IDs and `tw` keeps the English as the ID. The custom alias kind combo keeps a `##Alias kind` ID under `tw` and draws its label beside it, because ECommons builds the search-field ID from the full label. The `InputInt3` padding label is `Loc.U8(..., stableId: true)`. "Wait for Transition" now reads 等待區域轉換 and "Enter workshop" 進入公會工坊 (the client's name for the Company Workshop).
 
@@ -56,6 +57,8 @@ Last verified build: 2026-11-27, commit `5a58a29b170f9717a74d4c34000dd1239225abd
 ## Runtime verification
 
 Pending (settings and aliases): with Dalamud language `tw`, check the `/li` shortcut and house-entry choices, housing override, overlay position options and button-padding field, and command labels in Custom Alias. Check the same controls after switching to English. The zone instance wording is 分流 in `tw`.
+
+Pending (kept-English decisions): with Dalamud language `tw`, check the `/li` autocompletion overlay (`DC World` → `資料中心`, `World` → `伺服器`), settings, address book, custom alias, help tab and plugin installer description/punchline show `伺服器`; switch to English and check the original English returns.
 
 Confirmed in game: none.
 

@@ -12,6 +12,8 @@
 
 ## Changes
 
+- Localize the shortcut, house-entry, overlay anchor and custom alias action choices, including the custom alias action headers. The native overlay button-padding label uses the `tw` catalog and is encoded as null-terminated UTF-8 for `InputInt3`.
+
 - `Lifestream/TaiwanWorlds.cs` (new) and its call sites in `Lifestream/AtkReaders/ReaderLobbyDKTWorldList.cs`, `Lifestream/Data/AddressBookEntry.cs`, `Lifestream/Lifestream.cs`, `Lifestream/Schedulers/DCChange.cs`, `Lifestream/Systems/Legacy/DataStore.cs` and `Lifestream/Utils.cs`: public-world queries count the Taiwan production worlds. The Taiwan World sheet marks rows 4028-4035 (data center 151, 陸行鳥) `IsPublic = false`, so `ExcelWorldHelper` returned none of them: `/li <world>`, the travel window, relog and address book validation all failed. The extra rows apply only when the client language is `TraditionalChinese`. Adapted from reference `f4b088d`.
 - `Lifestream/TaiwanWorlds.cs`, `Lifestream/IPC/IpcUtils.cs`, `Lifestream/GUI/Windows/SelectWorldWindow.cs`, `Lifestream/Utils.cs`: world names resolve to the Taiwan world first. `ExcelWorldHelper.Get(name)` returns the first row with the name, and Taiwan data row 1160 (no data center) is also named 巴哈姆特, ahead of Taiwan's Bahamut, 4033. Relog and character-select IPC did not find Bahamut characters, travel blocks to Bahamut never matched, and typed Bahamut addresses got world 1160.
 - `Lifestream/Systems/Legacy/DataStore.cs`, `Lifestream/Utils.cs`: on the Taiwan client the Oceanian data center is no longer a destination. Upstream offers Oceania (data center region 4) from every region; Taiwan's region is 8 and the Taiwan data lists Ravana, Bismarck, Sephirot, Sophia and Zurvan as public, so the travel window, `/li` suggestions and the character-select overlay offered a data center transfer the Taiwan client cannot make. Adapted from the `DataStore` part of reference `b982d18`.
@@ -50,6 +52,8 @@ Last verified build: 2026-11-27, commit `5a58a29b170f9717a74d4c34000dd1239225abd
 `python scripts/sigscan.py Lifestream` from the home repo matched all 25 byte patterns in Lifestream and ECommons against the Taiwan `ffxiv_dx11.exe`; the 534 missing patterns are all in the unused FFXIVClientStructs and ClickLib copies.
 
 ## Runtime verification
+
+Pending (settings and aliases): with Dalamud language `tw`, check the `/li` shortcut and house-entry choices, housing override, overlay position options and button-padding field, and command labels in Custom Alias. Check the same controls after switching to English. The zone instance wording is 分流 in `tw`.
 
 Confirmed in game: none.
 

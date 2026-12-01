@@ -3,6 +3,7 @@ using ECommons.ExcelServices;
 using ECommons.GameHelpers;
 using FFXIVClientStructs.FFXIV.Client.UI;
 using Lifestream.Data;
+using Lifestream.Enums;
 using Lifestream.Tasks.Shortcuts;
 using Lumina.Excel.Sheets;
 using NightmareUI;
@@ -17,6 +18,15 @@ namespace Lifestream.GUI;
 internal static unsafe class UISettings
 {
     private static string AddNew = "";
+
+    internal static Dictionary<HouseEnterMode, string> HouseEnterModeNames() => new()
+    {
+        [HouseEnterMode.None] = Loc.T("None"),
+        [HouseEnterMode.Walk_to_door] = Loc.T("Walk to door"),
+        [HouseEnterMode.Enter_house] = Loc.T("Enter house"),
+        [HouseEnterMode.Enter_workshop] = Loc.T("Enter workshop"),
+    };
+
     internal static void Draw()
     {
         NuiTools.ButtonTabs([[new(Loc.T("General"), () => Wrapper(DrawGeneral)), new(Loc.T("Overlay"), () => Wrapper(DrawOverlay))], [new(Loc.T("Expert"), () => Wrapper(DrawExpert)), new(Loc.T("Service Accounts"), () => Wrapper(UIServiceAccount.Draw)), new(Loc.T("Travel Block"), TabTravelBan.Draw)]]);
@@ -71,10 +81,16 @@ internal static unsafe class UISettings
         .Widget(() =>
         {
             ImGui.SetNextItemWidth(200f.Scale());
-            ImGuiEx.EnumCombo(Loc.T("\"/li\" command behavior"), ref C.LiCommandBehavior);
+            ImGuiEx.EnumCombo(Loc.T("\"/li\" command behavior"), ref C.LiCommandBehavior, new Dictionary<LiCommandBehavior, string>
+            {
+                [LiCommandBehavior.Return_to_Home_World] = Loc.T("Return to Home World"),
+                [LiCommandBehavior.Open_World_Change_Menu] = Loc.T("Open World Change Menu"),
+                [LiCommandBehavior.Open_Configuration] = Loc.T("Open Configuration"),
+                [LiCommandBehavior.Do_Nothing] = Loc.T("Do Nothing"),
+            });
             ImGui.Checkbox(Loc.T("When teleporting to your own apartment, enter inside"), ref C.EnterMyApartment);
             ImGui.SetNextItemWidth(150f.Scale());
-            ImGuiEx.EnumCombo(Loc.T("When teleporting to your/fc house, perform this action"), ref C.HouseEnterMode);
+            ImGuiEx.EnumCombo(Loc.T("When teleporting to your/fc house, perform this action"), ref C.HouseEnterMode, HouseEnterModeNames());
             ImGui.SetNextItemWidth(150f.Scale());
             if(ImGui.BeginCombo(Loc.T("Preferred Inn"), Utils.GetInnNameFromTerritory(C.PreferredInn), ImGuiComboFlags.HeightLarge))
             {
@@ -327,9 +343,19 @@ internal static unsafe class UISettings
                 {
                     ImGui.Indent();
                     ImGui.SetNextItemWidth(200f.Scale());
-                    ImGuiEx.EnumCombo(Loc.T("Horizontal base position"), ref C.PosHorizontal);
+                    ImGuiEx.EnumCombo(Loc.T("Horizontal base position"), ref C.PosHorizontal, new Dictionary<BasePositionHorizontal, string>
+                    {
+                        [BasePositionHorizontal.Middle] = Loc.T("Middle"),
+                        [BasePositionHorizontal.Left] = Loc.T("Left"),
+                        [BasePositionHorizontal.Right] = Loc.T("Right"),
+                    });
                     ImGui.SetNextItemWidth(200f.Scale());
-                    ImGuiEx.EnumCombo(Loc.T("Vertical base position"), ref C.PosVertical);
+                    ImGuiEx.EnumCombo(Loc.T("Vertical base position"), ref C.PosVertical, new Dictionary<BasePositionVertical, string>
+                    {
+                        [BasePositionVertical.Middle] = Loc.T("Middle"),
+                        [BasePositionVertical.Top] = Loc.T("Top"),
+                        [BasePositionVertical.Bottom] = Loc.T("Bottom"),
+                    });
                     ImGui.SetNextItemWidth(200f.Scale());
                     ImGui.DragFloat2(Loc.T("Offset"), ref C.Offset);
 
@@ -340,7 +366,7 @@ internal static unsafe class UISettings
 
                 ImGui.SetNextItemWidth(100f.Scale());
                 fixed(int* ptr = &C.ButtonWidthArray[0])
-                fixed(byte* sptr = "Button left/right padding\0"u8)
+                fixed(byte* sptr = Loc.U8("Button left/right padding", nullTerminated: true))
                 {
                     ImGuiNative.InputInt3(sptr, ptr, ImGuiInputTextFlags.None);
                 }

@@ -134,13 +134,31 @@ public static class TabCustomAlias
                     });
                 }
 
-                ImGuiEx.TreeNodeCollapsingHeader(Loc.F("Command {0}: {1}{2}###{3}", i + 1, x.Kind.ToString().Replace('_', ' '), GetExtraText(x), x.ID), () => DrawCommand(x, selected, i), ImGuiTreeNodeFlags.CollapsingHeader);
+                ImGuiEx.TreeNodeCollapsingHeader(Loc.F("Command {0}: {1}{2}###{3}", i + 1, AliasKindName(x.Kind), GetExtraText(x), x.ID), () => DrawCommand(x, selected, i), ImGuiTreeNodeFlags.CollapsingHeader);
                 DrawSplatoon(x, i);
             }
             ImGui.EndTable();
         }
         DragDrop.End();
     }
+
+    private static string AliasKindName(CustomAliasKind kind) => kind switch
+    {
+        CustomAliasKind.Teleport_to_Aetheryte => Loc.T("Teleport to Aetheryte"),
+        CustomAliasKind.Move_to_point => Loc.T("Move to point"),
+        CustomAliasKind.Navmesh_to_point => Loc.T("Navmesh to point"),
+        CustomAliasKind.Change_world => Loc.T("Change world"),
+        CustomAliasKind.Use_Aethernet => Loc.T("Use Aethernet"),
+        CustomAliasKind.Circular_movement => Loc.T("Circular movement"),
+        CustomAliasKind.Interact => Loc.T("Interact"),
+        CustomAliasKind.Mount_Up => Loc.T("Mount Up"),
+        CustomAliasKind.Select_Yes => Loc.T("Select Yes"),
+        CustomAliasKind.Select_List_Option => Loc.T("Select List Option"),
+        CustomAliasKind.Confirm_Contents_Finder => Loc.T("Confirm Contents Finder"),
+        CustomAliasKind.Wait_for_Transition => Loc.T("Wait for Transition"),
+        CustomAliasKind.Return_to_Home_World => Loc.T("Return to Home World"),
+        _ => kind.ToString(),
+    };
 
     private static string GetExtraText(CustomAliasCommand x)
     {
@@ -290,7 +308,8 @@ public static class TabCustomAlias
 
         ImGui.Separator();
         ImGui.SetNextItemWidth(150f.Scale());
-        ImGuiEx.EnumCombo(Loc.T("Alias kind"), ref command.Kind);
+        ImGuiEx.EnumCombo(Loc.T("Alias kind"), ref command.Kind,
+            Enum.GetValues<CustomAliasKind>().ToDictionary(kind => kind, AliasKindName));
 
         if(command.Kind == CustomAliasKind.Teleport_to_Aetheryte)
         {

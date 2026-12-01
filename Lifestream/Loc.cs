@@ -1,8 +1,10 @@
 #nullable enable
 using System;
+using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
+using System.Text;
 using System.Text.Json;
 using Dalamud.Plugin;
 
@@ -13,6 +15,7 @@ internal static class Loc
     private static IDalamudPluginInterface? pluginInterface;
     private static IReadOnlyDictionary<string, string>? catalog;
     private static volatile bool active;
+    private static readonly ConcurrentDictionary<(string Text, bool NullTerminated), byte[]> Utf8 = new();
 
     public static void Init(IDalamudPluginInterface pluginInterface)
     {
@@ -55,6 +58,10 @@ internal static class Loc
 
         return suffix < 0 ? translated : translated + english[suffix..];
     }
+
+    public static byte[] U8(string english, bool nullTerminated = false) =>
+        Utf8.GetOrAdd((T(english), nullTerminated), static label =>
+            Encoding.UTF8.GetBytes(label.NullTerminated ? label.Text + "\0" : label.Text));
 
     public static string F(string englishTemplate, params object?[] args) =>
         string.Format(CultureInfo.CurrentCulture, T(englishTemplate), args);

@@ -328,7 +328,7 @@ public static unsafe class UIHouseReg
             {
                 ImGui.SameLine();
                 ImGui.SetNextItemWidth(150f.Scale());
-                ImGuiEx.EnumCombo("##override", ref data.EnterModeOverride);
+                ImGuiEx.EnumCombo("##override", ref data.EnterModeOverride, UISettings.HouseEnterModeNames());
             }
             DrawHousingData_DrawPath(data, isPrivate, kind, ward, plot);
         }

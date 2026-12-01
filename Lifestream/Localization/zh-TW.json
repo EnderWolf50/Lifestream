@@ -402,7 +402,7 @@
   "Retrieving...": "取得中…",
   "Retry data center transfer if destination world is not available": "目的地伺服器無法使用時重試 DC 移動",
   "Retry on failure": "失敗時重試",
-  "Retry same-world failed world visits": "同伺服器跨界傳送失敗時重試",
+  "Retry same-world failed world visits": "同 DC 內跨界傳送失敗時重試",
   "Return to Home World": "返回原始伺服器",
   "Return to home world. Type /lifestream and switch to \"Help\" tab for a list of built-in shortcuts.": "返回原始伺服器。輸入 /lifestream 並切換到「說明」分頁可查看內建快捷指令清單。",
   "Return to the ground when flying before changing instance": "切換分流前若在飛行則先回到地面",

@@ -883,7 +883,7 @@ f312b5343b	Lifestream/GUI/UISettings.cs	59	translate	P1	Add firmament location i
 e9ec7b59f7	Lifestream/GUI/UISettings.cs	60	translate	P1	Automatically leave non cross-world party upon changing world	Cross-world Party=跨界組隊#Addon:10902:0;World=伺服器#glossary	切換伺服器時自動離開非跨界組隊的小隊	
 7e0ce81558	Lifestream/GUI/UISettings.cs	61	translate	P1	Show teleport destination in chat		在訊息視窗顯示傳送目的地	
 9cd6a253d5	Lifestream/GUI/UISettings.cs	62	translate	P1	Show teleport destination in popup notifications		在彈出通知中顯示傳送目的地	
-f8672261bd	Lifestream/GUI/UISettings.cs	63	translate	P1	Retry same-world failed world visits	World=伺服器#glossary	同伺服器跨界傳送失敗時重試	
+f8672261bd	Lifestream/GUI/UISettings.cs	63	translate	P1	Retry same-world failed world visits	!World=伺服器#glossary	同 DC 內跨界傳送失敗時重試	same-world here means within the data center
 faf6376175	Lifestream/GUI/UISettings.cs	66	translate	P1	Interval between retries, seconds		重試間隔（秒）	
 8ffcfc99a5	Lifestream/GUI/UISettings.cs	68	translate	P1	+ up to		＋最多	
 079df1db93	Lifestream/GUI/UISettings.cs	71	translate	P1	seconds		秒	

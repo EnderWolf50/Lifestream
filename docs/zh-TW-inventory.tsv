@@ -142,9 +142,9 @@ e5cb7d7866	Lifestream/GUI/Overlay.cs	205	preserve	-	{0}{1}
 04dbfbaa21	Lifestream/GUI/Overlay.cs	253	preserve	-	 			
 95d3fc2e3d	Lifestream/GUI/Overlay.cs	253	preserve	-				
 005b7d0f23	Lifestream/GUI/Overlay.cs	256	preserve	-	{0}{1}			
-631bf8cbd4	Lifestream/GUI/Overlay.cs	273	translate	P1	Instance {0}	instance=分線#glossary	分線 {0}	
+631bf8cbd4	Lifestream/GUI/Overlay.cs	273	translate	P1	Instance {0}	instance=分流#glossary	分流 {0}	
 3a4f005710	Lifestream/GUI/Overlay.cs	276	preserve	-	{0}{1}			
-c6faf5aa73	Lifestream/GUI/Overlay.cs	285	translate	P1	Instances available, \nbut not initialized.\n\nTo initialize instances, \naccess aetheryte once.	!Instances=任務內#Addon:7959:0	有可用的分線，\n但尚未初始化。\n\n若要初始化分線，\n請操作一次乙太之光。	
+c6faf5aa73	Lifestream/GUI/Overlay.cs	285	translate	P1	Instances available, \nbut not initialized.\n\nTo initialize instances, \naccess aetheryte once.	!Instances=任務內#Addon:7959:0	有可用的分流，\n但尚未初始化。\n\n若要初始化分流，\n請操作一次乙太之光。	
 1e6760b5bb	Lifestream/GUI/Overlay.cs	299	internal-id	-	LifestreamPopup{0}			
 d0a2e56e01	Lifestream/GUI/Overlay.cs	301	internal-id	-	LifestreamPopup{0}			
 cec840eccf	Lifestream/GUI/Overlay.cs	303	translate	P1	Favorite		最愛	
@@ -620,9 +620,9 @@ a2aa98aa5e	Lifestream/GUI/UIDebug.cs	610	translate	P2	Marker {0}, pos: {1:F1}, d
 62254d472e	Lifestream/GUI/UIDebug.cs	645	translate	P2	Misc		其他	
 3f87a19f7f	Lifestream/GUI/UIDebug.cs	647	translate	P2	Switch		切換	
 e7e85e3e78	Lifestream/GUI/UIDebug.cs	651	internal-id	-	Repair	Repair=裝備修理#Addon:107:0;Repair=修理#Addon:902:0;Repair=同意修理#Addon:14939:0		
-e4f9fb6a0b	Lifestream/GUI/UIDebug.cs	667	translate	P2	Instance	instance=分線#glossary	分線	
+e4f9fb6a0b	Lifestream/GUI/UIDebug.cs	667	translate	P2	Instance	instance=分流#glossary	分流	
 e77efc2e53	Lifestream/GUI/UIDebug.cs	669	preserve	-	Max instances: {0}\nInitialized: {1} {2}\nGetInstance: {3}\nDrawConditions: {4}			
-09104eb807	Lifestream/GUI/UIDebug.cs	675	translate	P2	instance data reset	instance=分線#glossary	重設分線資料	
+09104eb807	Lifestream/GUI/UIDebug.cs	675	translate	P2	instance data reset	instance=分流#glossary	重設分流資料	
 a78c7a5fb3	Lifestream/GUI/UIDebug.cs	676	translate	P2	game version reset		重設遊戲版本	
 5518a67fe7	Lifestream/GUI/UIDebug.cs	676	preserve	-				
 eb48192c98	Lifestream/GUI/UIDebug.cs	678	translate	P2	Player interactable: {0}	Player=玩家#Addon:973:0	玩家可互動：{0}	
@@ -963,13 +963,13 @@ f4cf737b73	Lifestream/GUI/UISettings.cs	334	translate	P1	Offset		偏移
 db40015b8f	Lifestream/GUI/UISettings.cs	350	translate	P1	World button top/bottom padding	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World 按鈕上下留白	
 d4533f2544	Lifestream/GUI/UISettings.cs	353	translate	P1	Left-align text on buttons		按鈕文字靠左對齊	
 df40a95728	Lifestream/GUI/UISettings.cs	357	translate	P1	Left padding, spaces		左側留白（空格數）	
-58eab5c1bd	Lifestream/GUI/UISettings.cs	362	translate	P1	Instance changer	instance=分線#glossary	分線切換	
+58eab5c1bd	Lifestream/GUI/UISettings.cs	362	translate	P1	Instance changer	instance=分流#glossary	分流切換	
 fb39aee0ae	Lifestream/GUI/UISettings.cs	363	translate	P1	Enabled		啟用	
 4b6de3ff02	Lifestream/GUI/UISettings.cs	364	translate	P1	Retry on failure		失敗時重試	
-3c898b618d	Lifestream/GUI/UISettings.cs	365	translate	P1	Return to the ground when flying before changing instance	!Return=返回#Addon:1460:0;!Return=關閉#Addon:2354:0;!Return=關閉視窗#Addon:2366:0;!Return=復原#Addon:6805:0;!Return=返回標題#Addon:11284:0;instance=分線#glossary	切換分線前若在飛行則先回到地面	
-92f63cf03b	Lifestream/GUI/UISettings.cs	366	translate	P1	Display instance number in Server Info Bar	instance=分線#glossary;server info bar=基本情報列#glossary	在基本情報列顯示分線編號	
+3c898b618d	Lifestream/GUI/UISettings.cs	365	translate	P1	Return to the ground when flying before changing instance	!Return=返回#Addon:1460:0;!Return=關閉#Addon:2354:0;!Return=關閉視窗#Addon:2366:0;!Return=復原#Addon:6805:0;!Return=返回標題#Addon:11284:0;instance=分流#glossary	切換分流前若在飛行則先回到地面	
+92f63cf03b	Lifestream/GUI/UISettings.cs	366	translate	P1	Display instance number in Server Info Bar	instance=分流#glossary;server info bar=基本情報列#glossary	在基本情報列顯示分流編號	
 f6e7c94a2d	Lifestream/GUI/UISettings.cs	373	translate	P1	Extra button height		額外按鈕高度	
-cd63a9fa0e	Lifestream/GUI/UISettings.cs	374	translate	P1	Reset Instance Data	instance=分線#glossary	重設分線資料	
+cd63a9fa0e	Lifestream/GUI/UISettings.cs	374	translate	P1	Reset Instance Data	instance=分流#glossary	重設分流資料	
 abc4c6a46d	Lifestream/GUI/UISettings.cs	383	translate	P1	Game Window Integration		遊戲視窗整合	
 aeb1b3bb6a	Lifestream/GUI/UISettings.cs	384	translate	P1	Hide Lifestream if the following game windows are open		開啟下列遊戲視窗時隱藏 Lifestream	
 b1bbacc431	Lifestream/GUI/UISettings.cs	388	internal-id	-	HideAddonTable			
@@ -1236,7 +1236,7 @@ ac341cb6e6	Lifestream/Lang.cs	125	parser	-	自分の部屋に移動する
 14de60d6af	Lifestream/Lang.cs	131	parser	-	Travel to Instanced Area.	Travel=地圖&移動#MainCommandCategory:4:1;Area=地點#Addon:871:0;Area=地區#Addon:3152:0;Area=場所#Addon:15314:0		
 b55cbae2d5	Lifestream/Lang.cs	131	parser	-	インスタンスエリアへ移動			
 7057ed50d9	Lifestream/Lang.cs	131	parser	-	In ein instanziiertes Areal wechseln			
-7830bfb0a4	Lifestream/Lang.cs	131	parser	-	Changer d'instance	instance=分線#glossary		
+7830bfb0a4	Lifestream/Lang.cs	131	parser	-	Changer d'instance	instance=分流#glossary		
 24f37c5911	Lifestream/Lang.cs	131	parser	-	切换副本区			
 9eef374bd1	Lifestream/Lang.cs	131	parser	-	切換副本區			
 b36d95ddd9	Lifestream/Lang.cs	131	parser	-	인스턴스 지역으로 이동			
@@ -1299,8 +1299,8 @@ f246eb0fd2	Lifestream/Lifestream.cs	179	translate	P0	WotsitManager reinitialized
 feb050c5d2	Lifestream/Lifestream.cs	181	preserve	-	stop			
 a8ffb022c8	Lifestream/Lifestream.cs	183	translate	P0	Discarding {0} tasks		正在捨棄 {0} 個任務	
 cfae6d30d9	Lifestream/Lifestream.cs	188	preserve	-				
-90a6014766	Lifestream/Lifestream.cs	196	translate	P0	Already in instance {0}	instance=分線#glossary	已在分線 {0}	
-79e1a8d197	Lifestream/Lifestream.cs	204	translate	P0	Can't change instance now	instance=分線#glossary	目前無法切換分線	
+90a6014766	Lifestream/Lifestream.cs	196	translate	P0	Already in instance {0}	instance=分流#glossary	已在分流 {0}	
+79e1a8d197	Lifestream/Lifestream.cs	204	translate	P0	Can't change instance now	instance=分流#glossary	目前無法切換分流	
 e4c53ffdca	Lifestream/Lifestream.cs	207	internal-id	-	open			
 6c7fc68895	Lifestream/Lifestream.cs	207	internal-id	-	select			
 8e662c0ce9	Lifestream/Lifestream.cs	207	internal-id	-	window			
@@ -1653,7 +1653,7 @@ e79782e0f7	Lifestream/Services/DtrManager.cs	10	preserve	-	
 c8c13ce3b4	Lifestream/Services/DtrManager.cs	17	preserve	-				
 66194f0375	Lifestream/Services/DtrManager.cs	18	preserve	-				
 79df8824ed	Lifestream/Services/DtrManager.cs	20	preserve	-	LifestreamInstance			
-0afdd5ef10	Lifestream/Services/DtrManager.cs	41	translate	P1	You are in instance {0}	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;instance=分線#glossary	你在分線 {0}	
+0afdd5ef10	Lifestream/Services/DtrManager.cs	41	translate	P1	You are in instance {0}	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0;instance=分流#glossary	你在分流 {0}	
 5c3ff7866b	Lifestream/Services/InstanceHandler.cs	15	preserve	-	SelectString			
 8adcc7a630	Lifestream/Services/InstanceHandler.cs	19	log	-	New game version detected, new {0}, old {1}			
 b3357dcacc	Lifestream/Services/InstanceHandler.cs	50	preserve	-	InstanceWarning			
